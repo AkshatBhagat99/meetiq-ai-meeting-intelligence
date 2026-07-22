@@ -1,0 +1,111 @@
+Lily Davis: The process currently includes a manual verification step.
+Benjamin Davis: The next agenda item covers delivery dependencies.
+Benjamin Davis: The team discussed whether to validate the source data.
+Ava White: The customer feedback has been added to the project notes.
+Benjamin Davis: Ava will resolve the data mapping issue by January 31, 2026.
+Benjamin Davis: The customer feedback has been added to the project notes.
+Ava White: The team discussed whether to publish the testing evidence.
+Benjamin Davis: I will document the business rules by February 05, 2026.
+Lucas Wilson: There are no additional comments on this section.
+Lily Davis: The next agenda item covers delivery dependencies.
+Ava White: The metric improved after the most recent data correction.
+Ethan Kim: What is the approved revenue definition?
+Benjamin Davis: The owner confirmed the answer in the project documentation.
+Benjamin Davis: The team confirmed we will remove duplicate approval steps.
+Ethan Kim: The current issue may delay delivery because the data mismatch may delay the release.
+Benjamin Davis: I will complete the root-cause analysis by tomorrow.
+Benjamin Davis: The team is working through the remaining test cases.
+Ava White: The team confirmed we will keep the existing pricing model for this quarter.
+Lily Davis: We agreed to assign Finance as the approval owner.
+Lily Davis: The customer feedback has been added to the project notes.
+Lily Davis: The team reviewed the current status and supporting evidence.
+Ethan Kim: I will review the SQL calculation by January 31, 2026.
+Lily Davis: Two teams are contributing data to this workflow.
+Lily Davis: The latest dashboard refresh completed successfully.
+Ava White: Is the customer impact already quantified?
+Lucas Wilson: The current trend is broadly consistent with last month.
+Benjamin Davis: The metric improved after the most recent data correction.
+Lily Davis: The team reviewed the current status and supporting evidence.
+Ava White: There are no additional comments on this section.
+Lucas Wilson: Two teams are contributing data to this workflow.
+Benjamin Davis: I will publish the testing evidence by Wednesday.
+Ava White: I will schedule the customer follow-up by next Friday.
+Ava White: There is a risk that missing approvals may block deployment.
+Ava White: The customer feedback has been added to the project notes.
+Lucas Wilson: The team discussed whether to complete the root-cause analysis.
+Ava White: The customer feedback has been added to the project notes.
+Ethan Kim: Let me close the open support tickets before Wednesday.
+Ava White: The next agenda item covers delivery dependencies.
+Lily Davis: The current trend is broadly consistent with last month.
+Lily Davis: There is a risk that the migration dependency may affect the launch date.
+Ava White: The next agenda item covers delivery dependencies.
+Ava White: The latest dashboard refresh completed successfully.
+Lily Davis: The current trend is broadly consistent with last month.
+Benjamin Davis: This topic was also discussed in the previous weekly review.
+Ethan Kim: Why did the metric change this week?
+Ava White: Benjamin will refresh the dashboard dataset by February 05, 2026.
+Ethan Kim: The current trend is broadly consistent with last month.
+Ethan Kim: Let me validate the source data before February 01, 2026.
+Ethan Kim: The next agenda item covers delivery dependencies.
+Lucas Wilson: There are no additional comments on this section.
+Lily Davis: Ethan will schedule the customer follow-up by next Tuesday.
+Ava White: The metric improved after the most recent data correction.
+Ethan Kim: Benjamin will send the updated report by next Thursday.
+Lily Davis: The current trend is broadly consistent with last month.
+Benjamin Davis: There are no additional comments on this section.
+Ava White: The next agenda item covers delivery dependencies.
+Lily Davis: The current trend is broadly consistent with last month.
+Lucas Wilson: There are no additional comments on this section.
+Ava White: The metric improved after the most recent data correction.
+Ava White: Two teams are contributing data to this workflow.
+Lily Davis: Two teams are contributing data to this workflow.
+Lily Davis: This topic was also discussed in the previous weekly review.
+Ethan Kim: This topic was also discussed in the previous weekly review.
+Lily Davis: The latest dashboard refresh completed successfully.
+Lily Davis: This topic was also discussed in the previous weekly review.
+Benjamin Davis: The customer feedback has been added to the project notes.
+Ethan Kim: The team reviewed the current status and supporting evidence.
+Ava White: How many customers are affected?
+Lucas Wilson: The team agreed that the existing source remains authoritative.
+Lucas Wilson: The team is working through the remaining test cases.
+Lucas Wilson: The process currently includes a manual verification step.
+Ethan Kim: The initial analysis is available in the shared folder.
+Ava White: The latest dashboard refresh completed successfully.
+Ethan Kim: Two teams are contributing data to this workflow.
+Ethan Kim: The team reviewed the current status and supporting evidence.
+Lily Davis: The team is working through the remaining test cases.
+Lucas Wilson: The initial analysis is available in the shared folder.
+Benjamin Davis: Two teams are contributing data to this workflow.
+Benjamin Davis: Ava will create the rollback plan by February 08, 2026.
+Benjamin Davis: The process currently includes a manual verification step.
+Lucas Wilson: Should we extend the experiment?
+Benjamin Davis: Two teams are contributing data to this workflow.
+Ava White: This topic was also discussed in the previous weekly review.
+Lucas Wilson: Two teams are contributing data to this workflow.
+Ava White: I will reconcile the invoice file by tomorrow.
+Ava White: The team discussed whether to test the API response.
+Benjamin Davis: Let me update the forecast model before January 31, 2026.
+Benjamin Davis: The latest dashboard refresh completed successfully.
+Lily Davis: Two teams are contributing data to this workflow.
+Lucas Wilson: The metric improved after the most recent data correction.
+Ethan Kim: I will update the Jira story by February 09, 2026.
+Lucas Wilson: The customer feedback has been added to the project notes.
+Lily Davis: The process currently includes a manual verification step.
+Benjamin Davis: The current trend is broadly consistent with last month.
+Ethan Kim: The team confirmed we will escalate critical controls within 24 hours.
+Ava White: This topic was also discussed in the previous weekly review.
+Lucas Wilson: Ethan will complete the root-cause analysis by February 11, 2026.
+Lily Davis: The current trend is broadly consistent with last month.
+Lily Davis: The team discussed whether to resolve the data mapping issue.
+Benjamin Davis: There are no additional comments on this section.
+Ava White: There is a risk that the data mismatch may delay the release.
+Lily Davis: The current issue may delay delivery because missing approvals may block deployment.
+Lucas Wilson: The metric improved after the most recent data correction.
+Lily Davis: The team reviewed the current status and supporting evidence.
+Ethan Kim: Let me document the business rules before Wednesday.
+Lily Davis: The team reviewed the current status and supporting evidence.
+Ava White: The current trend is broadly consistent with last month.
+Benjamin Davis: This topic was also discussed in the previous weekly review.
+Lucas Wilson: Benjamin will send the updated report by next Monday.
+Ava White: The team confirmed we will use weekly rather than monthly reporting.
+Benjamin Davis: There are no additional comments on this section.

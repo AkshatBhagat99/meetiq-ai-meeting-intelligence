@@ -1,0 +1,119 @@
+Scarlett Brown: The team is working through the remaining test cases.
+Wyatt Perez: There are no additional comments on this section.
+Hannah Brown: Let me close the open support tickets before February 10, 2026.
+Jack Johnson: The latest dashboard refresh completed successfully.
+Scarlett Brown: There are no additional comments on this section.
+Wyatt Perez: There are no additional comments on this section.
+Hannah Brown: The next agenda item covers delivery dependencies.
+Hannah Brown: The team is working through the remaining test cases.
+Scarlett Brown: This topic was also discussed in the previous weekly review.
+Luna Anderson: Is the customer impact already quantified?
+Camila Perez: I will update the Jira story by February 06, 2026.
+Camila Perez: Why did the metric change this week?
+Wyatt Perez: Finance will provide the final definition after validation.
+Chloe Garcia: This topic was also discussed in the previous weekly review.
+Wyatt Perez: The team reviewed the current status and supporting evidence.
+Scarlett Brown: The customer feedback has been added to the project notes.
+Camila Perez: This topic was also discussed in the previous weekly review.
+Scarlett Brown: The latest dashboard refresh completed successfully.
+Camila Perez: Who owns the final validation?
+Scarlett Brown: The team confirmed we will use the standardized revenue definition.
+Jack Johnson: The process currently includes a manual verification step.
+Luna Anderson: The customer feedback has been added to the project notes.
+Wyatt Perez: The initial analysis is available in the shared folder.
+Jack Johnson: The metric improved after the most recent data correction.
+Chloe Garcia: Let me refresh the dashboard dataset before February 07, 2026.
+Hannah Brown: What is blocking the vendor feed?
+Wyatt Perez: The latest dashboard refresh completed successfully.
+Wyatt Perez: The initial analysis is available in the shared folder.
+Hannah Brown: The latest dashboard refresh completed successfully.
+Jack Johnson: There are no additional comments on this section.
+Scarlett Brown: There are no additional comments on this section.
+Luna Anderson: The team discussed whether to test the API response.
+Scarlett Brown: I will create the rollback plan by February 07, 2026.
+Chloe Garcia: The customer feedback has been added to the project notes.
+Luna Anderson: The metric improved after the most recent data correction.
+Scarlett Brown: The customer feedback has been added to the project notes.
+Wyatt Perez: The current issue may delay delivery because the forecast error may impact planning.
+Hannah Brown: The latest dashboard refresh completed successfully.
+Luna Anderson: The latest dashboard refresh completed successfully.
+Hannah Brown: The latest dashboard refresh completed successfully.
+Camila Perez: Should we extend the experiment?
+Luna Anderson: The decision is to assign Finance as the approval owner.
+Jack Johnson: The next agenda item covers delivery dependencies.
+Scarlett Brown: The customer feedback has been added to the project notes.
+Luna Anderson: We agreed to delay the release until testing is complete.
+Hannah Brown: The metric improved after the most recent data correction.
+Scarlett Brown: We are blocked by a dependency because the customer escalation could increase churn.
+Hannah Brown: This topic was also discussed in the previous weekly review.
+Jack Johnson: The team discussed whether to prepare the release checklist.
+Hannah Brown: I will publish the testing evidence by next Thursday.
+Chloe Garcia: The team discussed whether to complete the root-cause analysis.
+Camila Perez: Two teams are contributing data to this workflow.
+Jack Johnson: The team reviewed the current status and supporting evidence.
+Camila Perez: The team is working through the remaining test cases.
+Chloe Garcia: The next agenda item covers delivery dependencies.
+Camila Perez: The process currently includes a manual verification step.
+Hannah Brown: We agreed to prioritize the customer-impacting defects.
+Jack Johnson: The latest dashboard refresh completed successfully.
+Luna Anderson: This topic was also discussed in the previous weekly review.
+Luna Anderson: There are no additional comments on this section.
+Wyatt Perez: What is blocking the vendor feed?
+Jack Johnson: The owner confirmed the answer in the project documentation.
+Hannah Brown: The current issue may delay delivery because the vendor feed could arrive late.
+Jack Johnson: The decision is to adopt the proposed API contract.
+Scarlett Brown: The latest dashboard refresh completed successfully.
+Hannah Brown: The decision is to prioritize the customer-impacting defects.
+Jack Johnson: Two teams are contributing data to this workflow.
+Chloe Garcia: The latest dashboard refresh completed successfully.
+Jack Johnson: I will document the business rules by next Friday.
+Jack Johnson: The process currently includes a manual verification step.
+Hannah Brown: The customer feedback has been added to the project notes.
+Wyatt Perez: There are no additional comments on this section.
+Chloe Garcia: Is the customer impact already quantified?
+Hannah Brown: Finance will provide the final definition after validation.
+Wyatt Perez: This topic was also discussed in the previous weekly review.
+Camila Perez: The initial analysis is available in the shared folder.
+Hannah Brown: The process currently includes a manual verification step.
+Chloe Garcia: What is the approved revenue definition?
+Chloe Garcia: The issue affects a limited pilot group and not all customers.
+Luna Anderson: Is the customer impact already quantified?
+Luna Anderson: The team agreed that the existing source remains authoritative.
+Scarlett Brown: The initial analysis is available in the shared folder.
+Luna Anderson: Can the release proceed without Finance approval?
+Luna Anderson: The team agreed that the existing source remains authoritative.
+Camila Perez: The current trend is broadly consistent with last month.
+Chloe Garcia: The team is working through the remaining test cases.
+Jack Johnson: We are blocked by a dependency because the customer escalation could increase churn.
+Luna Anderson: The initial analysis is available in the shared folder.
+Luna Anderson: There are no additional comments on this section.
+Chloe Garcia: The decision is to prioritize the customer-impacting defects.
+Hannah Brown: Why did the metric change this week?
+Luna Anderson: The owner confirmed the answer in the project documentation.
+Luna Anderson: The team is working through the remaining test cases.
+Jack Johnson: How many customers are affected?
+Scarlett Brown: The issue affects a limited pilot group and not all customers.
+Wyatt Perez: Is the customer impact already quantified?
+Hannah Brown: The team agreed that the existing source remains authoritative.
+Scarlett Brown: The team is working through the remaining test cases.
+Scarlett Brown: This topic was also discussed in the previous weekly review.
+Chloe Garcia: The team confirmed we will escalate critical controls within 24 hours.
+Luna Anderson: There are no additional comments on this section.
+Wyatt Perez: The team discussed whether to schedule the customer follow-up.
+Camila Perez: There are no additional comments on this section.
+Chloe Garcia: Hannah will reconcile the invoice file by Monday.
+Luna Anderson: Can the release proceed without Finance approval?
+Jack Johnson: The team reviewed the current status and supporting evidence.
+Wyatt Perez: The latest dashboard refresh completed successfully.
+Chloe Garcia: The process currently includes a manual verification step.
+Camila Perez: We agreed to escalate critical controls within 24 hours.
+Luna Anderson: The team reviewed the current status and supporting evidence.
+Hannah Brown: There is a risk that the experiment sample may be too small.
+Chloe Garcia: The team discussed whether to validate the source data.
+Wyatt Perez: We agreed to run the experiment for two additional weeks.
+Hannah Brown: I will close the open support tickets by February 06, 2026.
+Wyatt Perez: I will update the forecast model by February 12, 2026.
+Jack Johnson: Scarlett will validate the source data by Thursday.
+Chloe Garcia: The customer feedback has been added to the project notes.
+Scarlett Brown: The latest dashboard refresh completed successfully.
+Camila Perez: The current trend is broadly consistent with last month.

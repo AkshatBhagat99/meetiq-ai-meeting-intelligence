@@ -1,0 +1,120 @@
+Avery Martin: The initial analysis is available in the shared folder.
+David Wilson: How many customers are affected?
+Luke Perez: The team agreed that the existing source remains authoritative.
+David Wilson: There are no additional comments on this section.
+Chloe Garcia: Grace will send the updated report by Sunday.
+David Wilson: The team discussed whether to send the updated report.
+Luke Perez: The metric improved after the most recent data correction.
+Chloe Garcia: The team is working through the remaining test cases.
+Luke Perez: The initial analysis is available in the shared folder.
+Sebastian Thomas: This topic was also discussed in the previous weekly review.
+Grace Martinez: The process currently includes a manual verification step.
+Luke Perez: The process currently includes a manual verification step.
+David Wilson: Let me resolve the data mapping issue before January 28, 2026.
+David Wilson: There are no additional comments on this section.
+David Wilson: The next agenda item covers delivery dependencies.
+Grace Martinez: Which data source should be treated as authoritative?
+Luke Perez: Two teams are contributing data to this workflow.
+David Wilson: Has Compliance approved the control?
+Chloe Garcia: Finance will provide the final definition after validation.
+Avery Martin: Has Compliance approved the control?
+Luke Perez: The team agreed that the existing source remains authoritative.
+Luke Perez: The current trend is broadly consistent with last month.
+Avery Martin: Let me send the updated report before January 23, 2026.
+Avery Martin: The current trend is broadly consistent with last month.
+Grace Martinez: There are no additional comments on this section.
+David Wilson: The team reviewed the current status and supporting evidence.
+Avery Martin: The initial analysis is available in the shared folder.
+Sebastian Thomas: The latest dashboard refresh completed successfully.
+Luke Perez: The next agenda item covers delivery dependencies.
+David Wilson: Luke will review the metric definition by January 24, 2026.
+Chloe Garcia: There are no additional comments on this section.
+Grace Martinez: The customer feedback has been added to the project notes.
+Grace Martinez: This topic was also discussed in the previous weekly review.
+Luke Perez: Let me prepare the release checklist before January 23, 2026.
+Chloe Garcia: The current trend is broadly consistent with last month.
+Avery Martin: There are no additional comments on this section.
+Sebastian Thomas: The customer feedback has been added to the project notes.
+Sebastian Thomas: The decision is to keep the existing pricing model for this quarter.
+Chloe Garcia: This topic was also discussed in the previous weekly review.
+Sebastian Thomas: This topic was also discussed in the previous weekly review.
+Grace Martinez: The next agenda item covers delivery dependencies.
+Sebastian Thomas: This topic was also discussed in the previous weekly review.
+Sebastian Thomas: The decision is to use the standardized revenue definition.
+Avery Martin: The process currently includes a manual verification step.
+Luke Perez: The latest dashboard refresh completed successfully.
+David Wilson: The metric improved after the most recent data correction.
+Sebastian Thomas: The team reviewed the current status and supporting evidence.
+Sebastian Thomas: The latest dashboard refresh completed successfully.
+Sebastian Thomas: Who owns the final validation?
+Grace Martinez: We are blocked by a dependency because the data mismatch may delay the release.
+Chloe Garcia: The next agenda item covers delivery dependencies.
+Avery Martin: This topic was also discussed in the previous weekly review.
+Chloe Garcia: The team is working through the remaining test cases.
+Avery Martin: Two teams are contributing data to this workflow.
+Avery Martin: The initial analysis is available in the shared folder.
+Avery Martin: I will complete the root-cause analysis by next Friday.
+Luke Perez: The team reviewed the current status and supporting evidence.
+David Wilson: The process currently includes a manual verification step.
+Avery Martin: Let me create the rollback plan before January 29, 2026.
+David Wilson: This topic was also discussed in the previous weekly review.
+David Wilson: There are no additional comments on this section.
+Chloe Garcia: We are blocked by a dependency because missing approvals may block deployment.
+Avery Martin: There is a risk that limited test coverage could cause production defects.
+David Wilson: There are no additional comments on this section.
+Grace Martinez: The team discussed whether to prepare the release checklist.
+Chloe Garcia: The metric improved after the most recent data correction.
+Chloe Garcia: The team confirmed we will run the experiment for two additional weeks.
+Avery Martin: The customer feedback has been added to the project notes.
+Luke Perez: There are no additional comments on this section.
+Sebastian Thomas: This topic was also discussed in the previous weekly review.
+Grace Martinez: The current issue may delay delivery because the customer escalation could increase churn.
+Chloe Garcia: The initial analysis is available in the shared folder.
+Grace Martinez: The current trend is broadly consistent with last month.
+Avery Martin: Let me review the SQL calculation before February 05, 2026.
+Luke Perez: The process currently includes a manual verification step.
+Sebastian Thomas: How many customers are affected?
+Avery Martin: The issue affects a limited pilot group and not all customers.
+Luke Perez: The team discussed whether to prepare the release checklist.
+Chloe Garcia: There are no additional comments on this section.
+Luke Perez: The metric improved after the most recent data correction.
+David Wilson: The metric improved after the most recent data correction.
+Sebastian Thomas: There are no additional comments on this section.
+Avery Martin: The initial analysis is available in the shared folder.
+Chloe Garcia: The team discussed whether to close the open support tickets.
+Chloe Garcia: There are no additional comments on this section.
+Chloe Garcia: Sebastian will update the Jira story by January 24, 2026.
+Avery Martin: David will review the SQL calculation by next Monday.
+Grace Martinez: The team reviewed the current status and supporting evidence.
+Avery Martin: The team discussed whether to review the SQL calculation.
+Chloe Garcia: This topic was also discussed in the previous weekly review.
+Sebastian Thomas: The current trend is broadly consistent with last month.
+David Wilson: The decision is to adopt the proposed API contract.
+Grace Martinez: Who owns the final validation?
+David Wilson: The team discussed whether to prepare the release checklist.
+Sebastian Thomas: Sebastian will reconcile the invoice file by January 23, 2026.
+Chloe Garcia: The metric improved after the most recent data correction.
+Chloe Garcia: There are no additional comments on this section.
+Avery Martin: The metric improved after the most recent data correction.
+Luke Perez: When will testing be completed?
+Chloe Garcia: We are blocked by a dependency because the forecast error may impact planning.
+Chloe Garcia: The team discussed whether to update the forecast model.
+Luke Perez: Two teams are contributing data to this workflow.
+Avery Martin: Two teams are contributing data to this workflow.
+Grace Martinez: This topic was also discussed in the previous weekly review.
+Luke Perez: The current trend is broadly consistent with last month.
+David Wilson: There are no additional comments on this section.
+Avery Martin: The customer feedback has been added to the project notes.
+Grace Martinez: The latest dashboard refresh completed successfully.
+Grace Martinez: Why did the metric change this week?
+Chloe Garcia: Finance will provide the final definition after validation.
+Grace Martinez: The current trend is broadly consistent with last month.
+David Wilson: Two teams are contributing data to this workflow.
+Chloe Garcia: There are no additional comments on this section.
+Chloe Garcia: The team discussed whether to update the forecast model.
+Avery Martin: The initial analysis is available in the shared folder.
+David Wilson: We are blocked by a dependency because limited test coverage could cause production defects.
+David Wilson: The metric improved after the most recent data correction.
+David Wilson: The current trend is broadly consistent with last month.
+Grace Martinez: How will we measure success?
+Sebastian Thomas: The issue affects a limited pilot group and not all customers.

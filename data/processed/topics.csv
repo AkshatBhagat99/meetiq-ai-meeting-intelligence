@@ -1,0 +1,661 @@
+topic_occurrence_id,meeting_id,meeting_date,topic_name,topic_cluster,resolution_status
+T00001,M0001,2026-01-05,data quality,3,Resolved
+T00002,M0001,2026-01-05,marketing attribution,2,Open
+T00003,M0001,2026-01-05,product adoption,2,In Progress
+T00004,M0001,2026-01-05,sales pipeline,3,In Progress
+T00005,M0001,2026-01-05,customer dashboard,2,Resolved
+T00006,M0002,2026-01-06,finance approval,5,Resolved
+T00007,M0002,2026-01-06,sales pipeline,3,In Progress
+T00008,M0002,2026-01-06,model validation,6,Resolved
+T00009,M0002,2026-01-06,support backlog,4,Resolved
+T00010,M0002,2026-01-06,incident resolution,6,Resolved
+T00011,M0003,2026-01-07,vendor onboarding,1,In Progress
+T00012,M0003,2026-01-07,data quality,3,Open
+T00013,M0003,2026-01-07,release readiness,4,In Progress
+T00014,M0003,2026-01-07,support backlog,4,In Progress
+T00015,M0003,2026-01-07,revenue calculation,1,Open
+T00016,M0003,2026-01-07,regulatory controls,2,Resolved
+T00017,M0004,2026-01-08,customer churn,3,Resolved
+T00018,M0004,2026-01-08,invoice reconciliation,1,Open
+T00019,M0004,2026-01-08,access management,1,Resolved
+T00020,M0004,2026-01-08,model validation,6,Resolved
+T00021,M0005,2026-01-10,forecast accuracy,5,Open
+T00022,M0005,2026-01-10,revenue calculation,1,Resolved
+T00023,M0005,2026-01-10,regulatory controls,2,In Progress
+T00024,M0006,2026-01-11,access management,1,Resolved
+T00025,M0006,2026-01-11,marketing attribution,2,Resolved
+T00026,M0006,2026-01-11,regulatory controls,2,Open
+T00027,M0007,2026-01-12,sales pipeline,3,In Progress
+T00028,M0007,2026-01-12,regulatory controls,2,Open
+T00029,M0007,2026-01-12,customer churn,3,Resolved
+T00030,M0007,2026-01-12,support backlog,4,In Progress
+T00031,M0007,2026-01-12,forecast accuracy,5,Resolved
+T00032,M0008,2026-01-13,cloud migration,5,Open
+T00033,M0008,2026-01-13,customer dashboard,2,Resolved
+T00034,M0008,2026-01-13,marketing attribution,2,Open
+T00035,M0008,2026-01-13,revenue calculation,1,Open
+T00036,M0009,2026-01-15,invoice reconciliation,1,Open
+T00037,M0009,2026-01-15,support backlog,4,In Progress
+T00038,M0009,2026-01-15,vendor onboarding,1,Open
+T00039,M0010,2026-01-16,revenue calculation,1,Open
+T00040,M0010,2026-01-16,invoice reconciliation,1,Resolved
+T00041,M0010,2026-01-16,release readiness,4,In Progress
+T00042,M0010,2026-01-16,API performance,6,Open
+T00043,M0010,2026-01-16,data quality,3,In Progress
+T00044,M0010,2026-01-16,incident resolution,6,In Progress
+T00045,M0011,2026-01-17,data quality,3,In Progress
+T00046,M0011,2026-01-17,API performance,6,In Progress
+T00047,M0011,2026-01-17,finance approval,5,Open
+T00048,M0012,2026-01-18,finance approval,5,In Progress
+T00049,M0012,2026-01-18,vendor onboarding,1,In Progress
+T00050,M0012,2026-01-18,support backlog,4,In Progress
+T00051,M0012,2026-01-18,sales pipeline,3,In Progress
+T00052,M0012,2026-01-18,forecast accuracy,5,Open
+T00053,M0013,2026-01-20,vendor onboarding,1,In Progress
+T00054,M0013,2026-01-20,invoice reconciliation,1,Resolved
+T00055,M0013,2026-01-20,API performance,6,Resolved
+T00056,M0013,2026-01-20,marketing attribution,2,In Progress
+T00057,M0013,2026-01-20,customer churn,3,Open
+T00058,M0014,2026-01-21,customer churn,3,In Progress
+T00059,M0014,2026-01-21,data quality,3,In Progress
+T00060,M0014,2026-01-21,model validation,6,Resolved
+T00061,M0015,2026-01-22,forecast accuracy,5,Open
+T00062,M0015,2026-01-22,sales pipeline,3,In Progress
+T00063,M0015,2026-01-22,API performance,6,In Progress
+T00064,M0016,2026-01-23,access management,1,Resolved
+T00065,M0016,2026-01-23,release readiness,4,Resolved
+T00066,M0016,2026-01-23,incident resolution,6,In Progress
+T00067,M0016,2026-01-23,finance approval,5,Open
+T00068,M0017,2026-01-25,sales pipeline,3,In Progress
+T00069,M0017,2026-01-25,support backlog,4,Resolved
+T00070,M0018,2026-01-26,cloud migration,5,Resolved
+T00071,M0018,2026-01-26,access management,1,In Progress
+T00072,M0018,2026-01-26,support backlog,4,Open
+T00073,M0019,2026-01-27,invoice reconciliation,1,Open
+T00074,M0019,2026-01-27,forecast accuracy,5,Open
+T00075,M0019,2026-01-27,regulatory controls,2,Resolved
+T00076,M0020,2026-01-28,revenue calculation,1,Resolved
+T00077,M0020,2026-01-28,pricing experiment,4,In Progress
+T00078,M0020,2026-01-28,data quality,3,Open
+T00079,M0020,2026-01-28,incident resolution,6,Resolved
+T00080,M0020,2026-01-28,support backlog,4,Open
+T00081,M0021,2026-01-30,data quality,3,In Progress
+T00082,M0021,2026-01-30,model validation,6,Open
+T00083,M0021,2026-01-30,customer dashboard,2,In Progress
+T00084,M0021,2026-01-30,customer churn,3,In Progress
+T00085,M0021,2026-01-30,release readiness,4,Open
+T00086,M0021,2026-01-30,support backlog,4,Open
+T00087,M0022,2026-01-31,finance approval,5,In Progress
+T00088,M0022,2026-01-31,customer dashboard,2,Resolved
+T00089,M0022,2026-01-31,invoice reconciliation,1,Open
+T00090,M0022,2026-01-31,pricing experiment,4,Resolved
+T00091,M0022,2026-01-31,customer churn,3,In Progress
+T00092,M0022,2026-01-31,release readiness,4,Open
+T00093,M0023,2026-02-01,vendor onboarding,1,Open
+T00094,M0023,2026-02-01,product adoption,2,Open
+T00095,M0023,2026-02-01,invoice reconciliation,1,Open
+T00096,M0023,2026-02-01,incident resolution,6,In Progress
+T00097,M0023,2026-02-01,release readiness,4,In Progress
+T00098,M0023,2026-02-01,access management,1,Open
+T00099,M0024,2026-02-02,customer churn,3,In Progress
+T00100,M0024,2026-02-02,revenue calculation,1,Open
+T00101,M0024,2026-02-02,support backlog,4,Resolved
+T00102,M0024,2026-02-02,sales pipeline,3,Resolved
+T00103,M0024,2026-02-02,model validation,6,Resolved
+T00104,M0025,2026-02-04,forecast accuracy,5,Resolved
+T00105,M0025,2026-02-04,marketing attribution,2,In Progress
+T00106,M0025,2026-02-04,invoice reconciliation,1,Resolved
+T00107,M0025,2026-02-04,revenue calculation,1,Open
+T00108,M0025,2026-02-04,product adoption,2,In Progress
+T00109,M0025,2026-02-04,regulatory controls,2,Resolved
+T00110,M0026,2026-02-05,access management,1,Open
+T00111,M0026,2026-02-05,API performance,6,Resolved
+T00112,M0026,2026-02-05,customer churn,3,Resolved
+T00113,M0027,2026-02-06,sales pipeline,3,In Progress
+T00114,M0027,2026-02-06,regulatory controls,2,Open
+T00115,M0027,2026-02-06,incident resolution,6,In Progress
+T00116,M0027,2026-02-06,forecast accuracy,5,In Progress
+T00117,M0027,2026-02-06,finance approval,5,Resolved
+T00118,M0028,2026-02-07,cloud migration,5,Open
+T00119,M0028,2026-02-07,finance approval,5,Resolved
+T00120,M0028,2026-02-07,incident resolution,6,Resolved
+T00121,M0028,2026-02-07,invoice reconciliation,1,In Progress
+T00122,M0028,2026-02-07,vendor onboarding,1,Resolved
+T00123,M0029,2026-02-09,invoice reconciliation,1,Open
+T00124,M0029,2026-02-09,regulatory controls,2,Resolved
+T00125,M0029,2026-02-09,model validation,6,Open
+T00126,M0029,2026-02-09,sales pipeline,3,Open
+T00127,M0030,2026-02-10,revenue calculation,1,In Progress
+T00128,M0030,2026-02-10,incident resolution,6,Open
+T00129,M0030,2026-02-10,API performance,6,Resolved
+T00130,M0031,2026-02-11,data quality,3,Resolved
+T00131,M0031,2026-02-11,model validation,6,In Progress
+T00132,M0031,2026-02-11,cloud migration,5,In Progress
+T00133,M0032,2026-02-12,finance approval,5,Resolved
+T00134,M0032,2026-02-12,release readiness,4,In Progress
+T00135,M0032,2026-02-12,sales pipeline,3,Open
+T00136,M0032,2026-02-12,API performance,6,In Progress
+T00137,M0033,2026-02-14,vendor onboarding,1,Open
+T00138,M0033,2026-02-14,API performance,6,Resolved
+T00139,M0033,2026-02-14,customer churn,3,In Progress
+T00140,M0033,2026-02-14,forecast accuracy,5,Resolved
+T00141,M0033,2026-02-14,cloud migration,5,Resolved
+T00142,M0033,2026-02-14,support backlog,4,In Progress
+T00143,M0034,2026-02-15,customer churn,3,Open
+T00144,M0034,2026-02-15,pricing experiment,4,In Progress
+T00145,M0034,2026-02-15,finance approval,5,Open
+T00146,M0034,2026-02-15,vendor onboarding,1,In Progress
+T00147,M0034,2026-02-15,product adoption,2,Resolved
+T00148,M0035,2026-02-16,forecast accuracy,5,Open
+T00149,M0035,2026-02-16,access management,1,Open
+T00150,M0035,2026-02-16,release readiness,4,Resolved
+T00151,M0035,2026-02-16,customer churn,3,Open
+T00152,M0035,2026-02-16,pricing experiment,4,In Progress
+T00153,M0036,2026-02-17,access management,1,In Progress
+T00154,M0036,2026-02-17,revenue calculation,1,Resolved
+T00155,M0036,2026-02-17,regulatory controls,2,Resolved
+T00156,M0037,2026-02-19,sales pipeline,3,Open
+T00157,M0037,2026-02-19,finance approval,5,Resolved
+T00158,M0038,2026-02-20,cloud migration,5,Resolved
+T00159,M0038,2026-02-20,access management,1,In Progress
+T00160,M0038,2026-02-20,forecast accuracy,5,Resolved
+T00161,M0038,2026-02-20,data quality,3,Open
+T00162,M0039,2026-02-21,invoice reconciliation,1,Resolved
+T00163,M0039,2026-02-21,API performance,6,Resolved
+T00164,M0039,2026-02-21,cloud migration,5,In Progress
+T00165,M0039,2026-02-21,vendor onboarding,1,Open
+T00166,M0039,2026-02-21,customer churn,3,Open
+T00167,M0039,2026-02-21,marketing attribution,2,Open
+T00168,M0040,2026-02-22,revenue calculation,1,Resolved
+T00169,M0040,2026-02-22,cloud migration,5,Resolved
+T00170,M0040,2026-02-22,vendor onboarding,1,Resolved
+T00171,M0041,2026-02-24,data quality,3,In Progress
+T00172,M0041,2026-02-24,forecast accuracy,5,In Progress
+T00173,M0041,2026-02-24,sales pipeline,3,In Progress
+T00174,M0041,2026-02-24,finance approval,5,In Progress
+T00175,M0041,2026-02-24,cloud migration,5,Resolved
+T00176,M0041,2026-02-24,invoice reconciliation,1,Resolved
+T00177,M0042,2026-02-25,finance approval,5,Resolved
+T00178,M0042,2026-02-25,marketing attribution,2,Resolved
+T00179,M0042,2026-02-25,sales pipeline,3,In Progress
+T00180,M0042,2026-02-25,invoice reconciliation,1,Resolved
+T00181,M0042,2026-02-25,data quality,3,In Progress
+T00182,M0043,2026-02-26,vendor onboarding,1,In Progress
+T00183,M0043,2026-02-26,model validation,6,Resolved
+T00184,M0043,2026-02-26,sales pipeline,3,Resolved
+T00185,M0043,2026-02-26,data quality,3,In Progress
+T00186,M0043,2026-02-26,customer churn,3,In Progress
+T00187,M0043,2026-02-26,product adoption,2,In Progress
+T00188,M0044,2026-02-27,customer churn,3,In Progress
+T00189,M0044,2026-02-27,cloud migration,5,Open
+T00190,M0044,2026-02-27,release readiness,4,Resolved
+T00191,M0044,2026-02-27,model validation,6,Resolved
+T00192,M0044,2026-02-27,regulatory controls,2,Open
+T00193,M0045,2026-03-01,forecast accuracy,5,Resolved
+T00194,M0045,2026-03-01,customer dashboard,2,Resolved
+T00195,M0045,2026-03-01,sales pipeline,3,Open
+T00196,M0045,2026-03-01,vendor onboarding,1,Resolved
+T00197,M0046,2026-03-02,access management,1,Open
+T00198,M0046,2026-03-02,regulatory controls,2,In Progress
+T00199,M0046,2026-03-02,data quality,3,Resolved
+T00200,M0047,2026-03-03,sales pipeline,3,Resolved
+T00201,M0047,2026-03-03,model validation,6,Resolved
+T00202,M0047,2026-03-03,product adoption,2,Resolved
+T00203,M0048,2026-03-04,cloud migration,5,Resolved
+T00204,M0048,2026-03-04,support backlog,4,Open
+T00205,M0048,2026-03-04,customer churn,3,Open
+T00206,M0048,2026-03-04,vendor onboarding,1,Resolved
+T00207,M0049,2026-03-06,invoice reconciliation,1,Open
+T00208,M0049,2026-03-06,data quality,3,In Progress
+T00209,M0049,2026-03-06,model validation,6,Open
+T00210,M0049,2026-03-06,API performance,6,Resolved
+T00211,M0049,2026-03-06,support backlog,4,Resolved
+T00212,M0050,2026-03-07,revenue calculation,1,Resolved
+T00213,M0050,2026-03-07,finance approval,5,In Progress
+T00214,M0050,2026-03-07,customer dashboard,2,Open
+T00215,M0050,2026-03-07,incident resolution,6,Resolved
+T00216,M0051,2026-03-08,data quality,3,Open
+T00217,M0051,2026-03-08,release readiness,4,In Progress
+T00218,M0051,2026-03-08,revenue calculation,1,Resolved
+T00219,M0051,2026-03-08,pricing experiment,4,Open
+T00220,M0051,2026-03-08,marketing attribution,2,In Progress
+T00221,M0052,2026-03-09,finance approval,5,Resolved
+T00222,M0052,2026-03-09,sales pipeline,3,Resolved
+T00223,M0052,2026-03-09,support backlog,4,In Progress
+T00224,M0052,2026-03-09,data quality,3,Open
+T00225,M0052,2026-03-09,incident resolution,6,In Progress
+T00226,M0052,2026-03-09,customer churn,3,In Progress
+T00227,M0053,2026-03-11,vendor onboarding,1,Resolved
+T00228,M0053,2026-03-11,support backlog,4,Open
+T00229,M0053,2026-03-11,regulatory controls,2,Resolved
+T00230,M0053,2026-03-11,model validation,6,Open
+T00231,M0053,2026-03-11,revenue calculation,1,Open
+T00232,M0053,2026-03-11,data quality,3,In Progress
+T00233,M0054,2026-03-12,customer churn,3,Resolved
+T00234,M0054,2026-03-12,revenue calculation,1,Resolved
+T00235,M0054,2026-03-12,customer dashboard,2,In Progress
+T00236,M0054,2026-03-12,model validation,6,In Progress
+T00237,M0054,2026-03-12,data quality,3,Resolved
+T00238,M0055,2026-03-13,forecast accuracy,5,In Progress
+T00239,M0055,2026-03-13,data quality,3,Resolved
+T00240,M0055,2026-03-13,release readiness,4,Open
+T00241,M0055,2026-03-13,product adoption,2,In Progress
+T00242,M0055,2026-03-13,customer dashboard,2,Resolved
+T00243,M0056,2026-03-14,access management,1,In Progress
+T00244,M0056,2026-03-14,model validation,6,Resolved
+T00245,M0056,2026-03-14,data quality,3,Open
+T00246,M0056,2026-03-14,pricing experiment,4,In Progress
+T00247,M0056,2026-03-14,incident resolution,6,Resolved
+T00248,M0057,2026-03-16,sales pipeline,3,Open
+T00249,M0057,2026-03-16,marketing attribution,2,Open
+T00250,M0057,2026-03-16,API performance,6,In Progress
+T00251,M0057,2026-03-16,finance approval,5,Resolved
+T00252,M0057,2026-03-16,regulatory controls,2,Open
+T00253,M0057,2026-03-16,product adoption,2,Open
+T00254,M0058,2026-03-17,cloud migration,5,In Progress
+T00255,M0058,2026-03-17,model validation,6,In Progress
+T00256,M0058,2026-03-17,invoice reconciliation,1,In Progress
+T00257,M0059,2026-03-18,invoice reconciliation,1,In Progress
+T00258,M0059,2026-03-18,regulatory controls,2,Open
+T00259,M0059,2026-03-18,data quality,3,In Progress
+T00260,M0059,2026-03-18,cloud migration,5,Open
+T00261,M0059,2026-03-18,access management,1,Resolved
+T00262,M0060,2026-03-19,revenue calculation,1,Open
+T00263,M0060,2026-03-19,model validation,6,Open
+T00264,M0060,2026-03-19,customer dashboard,2,Resolved
+T00265,M0060,2026-03-19,access management,1,Resolved
+T00266,M0060,2026-03-19,support backlog,4,In Progress
+T00267,M0061,2026-03-21,data quality,3,In Progress
+T00268,M0061,2026-03-21,regulatory controls,2,Resolved
+T00269,M0061,2026-03-21,incident resolution,6,Open
+T00270,M0062,2026-03-22,finance approval,5,Open
+T00271,M0062,2026-03-22,data quality,3,Open
+T00272,M0062,2026-03-22,release readiness,4,Open
+T00273,M0062,2026-03-22,support backlog,4,Open
+T00274,M0062,2026-03-22,product adoption,2,Open
+T00275,M0062,2026-03-22,vendor onboarding,1,Open
+T00276,M0063,2026-03-23,vendor onboarding,1,Open
+T00277,M0063,2026-03-23,incident resolution,6,Resolved
+T00278,M0063,2026-03-23,regulatory controls,2,In Progress
+T00279,M0063,2026-03-23,API performance,6,Open
+T00280,M0064,2026-03-24,customer churn,3,Resolved
+T00281,M0064,2026-03-24,regulatory controls,2,Resolved
+T00282,M0064,2026-03-24,incident resolution,6,In Progress
+T00283,M0064,2026-03-24,pricing experiment,4,In Progress
+T00284,M0064,2026-03-24,release readiness,4,Resolved
+T00285,M0065,2026-03-26,forecast accuracy,5,In Progress
+T00286,M0065,2026-03-26,pricing experiment,4,In Progress
+T00287,M0065,2026-03-26,revenue calculation,1,Resolved
+T00288,M0065,2026-03-26,customer churn,3,Open
+T00289,M0065,2026-03-26,access management,1,In Progress
+T00290,M0065,2026-03-26,cloud migration,5,Resolved
+T00291,M0066,2026-03-27,access management,1,In Progress
+T00292,M0066,2026-03-27,pricing experiment,4,Open
+T00293,M0066,2026-03-27,customer churn,3,Resolved
+T00294,M0066,2026-03-27,release readiness,4,In Progress
+T00295,M0067,2026-03-28,sales pipeline,3,In Progress
+T00296,M0067,2026-03-28,vendor onboarding,1,Resolved
+T00297,M0067,2026-03-28,finance approval,5,Resolved
+T00298,M0067,2026-03-28,support backlog,4,Open
+T00299,M0067,2026-03-28,customer dashboard,2,Resolved
+T00300,M0067,2026-03-28,invoice reconciliation,1,Open
+T00301,M0068,2026-03-29,cloud migration,5,Open
+T00302,M0068,2026-03-29,marketing attribution,2,Resolved
+T00303,M0068,2026-03-29,customer churn,3,In Progress
+T00304,M0068,2026-03-29,model validation,6,Resolved
+T00305,M0068,2026-03-29,data quality,3,Resolved
+T00306,M0069,2026-03-31,invoice reconciliation,1,Open
+T00307,M0069,2026-03-31,regulatory controls,2,In Progress
+T00308,M0069,2026-03-31,model validation,6,Open
+T00309,M0069,2026-03-31,vendor onboarding,1,Open
+T00310,M0070,2026-04-01,revenue calculation,1,Resolved
+T00311,M0070,2026-04-01,customer churn,3,Open
+T00312,M0070,2026-04-01,incident resolution,6,In Progress
+T00313,M0070,2026-04-01,forecast accuracy,5,Resolved
+T00314,M0070,2026-04-01,sales pipeline,3,Open
+T00315,M0071,2026-04-02,data quality,3,In Progress
+T00316,M0071,2026-04-02,access management,1,In Progress
+T00317,M0071,2026-04-02,vendor onboarding,1,In Progress
+T00318,M0071,2026-04-02,marketing attribution,2,In Progress
+T00319,M0071,2026-04-02,customer dashboard,2,Open
+T00320,M0072,2026-04-03,finance approval,5,Open
+T00321,M0072,2026-04-03,API performance,6,Resolved
+T00322,M0072,2026-04-03,model validation,6,In Progress
+T00323,M0073,2026-04-05,vendor onboarding,1,Resolved
+T00324,M0073,2026-04-05,revenue calculation,1,In Progress
+T00325,M0073,2026-04-05,finance approval,5,In Progress
+T00326,M0074,2026-04-06,customer churn,3,In Progress
+T00327,M0074,2026-04-06,invoice reconciliation,1,Resolved
+T00328,M0074,2026-04-06,incident resolution,6,In Progress
+T00329,M0074,2026-04-06,revenue calculation,1,In Progress
+T00330,M0074,2026-04-06,cloud migration,5,In Progress
+T00331,M0074,2026-04-06,product adoption,2,Resolved
+T00332,M0075,2026-04-07,forecast accuracy,5,Resolved
+T00333,M0075,2026-04-07,vendor onboarding,1,Open
+T00334,M0075,2026-04-07,pricing experiment,4,In Progress
+T00335,M0075,2026-04-07,API performance,6,Open
+T00336,M0076,2026-04-08,access management,1,In Progress
+T00337,M0076,2026-04-08,support backlog,4,Open
+T00338,M0076,2026-04-08,release readiness,4,In Progress
+T00339,M0076,2026-04-08,pricing experiment,4,Resolved
+T00340,M0076,2026-04-08,incident resolution,6,In Progress
+T00341,M0077,2026-04-10,sales pipeline,3,Resolved
+T00342,M0077,2026-04-10,marketing attribution,2,In Progress
+T00343,M0077,2026-04-10,forecast accuracy,5,In Progress
+T00344,M0077,2026-04-10,release readiness,4,Open
+T00345,M0077,2026-04-10,pricing experiment,4,Resolved
+T00346,M0077,2026-04-10,customer churn,3,Open
+T00347,M0078,2026-04-11,cloud migration,5,Open
+T00348,M0078,2026-04-11,invoice reconciliation,1,Resolved
+T00349,M0078,2026-04-11,revenue calculation,1,Resolved
+T00350,M0078,2026-04-11,forecast accuracy,5,Resolved
+T00351,M0079,2026-04-12,invoice reconciliation,1,Open
+T00352,M0079,2026-04-12,regulatory controls,2,Open
+T00353,M0079,2026-04-12,data quality,3,In Progress
+T00354,M0079,2026-04-12,forecast accuracy,5,In Progress
+T00355,M0079,2026-04-12,incident resolution,6,In Progress
+T00356,M0079,2026-04-12,cloud migration,5,In Progress
+T00357,M0080,2026-04-13,revenue calculation,1,Resolved
+T00358,M0080,2026-04-13,customer churn,3,Resolved
+T00359,M0080,2026-04-13,product adoption,2,Open
+T00360,M0080,2026-04-13,invoice reconciliation,1,Resolved
+T00361,M0081,2026-04-15,data quality,3,Open
+T00362,M0081,2026-04-15,finance approval,5,Open
+T00363,M0081,2026-04-15,API performance,6,In Progress
+T00364,M0081,2026-04-15,vendor onboarding,1,In Progress
+T00365,M0082,2026-04-16,finance approval,5,In Progress
+T00366,M0082,2026-04-16,customer dashboard,2,Resolved
+T00367,M0082,2026-04-16,regulatory controls,2,Resolved
+T00368,M0082,2026-04-16,model validation,6,In Progress
+T00369,M0083,2026-04-17,vendor onboarding,1,In Progress
+T00370,M0083,2026-04-17,finance approval,5,In Progress
+T00371,M0083,2026-04-17,access management,1,Resolved
+T00372,M0083,2026-04-17,API performance,6,In Progress
+T00373,M0084,2026-04-18,customer churn,3,Open
+T00374,M0084,2026-04-18,model validation,6,Resolved
+T00375,M0084,2026-04-18,invoice reconciliation,1,In Progress
+T00376,M0085,2026-04-20,forecast accuracy,5,In Progress
+T00377,M0085,2026-04-20,vendor onboarding,1,Resolved
+T00378,M0085,2026-04-20,release readiness,4,Resolved
+T00379,M0085,2026-04-20,support backlog,4,Open
+T00380,M0085,2026-04-20,product adoption,2,Resolved
+T00381,M0086,2026-04-21,access management,1,Resolved
+T00382,M0086,2026-04-21,sales pipeline,3,In Progress
+T00383,M0086,2026-04-21,finance approval,5,In Progress
+T00384,M0086,2026-04-21,customer dashboard,2,Open
+T00385,M0086,2026-04-21,invoice reconciliation,1,Resolved
+T00386,M0087,2026-04-22,sales pipeline,3,Resolved
+T00387,M0087,2026-04-22,pricing experiment,4,Open
+T00388,M0087,2026-04-22,incident resolution,6,In Progress
+T00389,M0088,2026-04-23,cloud migration,5,Resolved
+T00390,M0088,2026-04-23,data quality,3,Resolved
+T00391,M0088,2026-04-23,forecast accuracy,5,In Progress
+T00392,M0088,2026-04-23,marketing attribution,2,In Progress
+T00393,M0089,2026-04-25,invoice reconciliation,1,Open
+T00394,M0089,2026-04-25,customer dashboard,2,Open
+T00395,M0089,2026-04-25,vendor onboarding,1,Resolved
+T00396,M0090,2026-04-26,revenue calculation,1,In Progress
+T00397,M0090,2026-04-26,API performance,6,Resolved
+T00398,M0090,2026-04-26,vendor onboarding,1,Open
+T00399,M0090,2026-04-26,product adoption,2,In Progress
+T00400,M0091,2026-04-27,data quality,3,Resolved
+T00401,M0091,2026-04-27,forecast accuracy,5,In Progress
+T00402,M0091,2026-04-27,pricing experiment,4,Open
+T00403,M0092,2026-04-28,finance approval,5,In Progress
+T00404,M0092,2026-04-28,API performance,6,Resolved
+T00405,M0092,2026-04-28,model validation,6,In Progress
+T00406,M0092,2026-04-28,regulatory controls,2,Resolved
+T00407,M0092,2026-04-28,incident resolution,6,In Progress
+T00408,M0092,2026-04-28,revenue calculation,1,In Progress
+T00409,M0093,2026-04-30,vendor onboarding,1,Resolved
+T00410,M0093,2026-04-30,finance approval,5,Resolved
+T00411,M0093,2026-04-30,invoice reconciliation,1,In Progress
+T00412,M0093,2026-04-30,forecast accuracy,5,In Progress
+T00413,M0094,2026-05-01,customer churn,3,Open
+T00414,M0094,2026-05-01,vendor onboarding,1,Resolved
+T00415,M0094,2026-05-01,release readiness,4,In Progress
+T00416,M0094,2026-05-01,forecast accuracy,5,Resolved
+T00417,M0094,2026-05-01,product adoption,2,Resolved
+T00418,M0094,2026-05-01,customer dashboard,2,Open
+T00419,M0095,2026-05-02,forecast accuracy,5,Resolved
+T00420,M0095,2026-05-02,cloud migration,5,In Progress
+T00421,M0096,2026-05-03,access management,1,Resolved
+T00422,M0096,2026-05-03,vendor onboarding,1,Resolved
+T00423,M0096,2026-05-03,API performance,6,Open
+T00424,M0096,2026-05-03,regulatory controls,2,In Progress
+T00425,M0096,2026-05-03,support backlog,4,Resolved
+T00426,M0097,2026-05-05,sales pipeline,3,Open
+T00427,M0097,2026-05-05,finance approval,5,Open
+T00428,M0097,2026-05-05,customer dashboard,2,Open
+T00429,M0098,2026-05-06,cloud migration,5,Resolved
+T00430,M0098,2026-05-06,pricing experiment,4,In Progress
+T00431,M0098,2026-05-06,marketing attribution,2,Resolved
+T00432,M0099,2026-05-07,invoice reconciliation,1,Resolved
+T00433,M0099,2026-05-07,access management,1,In Progress
+T00434,M0099,2026-05-07,sales pipeline,3,In Progress
+T00435,M0099,2026-05-07,pricing experiment,4,Open
+T00436,M0099,2026-05-07,forecast accuracy,5,Open
+T00437,M0100,2026-05-08,revenue calculation,1,Open
+T00438,M0100,2026-05-08,cloud migration,5,In Progress
+T00439,M0100,2026-05-08,finance approval,5,Open
+T00440,M0100,2026-05-08,customer churn,3,Open
+T00441,M0101,2026-05-10,data quality,3,In Progress
+T00442,M0101,2026-05-10,cloud migration,5,In Progress
+T00443,M0101,2026-05-10,pricing experiment,4,Resolved
+T00444,M0102,2026-05-11,finance approval,5,In Progress
+T00445,M0102,2026-05-11,marketing attribution,2,Open
+T00446,M0102,2026-05-11,support backlog,4,Resolved
+T00447,M0102,2026-05-11,regulatory controls,2,Open
+T00448,M0103,2026-05-12,vendor onboarding,1,Open
+T00449,M0103,2026-05-12,marketing attribution,2,Resolved
+T00450,M0103,2026-05-12,regulatory controls,2,In Progress
+T00451,M0103,2026-05-12,access management,1,In Progress
+T00452,M0103,2026-05-12,invoice reconciliation,1,Open
+T00453,M0104,2026-05-13,customer churn,3,Resolved
+T00454,M0104,2026-05-13,access management,1,In Progress
+T00455,M0104,2026-05-13,regulatory controls,2,Resolved
+T00456,M0105,2026-05-15,forecast accuracy,5,Open
+T00457,M0105,2026-05-15,regulatory controls,2,Open
+T00458,M0105,2026-05-15,incident resolution,6,In Progress
+T00459,M0106,2026-05-16,access management,1,Resolved
+T00460,M0106,2026-05-16,API performance,6,Open
+T00461,M0106,2026-05-16,data quality,3,Resolved
+T00462,M0106,2026-05-16,incident resolution,6,In Progress
+T00463,M0106,2026-05-16,model validation,6,Resolved
+T00464,M0106,2026-05-16,forecast accuracy,5,In Progress
+T00465,M0107,2026-05-17,sales pipeline,3,Open
+T00466,M0107,2026-05-17,support backlog,4,In Progress
+T00467,M0107,2026-05-17,invoice reconciliation,1,In Progress
+T00468,M0108,2026-05-18,cloud migration,5,In Progress
+T00469,M0108,2026-05-18,invoice reconciliation,1,In Progress
+T00470,M0108,2026-05-18,marketing attribution,2,Resolved
+T00471,M0108,2026-05-18,API performance,6,Open
+T00472,M0108,2026-05-18,product adoption,2,In Progress
+T00473,M0109,2026-05-20,invoice reconciliation,1,Resolved
+T00474,M0109,2026-05-20,regulatory controls,2,Open
+T00475,M0109,2026-05-20,release readiness,4,Open
+T00476,M0109,2026-05-20,vendor onboarding,1,In Progress
+T00477,M0109,2026-05-20,access management,1,In Progress
+T00478,M0110,2026-05-21,revenue calculation,1,In Progress
+T00479,M0110,2026-05-21,release readiness,4,Resolved
+T00480,M0110,2026-05-21,API performance,6,Open
+T00481,M0111,2026-05-22,data quality,3,Open
+T00482,M0111,2026-05-22,access management,1,Open
+T00483,M0111,2026-05-22,cloud migration,5,In Progress
+T00484,M0111,2026-05-22,customer dashboard,2,In Progress
+T00485,M0111,2026-05-22,sales pipeline,3,Open
+T00486,M0112,2026-05-23,finance approval,5,In Progress
+T00487,M0112,2026-05-23,data quality,3,Resolved
+T00488,M0113,2026-05-25,vendor onboarding,1,In Progress
+T00489,M0113,2026-05-25,invoice reconciliation,1,In Progress
+T00490,M0113,2026-05-25,forecast accuracy,5,Resolved
+T00491,M0113,2026-05-25,regulatory controls,2,Resolved
+T00492,M0114,2026-05-26,customer churn,3,Resolved
+T00493,M0114,2026-05-26,data quality,3,In Progress
+T00494,M0114,2026-05-26,API performance,6,In Progress
+T00495,M0115,2026-05-27,forecast accuracy,5,In Progress
+T00496,M0115,2026-05-27,customer churn,3,Open
+T00497,M0115,2026-05-27,cloud migration,5,In Progress
+T00498,M0116,2026-05-28,access management,1,In Progress
+T00499,M0116,2026-05-28,pricing experiment,4,Resolved
+T00500,M0116,2026-05-28,invoice reconciliation,1,Resolved
+T00501,M0116,2026-05-28,product adoption,2,Resolved
+T00502,M0116,2026-05-28,sales pipeline,3,Open
+T00503,M0116,2026-05-28,cloud migration,5,Resolved
+T00504,M0117,2026-05-30,sales pipeline,3,Resolved
+T00505,M0117,2026-05-30,support backlog,4,Resolved
+T00506,M0117,2026-05-30,model validation,6,In Progress
+T00507,M0118,2026-05-31,cloud migration,5,Open
+T00508,M0118,2026-05-31,marketing attribution,2,Resolved
+T00509,M0118,2026-05-31,invoice reconciliation,1,Resolved
+T00510,M0118,2026-05-31,customer dashboard,2,Resolved
+T00511,M0119,2026-06-01,invoice reconciliation,1,Resolved
+T00512,M0119,2026-06-01,revenue calculation,1,In Progress
+T00513,M0119,2026-06-01,data quality,3,In Progress
+T00514,M0119,2026-06-01,product adoption,2,In Progress
+T00515,M0120,2026-06-02,revenue calculation,1,In Progress
+T00516,M0120,2026-06-02,invoice reconciliation,1,Resolved
+T00517,M0120,2026-06-02,cloud migration,5,Open
+T00518,M0120,2026-06-02,marketing attribution,2,In Progress
+T00519,M0120,2026-06-02,product adoption,2,In Progress
+T00520,M0120,2026-06-02,model validation,6,Open
+T00521,M0121,2026-06-04,data quality,3,In Progress
+T00522,M0121,2026-06-04,pricing experiment,4,Resolved
+T00523,M0121,2026-06-04,model validation,6,Resolved
+T00524,M0121,2026-06-04,sales pipeline,3,Open
+T00525,M0122,2026-06-05,finance approval,5,Resolved
+T00526,M0122,2026-06-05,sales pipeline,3,In Progress
+T00527,M0122,2026-06-05,data quality,3,Open
+T00528,M0122,2026-06-05,model validation,6,Resolved
+T00529,M0123,2026-06-06,vendor onboarding,1,In Progress
+T00530,M0123,2026-06-06,incident resolution,6,Resolved
+T00531,M0123,2026-06-06,data quality,3,In Progress
+T00532,M0123,2026-06-06,support backlog,4,In Progress
+T00533,M0123,2026-06-06,invoice reconciliation,1,Open
+T00534,M0124,2026-06-07,customer churn,3,Resolved
+T00535,M0124,2026-06-07,vendor onboarding,1,In Progress
+T00536,M0124,2026-06-07,customer dashboard,2,In Progress
+T00537,M0124,2026-06-07,API performance,6,Resolved
+T00538,M0124,2026-06-07,incident resolution,6,Resolved
+T00539,M0124,2026-06-07,regulatory controls,2,Open
+T00540,M0125,2026-06-09,forecast accuracy,5,In Progress
+T00541,M0125,2026-06-09,incident resolution,6,In Progress
+T00542,M0126,2026-06-10,access management,1,Resolved
+T00543,M0126,2026-06-10,incident resolution,6,Open
+T00544,M0126,2026-06-10,sales pipeline,3,Resolved
+T00545,M0127,2026-06-11,sales pipeline,3,Resolved
+T00546,M0127,2026-06-11,regulatory controls,2,Resolved
+T00547,M0127,2026-06-11,access management,1,In Progress
+T00548,M0127,2026-06-11,marketing attribution,2,Resolved
+T00549,M0128,2026-06-12,cloud migration,5,In Progress
+T00550,M0128,2026-06-12,regulatory controls,2,Open
+T00551,M0128,2026-06-12,support backlog,4,Resolved
+T00552,M0128,2026-06-12,model validation,6,Resolved
+T00553,M0128,2026-06-12,sales pipeline,3,Open
+T00554,M0129,2026-06-14,invoice reconciliation,1,In Progress
+T00555,M0129,2026-06-14,support backlog,4,Resolved
+T00556,M0129,2026-06-14,sales pipeline,3,In Progress
+T00557,M0129,2026-06-14,release readiness,4,In Progress
+T00558,M0129,2026-06-14,revenue calculation,1,In Progress
+T00559,M0130,2026-06-15,revenue calculation,1,Resolved
+T00560,M0130,2026-06-15,invoice reconciliation,1,Open
+T00561,M0130,2026-06-15,support backlog,4,Open
+T00562,M0130,2026-06-15,regulatory controls,2,Resolved
+T00563,M0131,2026-06-16,data quality,3,In Progress
+T00564,M0131,2026-06-16,vendor onboarding,1,Resolved
+T00565,M0131,2026-06-16,release readiness,4,In Progress
+T00566,M0131,2026-06-16,incident resolution,6,Resolved
+T00567,M0131,2026-06-16,revenue calculation,1,Open
+T00568,M0132,2026-06-17,finance approval,5,Open
+T00569,M0132,2026-06-17,regulatory controls,2,Resolved
+T00570,M0133,2026-06-19,vendor onboarding,1,Resolved
+T00571,M0133,2026-06-19,data quality,3,In Progress
+T00572,M0133,2026-06-19,marketing attribution,2,In Progress
+T00573,M0133,2026-06-19,pricing experiment,4,Resolved
+T00574,M0133,2026-06-19,customer churn,3,Resolved
+T00575,M0133,2026-06-19,cloud migration,5,In Progress
+T00576,M0134,2026-06-20,customer churn,3,Resolved
+T00577,M0134,2026-06-20,incident resolution,6,Resolved
+T00578,M0134,2026-06-20,API performance,6,In Progress
+T00579,M0134,2026-06-20,finance approval,5,Resolved
+T00580,M0134,2026-06-20,revenue calculation,1,Resolved
+T00581,M0135,2026-06-21,forecast accuracy,5,Resolved
+T00582,M0135,2026-06-21,support backlog,4,Resolved
+T00583,M0135,2026-06-21,marketing attribution,2,Open
+T00584,M0136,2026-06-22,access management,1,Resolved
+T00585,M0136,2026-06-22,forecast accuracy,5,Resolved
+T00586,M0136,2026-06-22,invoice reconciliation,1,In Progress
+T00587,M0137,2026-06-24,sales pipeline,3,Open
+T00588,M0137,2026-06-24,vendor onboarding,1,Open
+T00589,M0137,2026-06-24,finance approval,5,Resolved
+T00590,M0137,2026-06-24,product adoption,2,Open
+T00591,M0137,2026-06-24,pricing experiment,4,In Progress
+T00592,M0137,2026-06-24,API performance,6,In Progress
+T00593,M0138,2026-06-25,cloud migration,5,In Progress
+T00594,M0138,2026-06-25,access management,1,Resolved
+T00595,M0138,2026-06-25,data quality,3,Resolved
+T00596,M0138,2026-06-25,revenue calculation,1,In Progress
+T00597,M0138,2026-06-25,release readiness,4,Resolved
+T00598,M0138,2026-06-25,marketing attribution,2,Open
+T00599,M0139,2026-06-26,invoice reconciliation,1,Resolved
+T00600,M0139,2026-06-26,cloud migration,5,Resolved
+T00601,M0139,2026-06-26,customer churn,3,Resolved
+T00602,M0139,2026-06-26,sales pipeline,3,Open
+T00603,M0139,2026-06-26,access management,1,In Progress
+T00604,M0139,2026-06-26,support backlog,4,In Progress
+T00605,M0140,2026-06-27,revenue calculation,1,Resolved
+T00606,M0140,2026-06-27,incident resolution,6,In Progress
+T00607,M0140,2026-06-27,marketing attribution,2,Open
+T00608,M0140,2026-06-27,forecast accuracy,5,Resolved
+T00609,M0140,2026-06-27,pricing experiment,4,In Progress
+T00610,M0140,2026-06-27,regulatory controls,2,Resolved
+T00611,M0141,2026-06-29,data quality,3,In Progress
+T00612,M0141,2026-06-29,access management,1,Resolved
+T00613,M0141,2026-06-29,product adoption,2,Open
+T00614,M0141,2026-06-29,API performance,6,In Progress
+T00615,M0141,2026-06-29,invoice reconciliation,1,Open
+T00616,M0142,2026-06-30,finance approval,5,Open
+T00617,M0142,2026-06-30,customer dashboard,2,Resolved
+T00618,M0142,2026-06-30,data quality,3,Resolved
+T00619,M0142,2026-06-30,vendor onboarding,1,Resolved
+T00620,M0142,2026-06-30,access management,1,Open
+T00621,M0143,2026-07-01,vendor onboarding,1,Resolved
+T00622,M0143,2026-07-01,revenue calculation,1,Open
+T00623,M0143,2026-07-01,data quality,3,In Progress
+T00624,M0143,2026-07-01,forecast accuracy,5,Open
+T00625,M0143,2026-07-01,customer dashboard,2,In Progress
+T00626,M0143,2026-07-01,product adoption,2,Open
+T00627,M0144,2026-07-02,customer churn,3,Open
+T00628,M0144,2026-07-02,marketing attribution,2,In Progress
+T00629,M0144,2026-07-02,release readiness,4,Resolved
+T00630,M0144,2026-07-02,access management,1,Open
+T00631,M0145,2026-07-04,forecast accuracy,5,Open
+T00632,M0145,2026-07-04,customer dashboard,2,Resolved
+T00633,M0145,2026-07-04,pricing experiment,4,Resolved
+T00634,M0145,2026-07-04,invoice reconciliation,1,Open
+T00635,M0145,2026-07-04,access management,1,In Progress
+T00636,M0146,2026-07-05,access management,1,Resolved
+T00637,M0146,2026-07-05,API performance,6,Resolved
+T00638,M0146,2026-07-05,support backlog,4,In Progress
+T00639,M0146,2026-07-05,revenue calculation,1,In Progress
+T00640,M0146,2026-07-05,product adoption,2,Resolved
+T00641,M0147,2026-07-06,sales pipeline,3,Resolved
+T00642,M0147,2026-07-06,vendor onboarding,1,Open
+T00643,M0147,2026-07-06,forecast accuracy,5,Resolved
+T00644,M0147,2026-07-06,regulatory controls,2,Resolved
+T00645,M0147,2026-07-06,marketing attribution,2,In Progress
+T00646,M0148,2026-07-07,cloud migration,5,Resolved
+T00647,M0148,2026-07-07,marketing attribution,2,In Progress
+T00648,M0148,2026-07-07,forecast accuracy,5,In Progress
+T00649,M0148,2026-07-07,finance approval,5,Open
+T00650,M0148,2026-07-07,customer dashboard,2,Resolved
+T00651,M0148,2026-07-07,customer churn,3,Resolved
+T00652,M0149,2026-07-09,invoice reconciliation,1,Open
+T00653,M0149,2026-07-09,data quality,3,In Progress
+T00654,M0149,2026-07-09,forecast accuracy,5,In Progress
+T00655,M0149,2026-07-09,marketing attribution,2,In Progress
+T00656,M0149,2026-07-09,vendor onboarding,1,In Progress
+T00657,M0150,2026-07-10,revenue calculation,1,Resolved
+T00658,M0150,2026-07-10,support backlog,4,In Progress
+T00659,M0150,2026-07-10,finance approval,5,Resolved
+T00660,M0150,2026-07-10,invoice reconciliation,1,Resolved

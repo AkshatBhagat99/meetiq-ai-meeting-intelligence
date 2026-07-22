@@ -1,0 +1,102 @@
+Zoey Williams: The team discussed whether to resolve the data mapping issue.
+Ella Kim: Is the customer impact already quantified?
+Benjamin Davis: The team is working through the remaining test cases.
+Ella Kim: The team discussed whether to complete the root-cause analysis.
+Noah Garcia: Two teams are contributing data to this workflow.
+Ella Kim: The team confirmed we will remove duplicate approval steps.
+Benjamin Davis: There are no additional comments on this section.
+Jack Johnson: The team reviewed the current status and supporting evidence.
+Benjamin Davis: Two teams are contributing data to this workflow.
+Aubrey Anderson: The customer feedback has been added to the project notes.
+Zoey Williams: This topic was also discussed in the previous weekly review.
+Zoey Williams: The current trend is broadly consistent with last month.
+Jack Johnson: Two teams are contributing data to this workflow.
+Benjamin Davis: The current issue may delay delivery because the API latency may reduce conversion.
+Aubrey Anderson: Jack will create the rollback plan by February 03, 2026.
+Benjamin Davis: The team is working through the remaining test cases.
+Benjamin Davis: I will document the business rules by January 31, 2026.
+Jack Johnson: There is a risk that the API latency may reduce conversion.
+Jack Johnson: The current issue may delay delivery because the support backlog may breach the SLA.
+Zoey Williams: The decision is to replace the legacy data source.
+Ella Kim: The current trend is broadly consistent with last month.
+Noah Garcia: What is blocking the vendor feed?
+Zoey Williams: The issue affects a limited pilot group and not all customers.
+Ella Kim: There are no additional comments on this section.
+Noah Garcia: The current trend is broadly consistent with last month.
+Zoey Williams: The current issue may delay delivery because the current query may understate revenue.
+Ella Kim: The latest dashboard refresh completed successfully.
+Benjamin Davis: The metric improved after the most recent data correction.
+Aubrey Anderson: The next agenda item covers delivery dependencies.
+Noah Garcia: The decision is to adopt the proposed API contract.
+Ella Kim: How many customers are affected?
+Aubrey Anderson: The team agreed that the existing source remains authoritative.
+Ella Kim: The team reviewed the current status and supporting evidence.
+Benjamin Davis: The team is working through the remaining test cases.
+Aubrey Anderson: Should we extend the experiment?
+Jack Johnson: Finance will provide the final definition after validation.
+Jack Johnson: This topic was also discussed in the previous weekly review.
+Aubrey Anderson: The latest dashboard refresh completed successfully.
+Jack Johnson: This topic was also discussed in the previous weekly review.
+Noah Garcia: The team discussed whether to create the rollback plan.
+Zoey Williams: The metric improved after the most recent data correction.
+Benjamin Davis: There are no additional comments on this section.
+Ella Kim: The team reviewed the current status and supporting evidence.
+Benjamin Davis: The team discussed whether to test the API response.
+Noah Garcia: The customer feedback has been added to the project notes.
+Zoey Williams: The team is working through the remaining test cases.
+Benjamin Davis: Jack will prepare the release checklist by January 20, 2026.
+Aubrey Anderson: Is the customer impact already quantified?
+Benjamin Davis: The team reviewed the current status and supporting evidence.
+Jack Johnson: The metric improved after the most recent data correction.
+Benjamin Davis: There are no additional comments on this section.
+Noah Garcia: Should we extend the experiment?
+Jack Johnson: The owner confirmed the answer in the project documentation.
+Noah Garcia: The team reviewed the current status and supporting evidence.
+Aubrey Anderson: Zoey will update the forecast model by next Wednesday.
+Aubrey Anderson: There is a risk that the support backlog may breach the SLA.
+Jack Johnson: The metric improved after the most recent data correction.
+Ella Kim: Two teams are contributing data to this workflow.
+Zoey Williams: There is a risk that missing approvals may block deployment.
+Noah Garcia: The process currently includes a manual verification step.
+Zoey Williams: The team reviewed the current status and supporting evidence.
+Zoey Williams: The team discussed whether to confirm the control threshold.
+Benjamin Davis: The current trend is broadly consistent with last month.
+Aubrey Anderson: The process currently includes a manual verification step.
+Jack Johnson: The current trend is broadly consistent with last month.
+Aubrey Anderson: The team discussed whether to review the SQL calculation.
+Benjamin Davis: The team is working through the remaining test cases.
+Ella Kim: The latest dashboard refresh completed successfully.
+Zoey Williams: We agreed to prioritize the customer-impacting defects.
+Ella Kim: Two teams are contributing data to this workflow.
+Aubrey Anderson: The team discussed whether to review the metric definition.
+Aubrey Anderson: I will complete the root-cause analysis by next Wednesday.
+Ella Kim: Let me update the forecast model before January 21, 2026.
+Ella Kim: Zoey will update the forecast model by Thursday.
+Zoey Williams: The process currently includes a manual verification step.
+Benjamin Davis: The current issue may delay delivery because the customer escalation could increase churn.
+Benjamin Davis: The customer feedback has been added to the project notes.
+Zoey Williams: The next agenda item covers delivery dependencies.
+Zoey Williams: The customer feedback has been added to the project notes.
+Ella Kim: Let me close the open support tickets before Thursday.
+Zoey Williams: The team is working through the remaining test cases.
+Aubrey Anderson: The next agenda item covers delivery dependencies.
+Zoey Williams: The customer feedback has been added to the project notes.
+Noah Garcia: There are no additional comments on this section.
+Benjamin Davis: The current trend is broadly consistent with last month.
+Jack Johnson: When will testing be completed?
+Noah Garcia: The owner confirmed the answer in the project documentation.
+Zoey Williams: The team is working through the remaining test cases.
+Jack Johnson: The next agenda item covers delivery dependencies.
+Noah Garcia: The customer feedback has been added to the project notes.
+Ella Kim: The next agenda item covers delivery dependencies.
+Zoey Williams: The process currently includes a manual verification step.
+Aubrey Anderson: Why did the metric change this week?
+Zoey Williams: This topic was also discussed in the previous weekly review.
+Jack Johnson: The process currently includes a manual verification step.
+Benjamin Davis: We agreed to replace the legacy data source.
+Ella Kim: Has Compliance approved the control?
+Benjamin Davis: The metric improved after the most recent data correction.
+Benjamin Davis: The customer feedback has been added to the project notes.
+Noah Garcia: Ella will complete the root-cause analysis by Thursday.
+Jack Johnson: The next agenda item covers delivery dependencies.
+Benjamin Davis: The team discussed whether to share the experiment results.

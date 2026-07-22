@@ -1,0 +1,102 @@
+Scarlett Brown: This topic was also discussed in the previous weekly review.
+Sebastian Thomas: We are blocked by a dependency because the vendor feed could arrive late.
+Scarlett Brown: The process currently includes a manual verification step.
+Benjamin Davis: The initial analysis is available in the shared folder.
+Ella Kim: Let me publish the testing evidence before January 27, 2026.
+Benjamin Davis: The metric improved after the most recent data correction.
+Luna Garcia: Who owns the final validation?
+David Brown: The team is working through the remaining test cases.
+Benjamin Davis: There are no additional comments on this section.
+Sophia Brown: The next agenda item covers delivery dependencies.
+Luke Perez: Two teams are contributing data to this workflow.
+Benjamin Davis: The team is working through the remaining test cases.
+Grace Brown: This topic was also discussed in the previous weekly review.
+Scarlett Brown: The process currently includes a manual verification step.
+Ella Kim: Is the customer impact already quantified?
+Luna Garcia: The team agreed that the existing source remains authoritative.
+David Brown: Scarlett will complete the root-cause analysis by next Wednesday.
+David Brown: We agreed to use the standardized revenue definition.
+Sebastian Thomas: I will publish the testing evidence by tomorrow.
+Luke Perez: The customer feedback has been added to the project notes.
+Sophia Brown: Let me contact Finance for approval before next Saturday.
+Luke Perez: The customer feedback has been added to the project notes.
+Scarlett Brown: The team discussed whether to validate the source data.
+Scarlett Brown: The decision is to use weekly rather than monthly reporting.
+Benjamin Davis: Two teams are contributing data to this workflow.
+Sophia Brown: The metric improved after the most recent data correction.
+David Brown: The team discussed whether to close the open support tickets.
+Sophia Brown: The team discussed whether to update the forecast model.
+Ella Kim: Let me review the SQL calculation before January 22, 2026.
+Sophia Brown: Luke will document the business rules by January 22, 2026.
+Ella Kim: The latest dashboard refresh completed successfully.
+Luke Perez: The customer feedback has been added to the project notes.
+Scarlett Brown: The next agenda item covers delivery dependencies.
+Ella Kim: The team is working through the remaining test cases.
+Ella Kim: We agreed to proceed with the phased rollout.
+Luke Perez: The next agenda item covers delivery dependencies.
+Scarlett Brown: The latest dashboard refresh completed successfully.
+Luke Perez: The next agenda item covers delivery dependencies.
+Grace Brown: We are blocked by a dependency because the vendor feed could arrive late.
+Grace Brown: The decision is to escalate critical controls within 24 hours.
+Ella Kim: The team confirmed we will replace the legacy data source.
+Ella Kim: The customer feedback has been added to the project notes.
+Luna Garcia: The next agenda item covers delivery dependencies.
+David Brown: The metric improved after the most recent data correction.
+Scarlett Brown: The team is working through the remaining test cases.
+Luke Perez: The customer feedback has been added to the project notes.
+Luke Perez: Let me publish the testing evidence before January 31, 2026.
+Luke Perez: The team confirmed we will proceed with the phased rollout.
+Benjamin Davis: This topic was also discussed in the previous weekly review.
+Benjamin Davis: The current trend is broadly consistent with last month.
+Luke Perez: I will share the experiment results by next Wednesday.
+Benjamin Davis: Has Compliance approved the control?
+Luna Garcia: The team discussed whether to prepare the release checklist.
+Ella Kim: The team is working through the remaining test cases.
+David Brown: Who owns the final validation?
+Luke Perez: The team agreed that the existing source remains authoritative.
+Scarlett Brown: There are no additional comments on this section.
+Ella Kim: We agreed to adopt the proposed API contract.
+Grace Brown: The initial analysis is available in the shared folder.
+Luke Perez: The process currently includes a manual verification step.
+Luna Garcia: Which data source should be treated as authoritative?
+Ella Kim: The issue affects a limited pilot group and not all customers.
+Scarlett Brown: The process currently includes a manual verification step.
+Luke Perez: The customer feedback has been added to the project notes.
+Sophia Brown: The team is working through the remaining test cases.
+Grace Brown: The team discussed whether to share the experiment results.
+Grace Brown: I will resolve the data mapping issue by January 20, 2026.
+Luke Perez: The next agenda item covers delivery dependencies.
+Ella Kim: The current trend is broadly consistent with last month.
+Grace Brown: The next agenda item covers delivery dependencies.
+Grace Brown: The team reviewed the current status and supporting evidence.
+Scarlett Brown: The latest dashboard refresh completed successfully.
+Ella Kim: What is blocking the vendor feed?
+David Brown: Finance will provide the final definition after validation.
+Benjamin Davis: The process currently includes a manual verification step.
+Benjamin Davis: Why did the metric change this week?
+David Brown: The owner confirmed the answer in the project documentation.
+Benjamin Davis: The team is working through the remaining test cases.
+Scarlett Brown: The initial analysis is available in the shared folder.
+Scarlett Brown: The process currently includes a manual verification step.
+Luke Perez: The latest dashboard refresh completed successfully.
+David Brown: Two teams are contributing data to this workflow.
+Scarlett Brown: The team discussed whether to create the rollback plan.
+Sebastian Thomas: Two teams are contributing data to this workflow.
+Sebastian Thomas: Let me test the API response before January 31, 2026.
+David Brown: Two teams are contributing data to this workflow.
+Ella Kim: The next agenda item covers delivery dependencies.
+Ella Kim: The team discussed whether to validate the source data.
+Sophia Brown: The team reviewed the current status and supporting evidence.
+Benjamin Davis: This topic was also discussed in the previous weekly review.
+Sebastian Thomas: The team is working through the remaining test cases.
+David Brown: The customer feedback has been added to the project notes.
+Luna Garcia: The process currently includes a manual verification step.
+Grace Brown: The customer feedback has been added to the project notes.
+Luke Perez: The team confirmed we will use the standardized revenue definition.
+Grace Brown: The process currently includes a manual verification step.
+Scarlett Brown: Two teams are contributing data to this workflow.
+Sebastian Thomas: There are no additional comments on this section.
+Luna Garcia: The metric improved after the most recent data correction.
+David Brown: Is the customer impact already quantified?
+Ella Kim: Sebastian will share the experiment results by February 01, 2026.
+Ella Kim: The metric improved after the most recent data correction.

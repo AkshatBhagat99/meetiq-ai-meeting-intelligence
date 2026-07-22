@@ -1,0 +1,103 @@
+Mia Anderson: The team is working through the remaining test cases.
+Benjamin Johnson: The team discussed whether to test the API response.
+Mia Anderson: The team discussed whether to validate the source data.
+Mia Anderson: This topic was also discussed in the previous weekly review.
+Hannah Brown: The team discussed whether to send the updated report.
+Benjamin Johnson: Let me prepare the release checklist before next Monday.
+Mia Anderson: The customer feedback has been added to the project notes.
+Mia Anderson: The metric improved after the most recent data correction.
+Chloe Garcia: Two teams are contributing data to this workflow.
+Henry Patel: There are no additional comments on this section.
+Benjamin Johnson: This topic was also discussed in the previous weekly review.
+Hannah Brown: The initial analysis is available in the shared folder.
+Hannah Brown: The team discussed whether to refresh the dashboard dataset.
+Benjamin Johnson: I will schedule the customer follow-up by next Thursday.
+Hannah Brown: The team discussed whether to document the business rules.
+Hannah Brown: The team discussed whether to share the experiment results.
+Benjamin Johnson: The next agenda item covers delivery dependencies.
+Hannah Brown: The customer feedback has been added to the project notes.
+Henry Patel: The customer feedback has been added to the project notes.
+Hannah Brown: The customer feedback has been added to the project notes.
+Mia Anderson: The team confirmed we will delay the release until testing is complete.
+Mia Anderson: The team reviewed the current status and supporting evidence.
+Henry Patel: The team reviewed the current status and supporting evidence.
+Mia Anderson: The team reviewed the current status and supporting evidence.
+Benjamin Johnson: The metric improved after the most recent data correction.
+Mia Anderson: The process currently includes a manual verification step.
+Chloe Garcia: The metric improved after the most recent data correction.
+Mia Anderson: The next agenda item covers delivery dependencies.
+Benjamin Johnson: The team confirmed we will run the experiment for two additional weeks.
+Mia Anderson: The next agenda item covers delivery dependencies.
+Mia Anderson: The team reviewed the current status and supporting evidence.
+Hannah Brown: Two teams are contributing data to this workflow.
+Mia Anderson: The team discussed whether to document the business rules.
+Mia Anderson: Can the release proceed without Finance approval?
+Chloe Garcia: The latest dashboard refresh completed successfully.
+Benjamin Johnson: The latest dashboard refresh completed successfully.
+Henry Patel: The decision is to delay the release until testing is complete.
+Henry Patel: How will we measure success?
+Henry Patel: Let me contact Finance for approval before February 02, 2026.
+Hannah Brown: I will reconcile the invoice file by January 30, 2026.
+Hannah Brown: How many customers are affected?
+Hannah Brown: The issue affects a limited pilot group and not all customers.
+Chloe Garcia: The customer feedback has been added to the project notes.
+Benjamin Johnson: We agreed to remove duplicate approval steps.
+Benjamin Johnson: The next agenda item covers delivery dependencies.
+Henry Patel: The decision is to use weekly rather than monthly reporting.
+Henry Patel: This topic was also discussed in the previous weekly review.
+Hannah Brown: The latest dashboard refresh completed successfully.
+Mia Anderson: Henry will schedule the customer follow-up by February 08, 2026.
+Hannah Brown: Let me validate the source data before February 06, 2026.
+Henry Patel: The next agenda item covers delivery dependencies.
+Chloe Garcia: Chloe will schedule the customer follow-up by January 31, 2026.
+Mia Anderson: Should we extend the experiment?
+Benjamin Johnson: The owner confirmed the answer in the project documentation.
+Chloe Garcia: Has Compliance approved the control?
+Benjamin Johnson: Finance will provide the final definition after validation.
+Benjamin Johnson: The customer feedback has been added to the project notes.
+Henry Patel: Mia will share the experiment results by February 10, 2026.
+Mia Anderson: The current trend is broadly consistent with last month.
+Chloe Garcia: The team discussed whether to test the API response.
+Benjamin Johnson: The current issue may delay delivery because the support backlog may breach the SLA.
+Mia Anderson: The initial analysis is available in the shared folder.
+Benjamin Johnson: The team discussed whether to schedule the customer follow-up.
+Mia Anderson: Is the customer impact already quantified?
+Henry Patel: The team is working through the remaining test cases.
+Hannah Brown: What is blocking the vendor feed?
+Benjamin Johnson: Finance will provide the final definition after validation.
+Hannah Brown: The customer feedback has been added to the project notes.
+Chloe Garcia: The latest dashboard refresh completed successfully.
+Hannah Brown: The initial analysis is available in the shared folder.
+Benjamin Johnson: The initial analysis is available in the shared folder.
+Mia Anderson: There are no additional comments on this section.
+Henry Patel: The current trend is broadly consistent with last month.
+Hannah Brown: Henry will share the experiment results by Tuesday.
+Henry Patel: Two teams are contributing data to this workflow.
+Benjamin Johnson: There are no additional comments on this section.
+Henry Patel: I will update the Jira story by January 30, 2026.
+Henry Patel: The team reviewed the current status and supporting evidence.
+Henry Patel: The next agenda item covers delivery dependencies.
+Hannah Brown: The customer feedback has been added to the project notes.
+Benjamin Johnson: The next agenda item covers delivery dependencies.
+Chloe Garcia: The decision is to remove duplicate approval steps.
+Benjamin Johnson: Two teams are contributing data to this workflow.
+Henry Patel: The decision is to proceed with the phased rollout.
+Hannah Brown: The decision is to keep the existing pricing model for this quarter.
+Henry Patel: The process currently includes a manual verification step.
+Mia Anderson: The team discussed whether to share the experiment results.
+Benjamin Johnson: The team discussed whether to review the metric definition.
+Mia Anderson: There are no additional comments on this section.
+Benjamin Johnson: The team reviewed the current status and supporting evidence.
+Henry Patel: This topic was also discussed in the previous weekly review.
+Chloe Garcia: The team discussed whether to send the updated report.
+Benjamin Johnson: The team discussed whether to update the forecast model.
+Hannah Brown: The team discussed whether to create the rollback plan.
+Chloe Garcia: The initial analysis is available in the shared folder.
+Hannah Brown: Hannah will create the rollback plan by February 05, 2026.
+Henry Patel: The latest dashboard refresh completed successfully.
+Chloe Garcia: The next agenda item covers delivery dependencies.
+Benjamin Johnson: The team is working through the remaining test cases.
+Hannah Brown: The next agenda item covers delivery dependencies.
+Henry Patel: The team discussed whether to review the SQL calculation.
+Chloe Garcia: There are no additional comments on this section.
+Mia Anderson: We agreed to escalate critical controls within 24 hours.

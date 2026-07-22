@@ -1,0 +1,891 @@
+risk_id,meeting_id,source_transcript_id,risk_description,probability,impact,risk_score,severity,owner_id,owner_name,status,identified_date,blocker_age_days
+R00001,M0001,TR000002,the vendor feed could arrive late,5,2,10,Medium,P030,Sebastian Thomas,Open,2026-01-05,1
+R00002,M0001,TR000039,the vendor feed could arrive late,2,5,10,Medium,P041,Grace Brown,Mitigating,2026-01-05,40
+R00003,M0002,TR000116,the API latency may reduce conversion,2,2,4,Low,P002,Benjamin Davis,Mitigating,2026-01-06,44
+R00004,M0002,TR000120,the API latency may reduce conversion,3,5,15,High,P004,Jack Johnson,Open,2026-01-06,46
+R00005,M0002,TR000121,the support backlog may breach the SLA,4,3,12,High,P004,Jack Johnson,Open,2026-01-06,46
+R00006,M0002,TR000128,the current query may understate revenue,1,5,5,Low,P039,Zoey Williams,Closed,2026-01-06,38
+R00007,M0002,TR000158,the support backlog may breach the SLA,2,3,6,Medium,P010,Aubrey Anderson,Mitigating,2026-01-06,51
+R00008,M0002,TR000161,missing approvals may block deployment,5,2,10,Medium,P039,Zoey Williams,Mitigating,2026-01-06,34
+R00009,M0002,TR000178,the customer escalation could increase churn,2,4,8,Medium,P002,Benjamin Davis,Mitigating,2026-01-06,64
+R00010,M0003,TR000221,the vendor feed could arrive late,3,5,15,High,P045,Benjamin Johnson,Open,2026-01-07,36
+R00011,M0003,TR000228,the forecast error may impact planning,5,3,15,High,P021,Lily Davis,Mitigating,2026-01-07,16
+R00012,M0003,TR000242,the control gap could create an audit issue,1,5,5,Low,P033,Wyatt Moore,Mitigating,2026-01-07,30
+R00013,M0003,TR000272,missing approvals may block deployment,4,5,20,Critical,P011,Chloe Garcia,Open,2026-01-07,37
+R00014,M0003,TR000284,the current query may understate revenue,5,3,15,High,P007,Layla Davis,Open,2026-01-07,56
+R00015,M0003,TR000299,the API latency may reduce conversion,4,5,20,Critical,P050,Lily Brown,Open,2026-01-07,44
+R00016,M0003,TR000324,the API latency may reduce conversion,5,2,10,Medium,P020,Ella Kim,Open,2026-01-07,40
+R00017,M0004,TR000375,the data mismatch may delay the release,3,4,12,High,P012,Grace Martinez,Closed,2026-01-08,11
+R00018,M0004,TR000387,missing approvals may block deployment,4,2,8,Medium,P011,Chloe Garcia,Closed,2026-01-08,54
+R00019,M0004,TR000388,limited test coverage could cause production defects,3,2,6,Medium,P048,Avery Martin,Mitigating,2026-01-08,32
+R00020,M0004,TR000396,the customer escalation could increase churn,4,3,12,High,P012,Grace Martinez,Open,2026-01-08,12
+R00021,M0004,TR000425,the forecast error may impact planning,3,5,15,High,P011,Chloe Garcia,Closed,2026-01-08,10
+R00022,M0004,TR000441,limited test coverage could cause production defects,4,3,12,High,P014,David Wilson,Open,2026-01-08,31
+R00023,M0005,TR000463,the support backlog may breach the SLA,4,2,8,Medium,P017,Luna Garcia,Closed,2026-01-10,28
+R00024,M0005,TR000514,the migration dependency may affect the launch date,3,4,12,High,P010,Aubrey Anderson,Mitigating,2026-01-10,59
+R00025,M0005,TR000541,the control gap could create an audit issue,4,3,12,High,P009,Daniel Martinez,Mitigating,2026-01-10,45
+R00026,M0005,TR000542,the experiment sample may be too small,4,5,20,Critical,P009,Daniel Martinez,Open,2026-01-10,52
+R00027,M0006,TR000595,the forecast error may impact planning,2,3,6,Medium,P024,Mia Anderson,Open,2026-01-11,32
+R00028,M0006,TR000611,the data mismatch may delay the release,3,2,6,Medium,P040,Sofia Wilson,Mitigating,2026-01-11,35
+R00029,M0006,TR000615,the control gap could create an audit issue,2,2,4,Low,P004,Jack Johnson,Mitigating,2026-01-11,35
+R00030,M0006,TR000648,the customer escalation could increase churn,3,3,9,Medium,P024,Mia Anderson,Open,2026-01-11,13
+R00031,M0007,TR000700,the API latency may reduce conversion,1,3,3,Low,P030,Sebastian Thomas,Mitigating,2026-01-12,41
+R00032,M0007,TR000710,the customer escalation could increase churn,5,3,15,High,P035,Camila Perez,Open,2026-01-12,8
+R00033,M0007,TR000717,the vendor feed could arrive late,1,4,4,Low,P030,Sebastian Thomas,Mitigating,2026-01-12,53
+R00034,M0007,TR000733,the migration dependency may affect the launch date,1,3,3,Low,P034,Chloe White,Mitigating,2026-01-12,1
+R00035,M0007,TR000751,the control gap could create an audit issue,5,2,10,Medium,P040,Sofia Wilson,Open,2026-01-12,64
+R00036,M0008,TR000776,the vendor feed could arrive late,3,3,9,Medium,P022,Chloe Martinez,Mitigating,2026-01-13,15
+R00037,M0008,TR000793,the customer escalation could increase churn,4,5,20,Critical,P038,Owen Patel,Mitigating,2026-01-13,23
+R00038,M0008,TR000858,the API latency may reduce conversion,4,4,16,High,P002,Benjamin Davis,Open,2026-01-13,34
+R00039,M0008,TR000865,limited test coverage could cause production defects,3,4,12,High,P002,Benjamin Davis,Open,2026-01-13,9
+R00040,M0009,TR000881,the data mismatch may delay the release,2,5,10,Medium,P046,Ethan Kim,Mitigating,2026-01-15,60
+R00041,M0009,TR000899,missing approvals may block deployment,5,5,25,Critical,P043,Ava White,Open,2026-01-15,47
+R00042,M0009,TR000906,the migration dependency may affect the launch date,1,5,5,Low,P021,Lily Davis,Mitigating,2026-01-15,64
+R00043,M0009,TR000967,the data mismatch may delay the release,3,2,6,Medium,P043,Ava White,Mitigating,2026-01-15,15
+R00044,M0009,TR000968,missing approvals may block deployment,3,2,6,Medium,P021,Lily Davis,Open,2026-01-15,35
+R00045,M0010,TR001038,the support backlog may breach the SLA,4,2,8,Medium,P045,Benjamin Johnson,Open,2026-01-16,17
+R00046,M0011,TR001117,the forecast error may impact planning,3,3,9,Medium,P003,Wyatt Perez,Closed,2026-01-17,38
+R00047,M0011,TR001127,the customer escalation could increase churn,4,5,20,Critical,P019,Scarlett Brown,Mitigating,2026-01-17,62
+R00048,M0011,TR001143,the vendor feed could arrive late,5,3,15,High,P015,Hannah Brown,Closed,2026-01-17,35
+R00049,M0011,TR001167,the customer escalation could increase churn,1,2,2,Low,P004,Jack Johnson,Mitigating,2026-01-17,52
+R00050,M0011,TR001191,the experiment sample may be too small,2,2,4,Low,P015,Hannah Brown,Closed,2026-01-17,56
+R00051,M0012,TR001200,the API latency may reduce conversion,2,5,10,Medium,P039,Zoey Williams,Mitigating,2026-01-18,30
+R00052,M0012,TR001208,the vendor feed could arrive late,2,3,6,Medium,P050,Lily Brown,Closed,2026-01-18,24
+R00053,M0012,TR001221,limited test coverage could cause production defects,5,2,10,Medium,P003,Wyatt Perez,Closed,2026-01-18,29
+R00054,M0012,TR001229,limited test coverage could cause production defects,1,5,5,Low,P029,Luke Thompson,Closed,2026-01-18,45
+R00055,M0012,TR001258,the current query may understate revenue,1,5,5,Low,P029,Luke Thompson,Open,2026-01-18,1
+R00056,M0012,TR001289,the migration dependency may affect the launch date,3,5,15,High,P039,Zoey Williams,Mitigating,2026-01-18,9
+R00057,M0013,TR001294,the migration dependency may affect the launch date,4,4,16,High,P007,Layla Davis,Mitigating,2026-01-20,64
+R00058,M0013,TR001308,the migration dependency may affect the launch date,2,2,4,Low,P007,Layla Davis,Mitigating,2026-01-20,35
+R00059,M0013,TR001311,the experiment sample may be too small,4,3,12,High,P007,Layla Davis,Mitigating,2026-01-20,51
+R00060,M0013,TR001315,the vendor feed could arrive late,5,3,15,High,P037,Lucas Wilson,Open,2026-01-20,21
+R00061,M0013,TR001333,the current query may understate revenue,2,2,4,Low,P037,Lucas Wilson,Open,2026-01-20,13
+R00062,M0013,TR001374,the API latency may reduce conversion,1,5,5,Low,P037,Lucas Wilson,Closed,2026-01-20,62
+R00063,M0013,TR001376,missing approvals may block deployment,3,2,6,Medium,P007,Layla Davis,Open,2026-01-20,62
+R00064,M0014,TR001400,the control gap could create an audit issue,1,5,5,Low,P043,Ava White,Open,2026-01-21,53
+R00065,M0014,TR001409,the data mismatch may delay the release,2,3,6,Medium,P016,Mia Davis,Mitigating,2026-01-21,0
+R00066,M0014,TR001427,the vendor feed could arrive late,2,2,4,Low,P032,Lucas Chen,Open,2026-01-21,36
+R00067,M0014,TR001431,limited test coverage could cause production defects,3,4,12,High,P025,Sophia Brown,Closed,2026-01-21,9
+R00068,M0014,TR001464,the API latency may reduce conversion,2,3,6,Medium,P032,Lucas Chen,Closed,2026-01-21,9
+R00069,M0014,TR001470,missing approvals may block deployment,3,4,12,High,P032,Lucas Chen,Open,2026-01-21,52
+R00070,M0014,TR001471,the API latency may reduce conversion,5,2,10,Medium,P041,Grace Brown,Mitigating,2026-01-21,31
+R00071,M0014,TR001484,the customer escalation could increase churn,1,3,3,Low,P032,Lucas Chen,Open,2026-01-21,18
+R00072,M0014,TR001493,the API latency may reduce conversion,4,2,8,Medium,P041,Grace Brown,Closed,2026-01-21,28
+R00073,M0014,TR001494,limited test coverage could cause production defects,4,3,12,High,P025,Sophia Brown,Open,2026-01-21,53
+R00074,M0015,TR001569,the support backlog may breach the SLA,4,5,20,Critical,P015,Hannah Brown,Closed,2026-01-22,35
+R00075,M0015,TR001579,limited test coverage could cause production defects,3,3,9,Medium,P029,Luke Thompson,Mitigating,2026-01-22,41
+R00076,M0015,TR001583,the data mismatch may delay the release,1,3,3,Low,P029,Luke Thompson,Mitigating,2026-01-22,38
+R00077,M0015,TR001599,the support backlog may breach the SLA,4,5,20,Critical,P029,Luke Thompson,Open,2026-01-22,20
+R00078,M0015,TR001637,the experiment sample may be too small,4,4,16,High,P011,Chloe Garcia,Open,2026-01-22,17
+R00079,M0016,TR001665,the support backlog may breach the SLA,3,3,9,Medium,P019,Scarlett Brown,Mitigating,2026-01-23,14
+R00080,M0016,TR001667,the current query may understate revenue,5,3,15,High,P050,Lily Brown,Mitigating,2026-01-23,36
+R00081,M0016,TR001674,the support backlog may breach the SLA,5,2,10,Medium,P014,David Wilson,Closed,2026-01-23,5
+R00082,M0016,TR001675,the API latency may reduce conversion,4,4,16,High,P026,Carter Martin,Mitigating,2026-01-23,17
+R00083,M0016,TR001682,limited test coverage could cause production defects,5,2,10,Medium,P042,Aubrey Williams,Closed,2026-01-23,35
+R00084,M0016,TR001697,the API latency may reduce conversion,4,5,20,Critical,P026,Carter Martin,Mitigating,2026-01-23,61
+R00085,M0016,TR001738,limited test coverage could cause production defects,4,4,16,High,P026,Carter Martin,Open,2026-01-23,51
+R00086,M0016,TR001752,the forecast error may impact planning,5,4,20,Critical,P014,David Wilson,Open,2026-01-23,35
+R00087,M0017,TR001772,the forecast error may impact planning,2,5,10,Medium,P021,Lily Davis,Open,2026-01-25,41
+R00088,M0017,TR001789,missing approvals may block deployment,3,4,12,High,P005,James Davis,Open,2026-01-25,0
+R00089,M0017,TR001805,the support backlog may breach the SLA,5,3,15,High,P042,Aubrey Williams,Closed,2026-01-25,58
+R00090,M0018,TR001877,the vendor feed could arrive late,4,3,12,High,P046,Ethan Kim,Closed,2026-01-26,38
+R00091,M0018,TR001916,the vendor feed could arrive late,2,4,8,Medium,P036,Aubrey Martinez,Open,2026-01-26,38
+R00092,M0018,TR001919,the migration dependency may affect the launch date,1,3,3,Low,P001,Sofia Garcia,Closed,2026-01-26,1
+R00093,M0018,TR001927,limited test coverage could cause production defects,4,2,8,Medium,P029,Luke Thompson,Closed,2026-01-26,64
+R00094,M0018,TR001952,the current query may understate revenue,2,2,4,Low,P036,Aubrey Martinez,Mitigating,2026-01-26,42
+R00095,M0019,TR001995,the forecast error may impact planning,4,2,8,Medium,P030,Sebastian Thomas,Mitigating,2026-01-27,8
+R00096,M0019,TR002006,the experiment sample may be too small,1,3,3,Low,P047,Sophia Perez,Mitigating,2026-01-27,1
+R00097,M0019,TR002007,the vendor feed could arrive late,1,3,3,Low,P040,Sofia Wilson,Mitigating,2026-01-27,42
+R00098,M0019,TR002022,the vendor feed could arrive late,5,4,20,Critical,P047,Sophia Perez,Mitigating,2026-01-27,18
+R00099,M0019,TR002027,missing approvals may block deployment,5,4,20,Critical,P047,Sophia Perez,Open,2026-01-27,36
+R00100,M0019,TR002048,the control gap could create an audit issue,4,3,12,High,P009,Daniel Martinez,Mitigating,2026-01-27,46
+R00101,M0019,TR002049,the control gap could create an audit issue,5,4,20,Critical,P015,Hannah Brown,Closed,2026-01-27,10
+R00102,M0020,TR002097,the current query may understate revenue,2,2,4,Low,P046,Ethan Kim,Open,2026-01-28,7
+R00103,M0020,TR002141,the forecast error may impact planning,1,2,2,Low,P009,Daniel Martinez,Mitigating,2026-01-28,32
+R00104,M0021,TR002172,the control gap could create an audit issue,5,5,25,Critical,P009,Daniel Martinez,Mitigating,2026-01-30,20
+R00105,M0021,TR002183,missing approvals may block deployment,3,3,9,Medium,P009,Daniel Martinez,Mitigating,2026-01-30,46
+R00106,M0021,TR002202,limited test coverage could cause production defects,1,3,3,Low,P007,Layla Davis,Mitigating,2026-01-30,55
+R00107,M0021,TR002216,the current query may understate revenue,2,2,4,Low,P043,Ava White,Open,2026-01-30,12
+R00108,M0021,TR002225,the migration dependency may affect the launch date,3,4,12,High,P006,David Brown,Open,2026-01-30,62
+R00109,M0022,TR002263,the API latency may reduce conversion,3,3,9,Medium,P046,Ethan Kim,Open,2026-01-31,44
+R00110,M0022,TR002277,the customer escalation could increase churn,2,4,8,Medium,P039,Zoey Williams,Closed,2026-01-31,28
+R00111,M0022,TR002278,the data mismatch may delay the release,5,4,20,Critical,P028,Luke Perez,Open,2026-01-31,0
+R00112,M0022,TR002291,the customer escalation could increase churn,1,3,3,Low,P046,Ethan Kim,Open,2026-01-31,20
+R00113,M0023,TR002400,the customer escalation could increase churn,4,4,16,High,P019,Scarlett Brown,Closed,2026-02-01,12
+R00114,M0023,TR002429,limited test coverage could cause production defects,5,4,20,Critical,P049,Camila Lee,Mitigating,2026-02-01,31
+R00115,M0023,TR002431,the vendor feed could arrive late,2,4,8,Medium,P022,Chloe Martinez,Closed,2026-02-01,55
+R00116,M0023,TR002435,the data mismatch may delay the release,1,4,4,Low,P021,Lily Davis,Closed,2026-02-01,15
+R00117,M0023,TR002442,the data mismatch may delay the release,4,3,12,High,P027,Mason Martinez,Open,2026-02-01,65
+R00118,M0024,TR002451,the data mismatch may delay the release,5,2,10,Medium,P037,Lucas Wilson,Mitigating,2026-02-02,33
+R00119,M0024,TR002464,the customer escalation could increase churn,2,2,4,Low,P008,Henry Patel,Mitigating,2026-02-02,33
+R00120,M0024,TR002479,the current query may understate revenue,4,5,20,Critical,P008,Henry Patel,Open,2026-02-02,25
+R00121,M0024,TR002529,the API latency may reduce conversion,2,2,4,Low,P037,Lucas Wilson,Open,2026-02-02,22
+R00122,M0024,TR002530,the vendor feed could arrive late,4,4,16,High,P020,Ella Kim,Mitigating,2026-02-02,9
+R00123,M0024,TR002543,the data mismatch may delay the release,1,4,4,Low,P039,Zoey Williams,Closed,2026-02-02,30
+R00124,M0025,TR002583,the migration dependency may affect the launch date,1,4,4,Low,P006,David Brown,Mitigating,2026-02-04,30
+R00125,M0025,TR002618,the experiment sample may be too small,3,5,15,High,P001,Sofia Garcia,Open,2026-02-04,31
+R00126,M0025,TR002625,missing approvals may block deployment,4,5,20,Critical,P026,Carter Martin,Open,2026-02-04,56
+R00127,M0026,TR002672,the migration dependency may affect the launch date,2,4,8,Medium,P042,Aubrey Williams,Mitigating,2026-02-05,21
+R00128,M0026,TR002674,the support backlog may breach the SLA,1,2,2,Low,P024,Mia Anderson,Closed,2026-02-05,8
+R00129,M0026,TR002678,the migration dependency may affect the launch date,2,4,8,Medium,P032,Lucas Chen,Open,2026-02-05,46
+R00130,M0026,TR002689,missing approvals may block deployment,2,3,6,Medium,P016,Mia Davis,Mitigating,2026-02-05,65
+R00131,M0026,TR002718,the vendor feed could arrive late,3,4,12,High,P032,Lucas Chen,Open,2026-02-05,5
+R00132,M0026,TR002728,the vendor feed could arrive late,1,4,4,Low,P024,Mia Anderson,Open,2026-02-05,10
+R00133,M0026,TR002742,the forecast error may impact planning,3,4,12,High,P032,Lucas Chen,Open,2026-02-05,56
+R00134,M0027,TR002768,missing approvals may block deployment,1,5,5,Low,P018,Owen Thomas,Mitigating,2026-02-06,23
+R00135,M0027,TR002774,the support backlog may breach the SLA,3,5,15,High,P003,Wyatt Perez,Open,2026-02-06,23
+R00136,M0027,TR002777,the experiment sample may be too small,2,2,4,Low,P035,Camila Perez,Closed,2026-02-06,14
+R00137,M0027,TR002780,the forecast error may impact planning,5,5,25,Critical,P006,David Brown,Mitigating,2026-02-06,46
+R00138,M0027,TR002810,the vendor feed could arrive late,3,3,9,Medium,P011,Chloe Garcia,Open,2026-02-06,52
+R00139,M0028,TR002907,missing approvals may block deployment,5,3,15,High,P025,Sophia Brown,Mitigating,2026-02-07,3
+R00140,M0028,TR002914,the current query may understate revenue,2,3,6,Medium,P016,Mia Davis,Open,2026-02-07,31
+R00141,M0028,TR002930,the experiment sample may be too small,5,4,20,Critical,P011,Chloe Garcia,Closed,2026-02-07,21
+R00142,M0029,TR003006,the support backlog may breach the SLA,1,2,2,Low,P028,Luke Perez,Open,2026-02-09,17
+R00143,M0029,TR003024,the customer escalation could increase churn,4,5,20,Critical,P009,Daniel Martinez,Open,2026-02-09,54
+R00144,M0030,TR003057,the vendor feed could arrive late,2,5,10,Medium,P034,Chloe White,Mitigating,2026-02-10,20
+R00145,M0030,TR003090,the support backlog may breach the SLA,2,4,8,Medium,P048,Avery Martin,Mitigating,2026-02-10,58
+R00146,M0030,TR003122,the API latency may reduce conversion,1,4,4,Low,P022,Chloe Martinez,Open,2026-02-10,57
+R00147,M0030,TR003149,the forecast error may impact planning,3,2,6,Medium,P048,Avery Martin,Mitigating,2026-02-10,47
+R00148,M0031,TR003158,the control gap could create an audit issue,3,3,9,Medium,P044,Noah Garcia,Open,2026-02-11,20
+R00149,M0031,TR003169,limited test coverage could cause production defects,4,2,8,Medium,P011,Chloe Garcia,Closed,2026-02-11,39
+R00150,M0031,TR003188,the forecast error may impact planning,1,4,4,Low,P029,Luke Thompson,Mitigating,2026-02-11,53
+R00151,M0031,TR003195,the data mismatch may delay the release,1,4,4,Low,P042,Aubrey Williams,Open,2026-02-11,1
+R00152,M0031,TR003198,missing approvals may block deployment,5,2,10,Medium,P044,Noah Garcia,Mitigating,2026-02-11,33
+R00153,M0031,TR003200,the API latency may reduce conversion,1,3,3,Low,P029,Luke Thompson,Closed,2026-02-11,43
+R00154,M0031,TR003205,the API latency may reduce conversion,5,5,25,Critical,P011,Chloe Garcia,Open,2026-02-11,62
+R00155,M0031,TR003222,limited test coverage could cause production defects,4,4,16,High,P006,David Brown,Mitigating,2026-02-11,19
+R00156,M0031,TR003251,the migration dependency may affect the launch date,1,5,5,Low,P029,Luke Thompson,Open,2026-02-11,21
+R00157,M0032,TR003271,the current query may understate revenue,1,4,4,Low,P006,David Brown,Open,2026-02-12,4
+R00158,M0032,TR003272,the support backlog may breach the SLA,2,3,6,Medium,P002,Benjamin Davis,Open,2026-02-12,21
+R00159,M0032,TR003303,the support backlog may breach the SLA,5,4,20,Critical,P006,David Brown,Mitigating,2026-02-12,24
+R00160,M0032,TR003318,the experiment sample may be too small,1,5,5,Low,P038,Owen Patel,Closed,2026-02-12,16
+R00161,M0032,TR003346,the current query may understate revenue,2,5,10,Medium,P001,Sofia Garcia,Open,2026-02-12,54
+R00162,M0032,TR003367,the forecast error may impact planning,1,2,2,Low,P001,Sofia Garcia,Open,2026-02-12,32
+R00163,M0032,TR003368,the API latency may reduce conversion,1,4,4,Low,P042,Aubrey Williams,Open,2026-02-12,57
+R00164,M0033,TR003397,the customer escalation could increase churn,2,3,6,Medium,P033,Wyatt Moore,Open,2026-02-14,61
+R00165,M0033,TR003409,the support backlog may breach the SLA,2,2,4,Low,P014,David Wilson,Mitigating,2026-02-14,29
+R00166,M0033,TR003412,the customer escalation could increase churn,1,4,4,Low,P029,Luke Thompson,Open,2026-02-14,16
+R00167,M0033,TR003430,the data mismatch may delay the release,3,4,12,High,P033,Wyatt Moore,Closed,2026-02-14,15
+R00168,M0033,TR003463,limited test coverage could cause production defects,4,5,20,Critical,P014,David Wilson,Open,2026-02-14,21
+R00169,M0034,TR003500,limited test coverage could cause production defects,1,4,4,Low,P040,Sofia Wilson,Mitigating,2026-02-15,34
+R00170,M0034,TR003516,the forecast error may impact planning,1,5,5,Low,P045,Benjamin Johnson,Open,2026-02-15,50
+R00171,M0034,TR003538,the customer escalation could increase churn,5,2,10,Medium,P040,Sofia Wilson,Open,2026-02-15,55
+R00172,M0034,TR003553,the current query may understate revenue,4,3,12,High,P027,Mason Martinez,Open,2026-02-15,60
+R00173,M0034,TR003568,the data mismatch may delay the release,5,3,15,High,P048,Avery Martin,Open,2026-02-15,18
+R00174,M0034,TR003580,the current query may understate revenue,4,4,16,High,P040,Sofia Wilson,Closed,2026-02-15,8
+R00175,M0034,TR003593,the vendor feed could arrive late,3,4,12,High,P027,Mason Martinez,Mitigating,2026-02-15,49
+R00176,M0035,TR003604,missing approvals may block deployment,1,2,2,Low,P014,David Wilson,Mitigating,2026-02-16,31
+R00177,M0035,TR003609,limited test coverage could cause production defects,4,5,20,Critical,P014,David Wilson,Open,2026-02-16,29
+R00178,M0035,TR003623,the experiment sample may be too small,3,4,12,High,P007,Layla Davis,Open,2026-02-16,25
+R00179,M0035,TR003625,the data mismatch may delay the release,3,3,9,Medium,P014,David Wilson,Open,2026-02-16,12
+R00180,M0035,TR003644,the migration dependency may affect the launch date,1,4,4,Low,P003,Wyatt Perez,Mitigating,2026-02-16,47
+R00181,M0035,TR003659,the migration dependency may affect the launch date,3,3,9,Medium,P003,Wyatt Perez,Open,2026-02-16,15
+R00182,M0035,TR003682,the experiment sample may be too small,5,4,20,Critical,P003,Wyatt Perez,Closed,2026-02-16,2
+R00183,M0035,TR003690,the current query may understate revenue,1,5,5,Low,P007,Layla Davis,Mitigating,2026-02-16,55
+R00184,M0035,TR003695,the support backlog may breach the SLA,4,4,16,High,P044,Noah Garcia,Mitigating,2026-02-16,28
+R00185,M0035,TR003714,the experiment sample may be too small,2,4,8,Medium,P044,Noah Garcia,Open,2026-02-16,42
+R00186,M0035,TR003715,limited test coverage could cause production defects,4,5,20,Critical,P044,Noah Garcia,Closed,2026-02-16,36
+R00187,M0036,TR003720,the support backlog may breach the SLA,5,4,20,Critical,P038,Owen Patel,Mitigating,2026-02-17,2
+R00188,M0036,TR003733,the migration dependency may affect the launch date,4,5,20,Critical,P036,Aubrey Martinez,Open,2026-02-17,35
+R00189,M0036,TR003741,missing approvals may block deployment,3,3,9,Medium,P050,Lily Brown,Mitigating,2026-02-17,51
+R00190,M0036,TR003764,the vendor feed could arrive late,3,3,9,Medium,P047,Sophia Perez,Mitigating,2026-02-17,24
+R00191,M0036,TR003781,missing approvals may block deployment,2,2,4,Low,P036,Aubrey Martinez,Open,2026-02-17,47
+R00192,M0036,TR003795,the migration dependency may affect the launch date,2,2,4,Low,P036,Aubrey Martinez,Mitigating,2026-02-17,47
+R00193,M0037,TR003831,the support backlog may breach the SLA,1,2,2,Low,P013,Lily Garcia,Open,2026-02-19,19
+R00194,M0037,TR003845,the experiment sample may be too small,2,3,6,Medium,P037,Lucas Wilson,Open,2026-02-19,53
+R00195,M0037,TR003856,the customer escalation could increase churn,5,4,20,Critical,P045,Benjamin Johnson,Closed,2026-02-19,12
+R00196,M0037,TR003860,the migration dependency may affect the launch date,5,4,20,Critical,P037,Lucas Wilson,Open,2026-02-19,50
+R00197,M0037,TR003861,missing approvals may block deployment,2,3,6,Medium,P037,Lucas Wilson,Mitigating,2026-02-19,55
+R00198,M0037,TR003904,limited test coverage could cause production defects,5,5,25,Critical,P039,Zoey Williams,Closed,2026-02-19,48
+R00199,M0037,TR003923,the forecast error may impact planning,2,4,8,Medium,P039,Zoey Williams,Open,2026-02-19,47
+R00200,M0038,TR003931,missing approvals may block deployment,3,5,15,High,P011,Chloe Garcia,Mitigating,2026-02-20,50
+R00201,M0038,TR003938,the API latency may reduce conversion,5,2,10,Medium,P036,Aubrey Martinez,Mitigating,2026-02-20,52
+R00202,M0038,TR003961,the current query may understate revenue,5,3,15,High,P013,Lily Garcia,Open,2026-02-20,35
+R00203,M0038,TR003969,the customer escalation could increase churn,4,2,8,Medium,P011,Chloe Garcia,Open,2026-02-20,17
+R00204,M0038,TR003986,the current query may understate revenue,5,2,10,Medium,P036,Aubrey Martinez,Open,2026-02-20,35
+R00205,M0038,TR004008,the control gap could create an audit issue,3,4,12,High,P036,Aubrey Martinez,Closed,2026-02-20,17
+R00206,M0039,TR004037,limited test coverage could cause production defects,1,5,5,Low,P035,Camila Perez,Mitigating,2026-02-21,31
+R00207,M0039,TR004042,the support backlog may breach the SLA,4,5,20,Critical,P039,Zoey Williams,Open,2026-02-21,48
+R00208,M0039,TR004048,the vendor feed could arrive late,3,4,12,High,P005,James Davis,Closed,2026-02-21,59
+R00209,M0039,TR004056,the data mismatch may delay the release,4,5,20,Critical,P005,James Davis,Open,2026-02-21,39
+R00210,M0039,TR004068,the forecast error may impact planning,4,5,20,Critical,P047,Sophia Perez,Mitigating,2026-02-21,35
+R00211,M0039,TR004081,the control gap could create an audit issue,3,2,6,Medium,P047,Sophia Perez,Open,2026-02-21,26
+R00212,M0039,TR004086,the customer escalation could increase churn,5,4,20,Critical,P039,Zoey Williams,Mitigating,2026-02-21,9
+R00213,M0039,TR004090,the data mismatch may delay the release,1,3,3,Low,P005,James Davis,Closed,2026-02-21,8
+R00214,M0039,TR004104,the vendor feed could arrive late,4,2,8,Medium,P005,James Davis,Closed,2026-02-21,48
+R00215,M0039,TR004116,the API latency may reduce conversion,4,2,8,Medium,P005,James Davis,Closed,2026-02-21,5
+R00216,M0039,TR004119,the support backlog may breach the SLA,3,5,15,High,P005,James Davis,Closed,2026-02-21,28
+R00217,M0039,TR004123,the control gap could create an audit issue,3,5,15,High,P047,Sophia Perez,Closed,2026-02-21,10
+R00218,M0040,TR004134,the API latency may reduce conversion,5,2,10,Medium,P038,Owen Patel,Mitigating,2026-02-22,51
+R00219,M0040,TR004144,missing approvals may block deployment,5,4,20,Critical,P015,Hannah Brown,Mitigating,2026-02-22,27
+R00220,M0040,TR004150,the control gap could create an audit issue,4,3,12,High,P006,David Brown,Mitigating,2026-02-22,6
+R00221,M0040,TR004155,the migration dependency may affect the launch date,4,4,16,High,P015,Hannah Brown,Open,2026-02-22,47
+R00222,M0040,TR004192,the control gap could create an audit issue,3,2,6,Medium,P038,Owen Patel,Open,2026-02-22,64
+R00223,M0040,TR004196,the customer escalation could increase churn,5,3,15,High,P038,Owen Patel,Closed,2026-02-22,39
+R00224,M0040,TR004206,the vendor feed could arrive late,4,3,12,High,P020,Ella Kim,Mitigating,2026-02-22,49
+R00225,M0040,TR004221,the experiment sample may be too small,3,3,9,Medium,P018,Owen Thomas,Open,2026-02-22,0
+R00226,M0041,TR004254,the support backlog may breach the SLA,5,4,20,Critical,P048,Avery Martin,Open,2026-02-24,64
+R00227,M0041,TR004262,the control gap could create an audit issue,1,4,4,Low,P009,Daniel Martinez,Mitigating,2026-02-24,53
+R00228,M0041,TR004296,the API latency may reduce conversion,3,3,9,Medium,P013,Lily Garcia,Open,2026-02-24,53
+R00229,M0041,TR004320,the API latency may reduce conversion,1,3,3,Low,P013,Lily Garcia,Closed,2026-02-24,54
+R00230,M0042,TR004357,the vendor feed could arrive late,1,5,5,Low,P028,Luke Perez,Open,2026-02-25,18
+R00231,M0042,TR004365,the current query may understate revenue,4,5,20,Critical,P034,Chloe White,Mitigating,2026-02-25,30
+R00232,M0042,TR004375,limited test coverage could cause production defects,3,5,15,High,P013,Lily Garcia,Mitigating,2026-02-25,57
+R00233,M0042,TR004378,the data mismatch may delay the release,1,5,5,Low,P050,Lily Brown,Open,2026-02-25,5
+R00234,M0042,TR004394,the experiment sample may be too small,2,3,6,Medium,P011,Chloe Garcia,Open,2026-02-25,14
+R00235,M0043,TR004448,the data mismatch may delay the release,2,2,4,Low,P043,Ava White,Mitigating,2026-02-26,50
+R00236,M0043,TR004455,the API latency may reduce conversion,4,2,8,Medium,P043,Ava White,Open,2026-02-26,30
+R00237,M0043,TR004461,the experiment sample may be too small,4,5,20,Critical,P004,Jack Johnson,Closed,2026-02-26,6
+R00238,M0043,TR004500,the forecast error may impact planning,5,5,25,Critical,P034,Chloe White,Open,2026-02-26,55
+R00239,M0043,TR004508,the API latency may reduce conversion,2,2,4,Low,P004,Jack Johnson,Mitigating,2026-02-26,25
+R00240,M0043,TR004511,the experiment sample may be too small,2,5,10,Medium,P034,Chloe White,Mitigating,2026-02-26,16
+R00241,M0043,TR004512,the support backlog may breach the SLA,4,2,8,Medium,P004,Jack Johnson,Closed,2026-02-26,28
+R00242,M0044,TR004540,the forecast error may impact planning,2,2,4,Low,P007,Layla Davis,Open,2026-02-27,37
+R00243,M0044,TR004549,the migration dependency may affect the launch date,1,3,3,Low,P036,Aubrey Martinez,Mitigating,2026-02-27,29
+R00244,M0044,TR004562,limited test coverage could cause production defects,2,4,8,Medium,P003,Wyatt Perez,Closed,2026-02-27,43
+R00245,M0044,TR004581,the customer escalation could increase churn,1,5,5,Low,P006,David Brown,Open,2026-02-27,13
+R00246,M0044,TR004585,the customer escalation could increase churn,3,5,15,High,P036,Aubrey Martinez,Mitigating,2026-02-27,42
+R00247,M0045,TR004602,the forecast error may impact planning,5,3,15,High,P040,Sofia Wilson,Closed,2026-03-01,36
+R00248,M0045,TR004625,the migration dependency may affect the launch date,3,4,12,High,P027,Mason Martinez,Open,2026-03-01,65
+R00249,M0045,TR004634,the current query may understate revenue,4,5,20,Critical,P008,Henry Patel,Closed,2026-03-01,16
+R00250,M0045,TR004644,the data mismatch may delay the release,2,4,8,Medium,P040,Sofia Wilson,Open,2026-03-01,19
+R00251,M0045,TR004693,the vendor feed could arrive late,2,2,4,Low,P033,Wyatt Moore,Mitigating,2026-03-01,64
+R00252,M0046,TR004729,the control gap could create an audit issue,1,2,2,Low,P029,Luke Thompson,Mitigating,2026-03-02,22
+R00253,M0046,TR004733,the experiment sample may be too small,4,3,12,High,P038,Owen Patel,Open,2026-03-02,59
+R00254,M0046,TR004741,the migration dependency may affect the launch date,4,4,16,High,P028,Luke Perez,Mitigating,2026-03-02,60
+R00255,M0046,TR004774,the migration dependency may affect the launch date,2,3,6,Medium,P038,Owen Patel,Open,2026-03-02,55
+R00256,M0046,TR004782,limited test coverage could cause production defects,2,5,10,Medium,P049,Camila Lee,Open,2026-03-02,47
+R00257,M0046,TR004796,the data mismatch may delay the release,5,4,20,Critical,P050,Lily Brown,Open,2026-03-02,18
+R00258,M0047,TR004833,the vendor feed could arrive late,5,2,10,Medium,P043,Ava White,Open,2026-03-03,38
+R00259,M0047,TR004876,the API latency may reduce conversion,4,2,8,Medium,P043,Ava White,Open,2026-03-03,47
+R00260,M0047,TR004886,the current query may understate revenue,1,4,4,Low,P016,Mia Davis,Closed,2026-03-03,9
+R00261,M0047,TR004889,the data mismatch may delay the release,1,2,2,Low,P003,Wyatt Perez,Mitigating,2026-03-03,18
+R00262,M0048,TR004919,the migration dependency may affect the launch date,4,2,8,Medium,P014,David Wilson,Closed,2026-03-04,45
+R00263,M0048,TR004923,the experiment sample may be too small,4,2,8,Medium,P013,Lily Garcia,Mitigating,2026-03-04,2
+R00264,M0048,TR004925,the experiment sample may be too small,3,4,12,High,P023,Luna Anderson,Open,2026-03-04,31
+R00265,M0048,TR004958,the API latency may reduce conversion,3,4,12,High,P038,Owen Patel,Closed,2026-03-04,30
+R00266,M0048,TR004979,the current query may understate revenue,4,5,20,Critical,P013,Lily Garcia,Open,2026-03-04,64
+R00267,M0049,TR005009,the customer escalation could increase churn,5,4,20,Critical,P023,Luna Anderson,Mitigating,2026-03-06,53
+R00268,M0049,TR005012,missing approvals may block deployment,4,5,20,Critical,P018,Owen Thomas,Open,2026-03-06,2
+R00269,M0049,TR005049,the API latency may reduce conversion,4,5,20,Critical,P006,David Brown,Open,2026-03-06,32
+R00270,M0049,TR005087,the current query may understate revenue,5,5,25,Critical,P015,Hannah Brown,Open,2026-03-06,47
+R00271,M0049,TR005095,the support backlog may breach the SLA,2,3,6,Medium,P044,Noah Garcia,Mitigating,2026-03-06,20
+R00272,M0050,TR005120,the data mismatch may delay the release,5,4,20,Critical,P016,Mia Davis,Mitigating,2026-03-07,56
+R00273,M0050,TR005130,the data mismatch may delay the release,5,2,10,Medium,P008,Henry Patel,Mitigating,2026-03-07,53
+R00274,M0050,TR005140,the forecast error may impact planning,1,5,5,Low,P005,James Davis,Mitigating,2026-03-07,45
+R00275,M0050,TR005147,the experiment sample may be too small,5,2,10,Medium,P005,James Davis,Mitigating,2026-03-07,12
+R00276,M0050,TR005152,the customer escalation could increase churn,5,2,10,Medium,P015,Hannah Brown,Open,2026-03-07,21
+R00277,M0050,TR005158,the support backlog may breach the SLA,1,5,5,Low,P016,Mia Davis,Open,2026-03-07,34
+R00278,M0050,TR005163,the experiment sample may be too small,4,3,12,High,P008,Henry Patel,Closed,2026-03-07,61
+R00279,M0050,TR005191,the forecast error may impact planning,5,3,15,High,P016,Mia Davis,Open,2026-03-07,39
+R00280,M0050,TR005192,the vendor feed could arrive late,2,5,10,Medium,P016,Mia Davis,Mitigating,2026-03-07,54
+R00281,M0050,TR005194,the forecast error may impact planning,4,3,12,High,P008,Henry Patel,Closed,2026-03-07,6
+R00282,M0051,TR005249,missing approvals may block deployment,5,2,10,Medium,P025,Sophia Brown,Open,2026-03-08,63
+R00283,M0051,TR005266,limited test coverage could cause production defects,3,4,12,High,P029,Luke Thompson,Closed,2026-03-08,64
+R00284,M0051,TR005279,the vendor feed could arrive late,3,5,15,High,P032,Lucas Chen,Open,2026-03-08,3
+R00285,M0051,TR005287,the vendor feed could arrive late,5,4,20,Critical,P047,Sophia Perez,Open,2026-03-08,31
+R00286,M0051,TR005294,the migration dependency may affect the launch date,5,4,20,Critical,P047,Sophia Perez,Mitigating,2026-03-08,16
+R00287,M0051,TR005317,limited test coverage could cause production defects,2,5,10,Medium,P004,Jack Johnson,Open,2026-03-08,24
+R00288,M0051,TR005322,the control gap could create an audit issue,2,2,4,Low,P025,Sophia Brown,Closed,2026-03-08,61
+R00289,M0052,TR005331,the migration dependency may affect the launch date,3,4,12,High,P050,Lily Brown,Mitigating,2026-03-09,51
+R00290,M0052,TR005369,the data mismatch may delay the release,4,2,8,Medium,P012,Grace Martinez,Mitigating,2026-03-09,22
+R00291,M0052,TR005378,the forecast error may impact planning,3,5,15,High,P050,Lily Brown,Mitigating,2026-03-09,27
+R00292,M0052,TR005384,the migration dependency may affect the launch date,3,4,12,High,P033,Wyatt Moore,Open,2026-03-09,20
+R00293,M0052,TR005410,the forecast error may impact planning,1,5,5,Low,P050,Lily Brown,Closed,2026-03-09,42
+R00294,M0052,TR005411,the control gap could create an audit issue,2,4,8,Medium,P050,Lily Brown,Mitigating,2026-03-09,51
+R00295,M0053,TR005435,the experiment sample may be too small,1,2,2,Low,P021,Lily Davis,Mitigating,2026-03-11,13
+R00296,M0053,TR005439,the support backlog may breach the SLA,4,4,16,High,P005,James Davis,Mitigating,2026-03-11,14
+R00297,M0053,TR005465,the customer escalation could increase churn,3,2,6,Medium,P003,Wyatt Perez,Open,2026-03-11,5
+R00298,M0053,TR005468,limited test coverage could cause production defects,4,2,8,Medium,P005,James Davis,Open,2026-03-11,38
+R00299,M0053,TR005474,the API latency may reduce conversion,5,2,10,Medium,P003,Wyatt Perez,Open,2026-03-11,44
+R00300,M0053,TR005479,the current query may understate revenue,3,5,15,High,P050,Lily Brown,Closed,2026-03-11,2
+R00301,M0053,TR005480,the customer escalation could increase churn,5,5,25,Critical,P016,Mia Davis,Mitigating,2026-03-11,25
+R00302,M0053,TR005530,missing approvals may block deployment,3,4,12,High,P046,Ethan Kim,Open,2026-03-11,44
+R00303,M0053,TR005533,limited test coverage could cause production defects,3,3,9,Medium,P012,Grace Martinez,Open,2026-03-11,21
+R00304,M0054,TR005574,the experiment sample may be too small,1,4,4,Low,P034,Chloe White,Mitigating,2026-03-12,59
+R00305,M0054,TR005578,the support backlog may breach the SLA,3,3,9,Medium,P008,Henry Patel,Mitigating,2026-03-12,36
+R00306,M0055,TR005672,limited test coverage could cause production defects,4,5,20,Critical,P007,Layla Davis,Closed,2026-03-13,46
+R00307,M0055,TR005709,the migration dependency may affect the launch date,2,4,8,Medium,P038,Owen Patel,Open,2026-03-13,13
+R00308,M0055,TR005712,missing approvals may block deployment,3,2,6,Medium,P007,Layla Davis,Closed,2026-03-13,53
+R00309,M0055,TR005715,the forecast error may impact planning,2,4,8,Medium,P018,Owen Thomas,Open,2026-03-13,32
+R00310,M0055,TR005741,the forecast error may impact planning,3,5,15,High,P047,Sophia Perez,Mitigating,2026-03-13,61
+R00311,M0055,TR005755,limited test coverage could cause production defects,1,2,2,Low,P047,Sophia Perez,Open,2026-03-13,62
+R00312,M0056,TR005780,the control gap could create an audit issue,2,5,10,Medium,P032,Lucas Chen,Closed,2026-03-14,7
+R00313,M0056,TR005800,the current query may understate revenue,1,4,4,Low,P032,Lucas Chen,Mitigating,2026-03-14,23
+R00314,M0056,TR005819,the forecast error may impact planning,4,3,12,High,P015,Hannah Brown,Open,2026-03-14,1
+R00315,M0056,TR005825,the API latency may reduce conversion,2,4,8,Medium,P042,Aubrey Williams,Closed,2026-03-14,57
+R00316,M0056,TR005834,the customer escalation could increase churn,4,4,16,High,P019,Scarlett Brown,Mitigating,2026-03-14,50
+R00317,M0056,TR005837,the migration dependency may affect the launch date,2,4,8,Medium,P019,Scarlett Brown,Closed,2026-03-14,46
+R00318,M0057,TR005845,the data mismatch may delay the release,4,5,20,Critical,P015,Hannah Brown,Open,2026-03-16,3
+R00319,M0057,TR005854,limited test coverage could cause production defects,5,3,15,High,P014,David Wilson,Mitigating,2026-03-16,31
+R00320,M0057,TR005910,the experiment sample may be too small,4,3,12,High,P046,Ethan Kim,Mitigating,2026-03-16,46
+R00321,M0057,TR005911,the customer escalation could increase churn,5,5,25,Critical,P024,Mia Anderson,Mitigating,2026-03-16,60
+R00322,M0057,TR005936,missing approvals may block deployment,4,3,12,High,P024,Mia Anderson,Mitigating,2026-03-16,9
+R00323,M0057,TR005948,the current query may understate revenue,3,3,9,Medium,P024,Mia Anderson,Open,2026-03-16,32
+R00324,M0058,TR005952,the support backlog may breach the SLA,1,4,4,Low,P033,Wyatt Moore,Open,2026-03-17,14
+R00325,M0058,TR005965,the customer escalation could increase churn,2,3,6,Medium,P012,Grace Martinez,Open,2026-03-17,18
+R00326,M0058,TR005978,the forecast error may impact planning,1,4,4,Low,P025,Sophia Brown,Closed,2026-03-17,21
+R00327,M0058,TR006003,the API latency may reduce conversion,3,4,12,High,P012,Grace Martinez,Mitigating,2026-03-17,52
+R00328,M0058,TR006025,the control gap could create an audit issue,4,2,8,Medium,P016,Mia Davis,Mitigating,2026-03-17,62
+R00329,M0058,TR006033,the API latency may reduce conversion,2,2,4,Low,P012,Grace Martinez,Mitigating,2026-03-17,60
+R00330,M0058,TR006048,the current query may understate revenue,5,4,20,Critical,P046,Ethan Kim,Closed,2026-03-17,9
+R00331,M0058,TR006052,the API latency may reduce conversion,2,4,8,Medium,P016,Mia Davis,Closed,2026-03-17,63
+R00332,M0058,TR006057,the control gap could create an audit issue,1,5,5,Low,P025,Sophia Brown,Open,2026-03-17,8
+R00333,M0059,TR006098,the experiment sample may be too small,1,2,2,Low,P002,Benjamin Davis,Mitigating,2026-03-18,51
+R00334,M0059,TR006099,the support backlog may breach the SLA,1,4,4,Low,P019,Scarlett Brown,Mitigating,2026-03-18,0
+R00335,M0059,TR006100,the API latency may reduce conversion,4,5,20,Critical,P019,Scarlett Brown,Closed,2026-03-18,11
+R00336,M0059,TR006111,limited test coverage could cause production defects,1,2,2,Low,P031,Zoey Martin,Mitigating,2026-03-18,65
+R00337,M0059,TR006188,the support backlog may breach the SLA,3,5,15,High,P002,Benjamin Davis,Mitigating,2026-03-18,35
+R00338,M0060,TR006209,limited test coverage could cause production defects,5,4,20,Critical,P046,Ethan Kim,Open,2026-03-19,0
+R00339,M0060,TR006231,the current query may understate revenue,4,3,12,High,P004,Jack Johnson,Mitigating,2026-03-19,60
+R00340,M0060,TR006247,limited test coverage could cause production defects,3,4,12,High,P027,Mason Martinez,Open,2026-03-19,10
+R00341,M0060,TR006252,the forecast error may impact planning,3,5,15,High,P046,Ethan Kim,Open,2026-03-19,61
+R00342,M0060,TR006254,the control gap could create an audit issue,1,5,5,Low,P046,Ethan Kim,Mitigating,2026-03-19,9
+R00343,M0060,TR006259,the experiment sample may be too small,5,4,20,Critical,P027,Mason Martinez,Closed,2026-03-19,10
+R00344,M0060,TR006278,the support backlog may breach the SLA,3,3,9,Medium,P004,Jack Johnson,Open,2026-03-19,5
+R00345,M0060,TR006306,the API latency may reduce conversion,1,3,3,Low,P014,David Wilson,Mitigating,2026-03-19,5
+R00346,M0061,TR006313,the vendor feed could arrive late,4,3,12,High,P037,Lucas Wilson,Closed,2026-03-21,51
+R00347,M0061,TR006314,the experiment sample may be too small,4,2,8,Medium,P046,Ethan Kim,Open,2026-03-21,46
+R00348,M0061,TR006327,the forecast error may impact planning,4,4,16,High,P001,Sofia Garcia,Open,2026-03-21,26
+R00349,M0061,TR006340,the customer escalation could increase churn,4,3,12,High,P046,Ethan Kim,Mitigating,2026-03-21,25
+R00350,M0061,TR006346,the migration dependency may affect the launch date,3,3,9,Medium,P046,Ethan Kim,Mitigating,2026-03-21,26
+R00351,M0061,TR006349,the vendor feed could arrive late,4,5,20,Critical,P023,Luna Anderson,Closed,2026-03-21,29
+R00352,M0061,TR006353,the migration dependency may affect the launch date,3,5,15,High,P046,Ethan Kim,Open,2026-03-21,63
+R00353,M0061,TR006365,the vendor feed could arrive late,4,2,8,Medium,P046,Ethan Kim,Open,2026-03-21,20
+R00354,M0061,TR006369,the support backlog may breach the SLA,3,4,12,High,P046,Ethan Kim,Closed,2026-03-21,58
+R00355,M0061,TR006375,the customer escalation could increase churn,4,4,16,High,P001,Sofia Garcia,Open,2026-03-21,3
+R00356,M0061,TR006395,the migration dependency may affect the launch date,5,5,25,Critical,P033,Wyatt Moore,Open,2026-03-21,52
+R00357,M0062,TR006430,limited test coverage could cause production defects,4,2,8,Medium,P025,Sophia Brown,Mitigating,2026-03-22,2
+R00358,M0062,TR006446,the control gap could create an audit issue,5,3,15,High,P024,Mia Anderson,Mitigating,2026-03-22,51
+R00359,M0062,TR006460,the control gap could create an audit issue,4,3,12,High,P018,Owen Thomas,Open,2026-03-22,65
+R00360,M0062,TR006494,missing approvals may block deployment,2,5,10,Medium,P039,Zoey Williams,Open,2026-03-22,51
+R00361,M0063,TR006530,the support backlog may breach the SLA,1,5,5,Low,P044,Noah Garcia,Mitigating,2026-03-23,41
+R00362,M0063,TR006547,the migration dependency may affect the launch date,5,3,15,High,P044,Noah Garcia,Mitigating,2026-03-23,33
+R00363,M0063,TR006586,the data mismatch may delay the release,1,2,2,Low,P047,Sophia Perez,Closed,2026-03-23,38
+R00364,M0063,TR006595,the API latency may reduce conversion,2,4,8,Medium,P044,Noah Garcia,Closed,2026-03-23,55
+R00365,M0063,TR006608,the support backlog may breach the SLA,1,5,5,Low,P019,Scarlett Brown,Open,2026-03-23,4
+R00366,M0063,TR006616,the data mismatch may delay the release,1,4,4,Low,P018,Owen Thomas,Open,2026-03-23,19
+R00367,M0063,TR006617,the customer escalation could increase churn,5,5,25,Critical,P044,Noah Garcia,Open,2026-03-23,18
+R00368,M0063,TR006621,the experiment sample may be too small,5,3,15,High,P044,Noah Garcia,Closed,2026-03-23,29
+R00369,M0064,TR006644,the data mismatch may delay the release,5,2,10,Medium,P024,Mia Anderson,Closed,2026-03-24,33
+R00370,M0064,TR006681,the current query may understate revenue,3,4,12,High,P047,Sophia Perez,Mitigating,2026-03-24,21
+R00371,M0064,TR006682,the migration dependency may affect the launch date,3,3,9,Medium,P047,Sophia Perez,Open,2026-03-24,41
+R00372,M0064,TR006703,the forecast error may impact planning,3,5,15,High,P022,Chloe Martinez,Mitigating,2026-03-24,48
+R00373,M0064,TR006706,the current query may understate revenue,5,2,10,Medium,P024,Mia Anderson,Closed,2026-03-24,20
+R00374,M0064,TR006717,the forecast error may impact planning,5,4,20,Critical,P046,Ethan Kim,Closed,2026-03-24,26
+R00375,M0064,TR006721,the forecast error may impact planning,5,5,25,Critical,P024,Mia Anderson,Open,2026-03-24,10
+R00376,M0065,TR006740,the API latency may reduce conversion,2,2,4,Low,P042,Aubrey Williams,Open,2026-03-26,49
+R00377,M0065,TR006769,limited test coverage could cause production defects,4,4,16,High,P033,Wyatt Moore,Open,2026-03-26,44
+R00378,M0065,TR006780,the API latency may reduce conversion,1,5,5,Low,P044,Noah Garcia,Open,2026-03-26,16
+R00379,M0065,TR006785,the vendor feed could arrive late,4,5,20,Critical,P023,Luna Anderson,Mitigating,2026-03-26,35
+R00380,M0065,TR006806,the data mismatch may delay the release,5,3,15,High,P021,Lily Davis,Open,2026-03-26,59
+R00381,M0065,TR006816,the current query may understate revenue,2,2,4,Low,P041,Grace Brown,Open,2026-03-26,53
+R00382,M0066,TR006860,the migration dependency may affect the launch date,5,4,20,Critical,P040,Sofia Wilson,Open,2026-03-27,0
+R00383,M0066,TR006904,the control gap could create an audit issue,2,5,10,Medium,P036,Aubrey Martinez,Closed,2026-03-27,23
+R00384,M0066,TR006928,the control gap could create an audit issue,1,2,2,Low,P016,Mia Davis,Closed,2026-03-27,24
+R00385,M0066,TR006931,the customer escalation could increase churn,5,5,25,Critical,P040,Sofia Wilson,Mitigating,2026-03-27,41
+R00386,M0067,TR006947,the experiment sample may be too small,2,2,4,Low,P020,Ella Kim,Mitigating,2026-03-28,9
+R00387,M0067,TR006955,the data mismatch may delay the release,5,3,15,High,P019,Scarlett Brown,Open,2026-03-28,49
+R00388,M0067,TR006986,the API latency may reduce conversion,3,4,12,High,P020,Ella Kim,Open,2026-03-28,39
+R00389,M0068,TR007075,the customer escalation could increase churn,1,3,3,Low,P046,Ethan Kim,Closed,2026-03-29,50
+R00390,M0068,TR007086,the data mismatch may delay the release,2,4,8,Medium,P007,Layla Davis,Mitigating,2026-03-29,51
+R00391,M0068,TR007113,the current query may understate revenue,3,2,6,Medium,P033,Wyatt Moore,Open,2026-03-29,19
+R00392,M0068,TR007127,the API latency may reduce conversion,2,5,10,Medium,P046,Ethan Kim,Mitigating,2026-03-29,60
+R00393,M0068,TR007139,missing approvals may block deployment,4,2,8,Medium,P022,Chloe Martinez,Closed,2026-03-29,45
+R00394,M0068,TR007143,limited test coverage could cause production defects,1,4,4,Low,P006,David Brown,Mitigating,2026-03-29,65
+R00395,M0069,TR007182,the API latency may reduce conversion,3,4,12,High,P003,Wyatt Perez,Closed,2026-03-31,62
+R00396,M0069,TR007200,the API latency may reduce conversion,5,2,10,Medium,P012,Grace Martinez,Closed,2026-03-31,38
+R00397,M0069,TR007217,the experiment sample may be too small,4,3,12,High,P010,Aubrey Anderson,Open,2026-03-31,46
+R00398,M0069,TR007229,missing approvals may block deployment,1,5,5,Low,P010,Aubrey Anderson,Open,2026-03-31,7
+R00399,M0069,TR007262,the vendor feed could arrive late,3,5,15,High,P013,Lily Garcia,Mitigating,2026-03-31,58
+R00400,M0069,TR007263,the control gap could create an audit issue,3,4,12,High,P004,Jack Johnson,Closed,2026-03-31,51
+R00401,M0070,TR007281,the migration dependency may affect the launch date,2,4,8,Medium,P026,Carter Martin,Open,2026-04-01,39
+R00402,M0070,TR007290,the vendor feed could arrive late,1,2,2,Low,P021,Lily Davis,Closed,2026-04-01,21
+R00403,M0070,TR007299,the customer escalation could increase churn,4,5,20,Critical,P049,Camila Lee,Closed,2026-04-01,21
+R00404,M0070,TR007314,the data mismatch may delay the release,1,3,3,Low,P038,Owen Patel,Open,2026-04-01,21
+R00405,M0070,TR007331,the customer escalation could increase churn,5,2,10,Medium,P021,Lily Davis,Open,2026-04-01,28
+R00406,M0070,TR007360,limited test coverage could cause production defects,2,2,4,Low,P049,Camila Lee,Mitigating,2026-04-01,12
+R00407,M0070,TR007361,the forecast error may impact planning,5,4,20,Critical,P016,Mia Davis,Open,2026-04-01,26
+R00408,M0070,TR007365,the migration dependency may affect the launch date,2,4,8,Medium,P049,Camila Lee,Open,2026-04-01,10
+R00409,M0070,TR007381,the forecast error may impact planning,4,4,16,High,P005,James Davis,Mitigating,2026-04-01,49
+R00410,M0071,TR007398,the experiment sample may be too small,3,3,9,Medium,P004,Jack Johnson,Closed,2026-04-02,45
+R00411,M0071,TR007416,the experiment sample may be too small,3,2,6,Medium,P035,Camila Perez,Mitigating,2026-04-02,5
+R00412,M0071,TR007423,the control gap could create an audit issue,5,2,10,Medium,P004,Jack Johnson,Mitigating,2026-04-02,3
+R00413,M0071,TR007424,the current query may understate revenue,5,3,15,High,P003,Wyatt Perez,Closed,2026-04-02,61
+R00414,M0072,TR007492,the forecast error may impact planning,2,5,10,Medium,P009,Daniel Martinez,Mitigating,2026-04-03,2
+R00415,M0072,TR007496,the forecast error may impact planning,4,3,12,High,P047,Sophia Perez,Open,2026-04-03,45
+R00416,M0072,TR007500,the data mismatch may delay the release,4,2,8,Medium,P010,Aubrey Anderson,Open,2026-04-03,64
+R00417,M0072,TR007526,limited test coverage could cause production defects,3,5,15,High,P035,Camila Perez,Mitigating,2026-04-03,46
+R00418,M0072,TR007547,the experiment sample may be too small,3,4,12,High,P018,Owen Thomas,Open,2026-04-03,39
+R00419,M0072,TR007561,the data mismatch may delay the release,3,4,12,High,P009,Daniel Martinez,Open,2026-04-03,2
+R00420,M0072,TR007584,the customer escalation could increase churn,3,3,9,Medium,P035,Camila Perez,Closed,2026-04-03,12
+R00421,M0073,TR007624,the control gap could create an audit issue,2,4,8,Medium,P011,Chloe Garcia,Open,2026-04-05,38
+R00422,M0073,TR007636,limited test coverage could cause production defects,4,3,12,High,P011,Chloe Garcia,Open,2026-04-05,49
+R00423,M0073,TR007687,the support backlog may breach the SLA,5,3,15,High,P026,Carter Martin,Open,2026-04-05,20
+R00424,M0074,TR007716,the support backlog may breach the SLA,1,5,5,Low,P016,Mia Davis,Closed,2026-04-06,25
+R00425,M0074,TR007729,the support backlog may breach the SLA,5,5,25,Critical,P050,Lily Brown,Closed,2026-04-06,35
+R00426,M0074,TR007769,the migration dependency may affect the launch date,1,5,5,Low,P040,Sofia Wilson,Closed,2026-04-06,60
+R00427,M0074,TR007778,the migration dependency may affect the launch date,4,3,12,High,P044,Noah Garcia,Closed,2026-04-06,27
+R00428,M0074,TR007789,the current query may understate revenue,5,3,15,High,P044,Noah Garcia,Open,2026-04-06,53
+R00429,M0074,TR007790,the vendor feed could arrive late,2,3,6,Medium,P020,Ella Kim,Open,2026-04-06,58
+R00430,M0075,TR007827,the migration dependency may affect the launch date,1,4,4,Low,P023,Luna Anderson,Closed,2026-04-07,30
+R00431,M0075,TR007834,the current query may understate revenue,2,3,6,Medium,P021,Lily Davis,Closed,2026-04-07,32
+R00432,M0075,TR007853,the support backlog may breach the SLA,1,3,3,Low,P021,Lily Davis,Closed,2026-04-07,28
+R00433,M0075,TR007892,the forecast error may impact planning,2,4,8,Medium,P004,Jack Johnson,Mitigating,2026-04-07,0
+R00434,M0076,TR007904,limited test coverage could cause production defects,4,4,16,High,P021,Lily Davis,Open,2026-04-08,0
+R00435,M0076,TR007919,missing approvals may block deployment,1,2,2,Low,P034,Chloe White,Open,2026-04-08,23
+R00436,M0076,TR007933,the data mismatch may delay the release,1,2,2,Low,P038,Owen Patel,Open,2026-04-08,27
+R00437,M0076,TR007934,the experiment sample may be too small,2,4,8,Medium,P034,Chloe White,Closed,2026-04-08,13
+R00438,M0076,TR007954,the control gap could create an audit issue,3,3,9,Medium,P050,Lily Brown,Open,2026-04-08,60
+R00439,M0076,TR007956,the data mismatch may delay the release,4,4,16,High,P050,Lily Brown,Closed,2026-04-08,10
+R00440,M0076,TR007980,the current query may understate revenue,1,4,4,Low,P021,Lily Davis,Open,2026-04-08,53
+R00441,M0076,TR007983,the data mismatch may delay the release,5,2,10,Medium,P038,Owen Patel,Closed,2026-04-08,39
+R00442,M0076,TR007994,the control gap could create an audit issue,1,2,2,Low,P034,Chloe White,Open,2026-04-08,18
+R00443,M0076,TR008015,the current query may understate revenue,4,3,12,High,P050,Lily Brown,Mitigating,2026-04-08,59
+R00444,M0077,TR008036,the API latency may reduce conversion,4,3,12,High,P013,Lily Garcia,Mitigating,2026-04-10,1
+R00445,M0077,TR008087,the vendor feed could arrive late,2,5,10,Medium,P005,James Davis,Open,2026-04-10,35
+R00446,M0077,TR008088,the data mismatch may delay the release,2,4,8,Medium,P005,James Davis,Closed,2026-04-10,39
+R00447,M0078,TR008108,the control gap could create an audit issue,4,4,16,High,P036,Aubrey Martinez,Mitigating,2026-04-11,44
+R00448,M0078,TR008117,the migration dependency may affect the launch date,4,5,20,Critical,P043,Ava White,Mitigating,2026-04-11,36
+R00449,M0078,TR008132,the vendor feed could arrive late,2,2,4,Low,P008,Henry Patel,Mitigating,2026-04-11,30
+R00450,M0078,TR008177,the migration dependency may affect the launch date,4,5,20,Critical,P023,Luna Anderson,Mitigating,2026-04-11,32
+R00451,M0078,TR008183,the current query may understate revenue,2,4,8,Medium,P008,Henry Patel,Open,2026-04-11,14
+R00452,M0079,TR008189,the current query may understate revenue,5,3,15,High,P015,Hannah Brown,Closed,2026-04-12,62
+R00453,M0079,TR008207,the customer escalation could increase churn,2,4,8,Medium,P049,Camila Lee,Mitigating,2026-04-12,30
+R00454,M0079,TR008219,the vendor feed could arrive late,2,2,4,Low,P049,Camila Lee,Closed,2026-04-12,21
+R00455,M0079,TR008231,the experiment sample may be too small,4,5,20,Critical,P049,Camila Lee,Mitigating,2026-04-12,64
+R00456,M0079,TR008253,the current query may understate revenue,1,4,4,Low,P015,Hannah Brown,Closed,2026-04-12,50
+R00457,M0079,TR008261,limited test coverage could cause production defects,3,4,12,High,P048,Avery Martin,Open,2026-04-12,10
+R00458,M0080,TR008341,the current query may understate revenue,3,4,12,High,P037,Lucas Wilson,Mitigating,2026-04-13,26
+R00459,M0080,TR008368,the support backlog may breach the SLA,1,2,2,Low,P014,David Wilson,Closed,2026-04-13,35
+R00460,M0080,TR008388,the experiment sample may be too small,5,5,25,Critical,P033,Wyatt Moore,Open,2026-04-13,25
+R00461,M0081,TR008433,the control gap could create an audit issue,4,5,20,Critical,P010,Aubrey Anderson,Open,2026-04-15,51
+R00462,M0081,TR008517,the control gap could create an audit issue,3,4,12,High,P009,Daniel Martinez,Open,2026-04-15,65
+R00463,M0081,TR008527,the experiment sample may be too small,5,5,25,Critical,P010,Aubrey Anderson,Open,2026-04-15,12
+R00464,M0082,TR008547,missing approvals may block deployment,1,2,2,Low,P004,Jack Johnson,Mitigating,2026-04-16,29
+R00465,M0082,TR008554,the forecast error may impact planning,5,5,25,Critical,P035,Camila Perez,Mitigating,2026-04-16,8
+R00466,M0082,TR008572,the support backlog may breach the SLA,2,2,4,Low,P004,Jack Johnson,Mitigating,2026-04-16,23
+R00467,M0082,TR008628,the support backlog may breach the SLA,1,2,2,Low,P044,Noah Garcia,Open,2026-04-16,10
+R00468,M0082,TR008642,the API latency may reduce conversion,1,4,4,Low,P007,Layla Davis,Mitigating,2026-04-16,2
+R00469,M0083,TR008644,the API latency may reduce conversion,2,3,6,Medium,P024,Mia Anderson,Closed,2026-04-17,9
+R00470,M0083,TR008662,the API latency may reduce conversion,5,2,10,Medium,P011,Chloe Garcia,Open,2026-04-17,62
+R00471,M0083,TR008664,the API latency may reduce conversion,3,3,9,Medium,P011,Chloe Garcia,Closed,2026-04-17,25
+R00472,M0083,TR008671,the vendor feed could arrive late,2,5,10,Medium,P032,Lucas Chen,Mitigating,2026-04-17,14
+R00473,M0083,TR008706,the current query may understate revenue,1,4,4,Low,P011,Chloe Garcia,Mitigating,2026-04-17,63
+R00474,M0083,TR008713,the forecast error may impact planning,5,4,20,Critical,P005,James Davis,Mitigating,2026-04-17,61
+R00475,M0083,TR008741,limited test coverage could cause production defects,3,4,12,High,P005,James Davis,Open,2026-04-17,21
+R00476,M0084,TR008766,the experiment sample may be too small,4,2,8,Medium,P032,Lucas Chen,Mitigating,2026-04-18,56
+R00477,M0084,TR008779,limited test coverage could cause production defects,1,4,4,Low,P038,Owen Patel,Open,2026-04-18,60
+R00478,M0084,TR008788,the experiment sample may be too small,5,2,10,Medium,P045,Benjamin Johnson,Mitigating,2026-04-18,9
+R00479,M0084,TR008803,missing approvals may block deployment,5,4,20,Critical,P011,Chloe Garcia,Open,2026-04-18,8
+R00480,M0084,TR008812,limited test coverage could cause production defects,1,4,4,Low,P045,Benjamin Johnson,Mitigating,2026-04-18,2
+R00481,M0084,TR008819,the forecast error may impact planning,2,3,6,Medium,P038,Owen Patel,Mitigating,2026-04-18,50
+R00482,M0085,TR008859,the data mismatch may delay the release,2,3,6,Medium,P046,Ethan Kim,Mitigating,2026-04-20,12
+R00483,M0085,TR008878,the customer escalation could increase churn,2,3,6,Medium,P029,Luke Thompson,Mitigating,2026-04-20,54
+R00484,M0085,TR008905,the control gap could create an audit issue,4,3,12,High,P049,Camila Lee,Mitigating,2026-04-20,46
+R00485,M0085,TR008912,missing approvals may block deployment,4,5,20,Critical,P046,Ethan Kim,Open,2026-04-20,54
+R00486,M0085,TR008920,the forecast error may impact planning,2,3,6,Medium,P029,Luke Thompson,Closed,2026-04-20,22
+R00487,M0086,TR008954,the API latency may reduce conversion,1,2,2,Low,P040,Sofia Wilson,Closed,2026-04-21,17
+R00488,M0086,TR008974,the migration dependency may affect the launch date,4,2,8,Medium,P013,Lily Garcia,Open,2026-04-21,7
+R00489,M0086,TR009005,the migration dependency may affect the launch date,4,4,16,High,P040,Sofia Wilson,Open,2026-04-21,51
+R00490,M0086,TR009028,missing approvals may block deployment,5,4,20,Critical,P013,Lily Garcia,Closed,2026-04-21,9
+R00491,M0086,TR009037,the data mismatch may delay the release,3,2,6,Medium,P013,Lily Garcia,Open,2026-04-21,16
+R00492,M0087,TR009069,the support backlog may breach the SLA,4,3,12,High,P030,Sebastian Thomas,Mitigating,2026-04-22,8
+R00493,M0087,TR009088,the forecast error may impact planning,2,2,4,Low,P035,Camila Perez,Open,2026-04-22,41
+R00494,M0087,TR009091,the support backlog may breach the SLA,5,5,25,Critical,P009,Daniel Martinez,Mitigating,2026-04-22,39
+R00495,M0087,TR009093,missing approvals may block deployment,4,5,20,Critical,P009,Daniel Martinez,Closed,2026-04-22,22
+R00496,M0087,TR009113,missing approvals may block deployment,1,3,3,Low,P035,Camila Perez,Open,2026-04-22,16
+R00497,M0087,TR009134,the API latency may reduce conversion,4,2,8,Medium,P035,Camila Perez,Open,2026-04-22,55
+R00498,M0087,TR009140,the customer escalation could increase churn,2,2,4,Low,P009,Daniel Martinez,Mitigating,2026-04-22,29
+R00499,M0087,TR009146,the forecast error may impact planning,2,4,8,Medium,P009,Daniel Martinez,Open,2026-04-22,8
+R00500,M0088,TR009162,the experiment sample may be too small,1,5,5,Low,P042,Aubrey Williams,Open,2026-04-23,43
+R00501,M0088,TR009176,missing approvals may block deployment,2,5,10,Medium,P043,Ava White,Mitigating,2026-04-23,52
+R00502,M0088,TR009195,the API latency may reduce conversion,1,4,4,Low,P006,David Brown,Open,2026-04-23,0
+R00503,M0088,TR009231,missing approvals may block deployment,3,2,6,Medium,P006,David Brown,Open,2026-04-23,25
+R00504,M0088,TR009244,the vendor feed could arrive late,2,5,10,Medium,P021,Lily Davis,Open,2026-04-23,37
+R00505,M0089,TR009262,missing approvals may block deployment,2,2,4,Low,P048,Avery Martin,Closed,2026-04-25,9
+R00506,M0089,TR009274,the control gap could create an audit issue,2,3,6,Medium,P005,James Davis,Mitigating,2026-04-25,21
+R00507,M0089,TR009293,missing approvals may block deployment,2,4,8,Medium,P048,Avery Martin,Open,2026-04-25,12
+R00508,M0089,TR009318,missing approvals may block deployment,2,3,6,Medium,P013,Lily Garcia,Open,2026-04-25,45
+R00509,M0089,TR009323,the forecast error may impact planning,5,3,15,High,P048,Avery Martin,Open,2026-04-25,51
+R00510,M0090,TR009343,the migration dependency may affect the launch date,1,3,3,Low,P032,Lucas Chen,Open,2026-04-26,3
+R00511,M0090,TR009348,missing approvals may block deployment,3,3,9,Medium,P008,Henry Patel,Open,2026-04-26,45
+R00512,M0090,TR009374,limited test coverage could cause production defects,3,3,9,Medium,P042,Aubrey Williams,Open,2026-04-26,51
+R00513,M0090,TR009393,the migration dependency may affect the launch date,4,3,12,High,P008,Henry Patel,Open,2026-04-26,15
+R00514,M0090,TR009396,the current query may understate revenue,2,2,4,Low,P032,Lucas Chen,Open,2026-04-26,25
+R00515,M0090,TR009403,the data mismatch may delay the release,3,2,6,Medium,P021,Lily Davis,Closed,2026-04-26,24
+R00516,M0090,TR009405,the support backlog may breach the SLA,5,2,10,Medium,P025,Sophia Brown,Mitigating,2026-04-26,57
+R00517,M0090,TR009409,the data mismatch may delay the release,2,2,4,Low,P026,Carter Martin,Mitigating,2026-04-26,7
+R00518,M0090,TR009415,missing approvals may block deployment,2,2,4,Low,P025,Sophia Brown,Mitigating,2026-04-26,53
+R00519,M0090,TR009423,the experiment sample may be too small,4,4,16,High,P025,Sophia Brown,Open,2026-04-26,32
+R00520,M0091,TR009449,the control gap could create an audit issue,2,3,6,Medium,P019,Scarlett Brown,Mitigating,2026-04-27,47
+R00521,M0091,TR009458,the vendor feed could arrive late,3,3,9,Medium,P001,Sofia Garcia,Closed,2026-04-27,57
+R00522,M0091,TR009465,the API latency may reduce conversion,5,4,20,Critical,P009,Daniel Martinez,Open,2026-04-27,9
+R00523,M0091,TR009487,the data mismatch may delay the release,2,5,10,Medium,P027,Mason Martinez,Open,2026-04-27,9
+R00524,M0091,TR009536,the vendor feed could arrive late,3,4,12,High,P027,Mason Martinez,Closed,2026-04-27,59
+R00525,M0091,TR009540,the customer escalation could increase churn,3,3,9,Medium,P019,Scarlett Brown,Closed,2026-04-27,30
+R00526,M0091,TR009542,the experiment sample may be too small,5,4,20,Critical,P027,Mason Martinez,Mitigating,2026-04-27,8
+R00527,M0091,TR009555,the forecast error may impact planning,1,3,3,Low,P009,Daniel Martinez,Open,2026-04-27,24
+R00528,M0091,TR009562,the current query may understate revenue,5,2,10,Medium,P031,Zoey Martin,Open,2026-04-27,10
+R00529,M0092,TR009570,the customer escalation could increase churn,4,4,16,High,P049,Camila Lee,Open,2026-04-28,18
+R00530,M0092,TR009573,the migration dependency may affect the launch date,5,5,25,Critical,P024,Mia Anderson,Open,2026-04-28,13
+R00531,M0092,TR009623,the support backlog may breach the SLA,2,3,6,Medium,P049,Camila Lee,Open,2026-04-28,42
+R00532,M0092,TR009625,the data mismatch may delay the release,5,4,20,Critical,P033,Wyatt Moore,Open,2026-04-28,36
+R00533,M0093,TR009699,the current query may understate revenue,3,3,9,Medium,P021,Lily Davis,Mitigating,2026-04-30,22
+R00534,M0093,TR009708,missing approvals may block deployment,4,5,20,Critical,P013,Lily Garcia,Open,2026-04-30,63
+R00535,M0093,TR009762,the forecast error may impact planning,1,2,2,Low,P009,Daniel Martinez,Mitigating,2026-04-30,28
+R00536,M0093,TR009792,the experiment sample may be too small,1,4,4,Low,P039,Zoey Williams,Open,2026-04-30,52
+R00537,M0094,TR009805,missing approvals may block deployment,4,5,20,Critical,P040,Sofia Wilson,Closed,2026-05-01,43
+R00538,M0094,TR009831,the migration dependency may affect the launch date,3,5,15,High,P020,Ella Kim,Closed,2026-05-01,10
+R00539,M0094,TR009844,the experiment sample may be too small,4,3,12,High,P008,Henry Patel,Open,2026-05-01,15
+R00540,M0094,TR009849,limited test coverage could cause production defects,1,4,4,Low,P004,Jack Johnson,Mitigating,2026-05-01,62
+R00541,M0094,TR009861,the current query may understate revenue,5,3,15,High,P014,David Wilson,Closed,2026-05-01,5
+R00542,M0094,TR009867,the migration dependency may affect the launch date,2,4,8,Medium,P020,Ella Kim,Open,2026-05-01,0
+R00543,M0094,TR009895,the current query may understate revenue,4,3,12,High,P040,Sofia Wilson,Mitigating,2026-05-01,7
+R00544,M0095,TR009938,the customer escalation could increase churn,2,4,8,Medium,P004,Jack Johnson,Closed,2026-05-02,52
+R00545,M0095,TR009955,the data mismatch may delay the release,2,5,10,Medium,P049,Camila Lee,Mitigating,2026-05-02,14
+R00546,M0096,TR010049,the support backlog may breach the SLA,2,3,6,Medium,P050,Lily Brown,Mitigating,2026-05-03,47
+R00547,M0096,TR010107,limited test coverage could cause production defects,2,5,10,Medium,P040,Sofia Wilson,Open,2026-05-03,21
+R00548,M0097,TR010126,the API latency may reduce conversion,4,2,8,Medium,P040,Sofia Wilson,Open,2026-05-05,13
+R00549,M0097,TR010132,the control gap could create an audit issue,3,5,15,High,P029,Luke Thompson,Open,2026-05-05,52
+R00550,M0097,TR010150,the migration dependency may affect the launch date,2,2,4,Low,P030,Sebastian Thomas,Mitigating,2026-05-05,38
+R00551,M0097,TR010158,limited test coverage could cause production defects,2,4,8,Medium,P029,Luke Thompson,Open,2026-05-05,9
+R00552,M0097,TR010160,limited test coverage could cause production defects,1,2,2,Low,P030,Sebastian Thomas,Mitigating,2026-05-05,10
+R00553,M0097,TR010163,the data mismatch may delay the release,5,3,15,High,P029,Luke Thompson,Open,2026-05-05,18
+R00554,M0097,TR010166,the vendor feed could arrive late,4,4,16,High,P013,Lily Garcia,Mitigating,2026-05-05,4
+R00555,M0097,TR010168,the support backlog may breach the SLA,1,4,4,Low,P021,Lily Davis,Mitigating,2026-05-05,47
+R00556,M0097,TR010174,the API latency may reduce conversion,5,4,20,Critical,P040,Sofia Wilson,Mitigating,2026-05-05,30
+R00557,M0097,TR010181,the customer escalation could increase churn,3,5,15,High,P040,Sofia Wilson,Open,2026-05-05,5
+R00558,M0097,TR010194,the experiment sample may be too small,1,2,2,Low,P013,Lily Garcia,Open,2026-05-05,56
+R00559,M0097,TR010205,the support backlog may breach the SLA,4,5,20,Critical,P006,David Brown,Mitigating,2026-05-05,36
+R00560,M0097,TR010207,the current query may understate revenue,2,4,8,Medium,P040,Sofia Wilson,Open,2026-05-05,17
+R00561,M0098,TR010236,the customer escalation could increase churn,5,5,25,Critical,P028,Luke Perez,Closed,2026-05-06,56
+R00562,M0098,TR010245,the control gap could create an audit issue,1,4,4,Low,P046,Ethan Kim,Open,2026-05-06,64
+R00563,M0098,TR010246,the experiment sample may be too small,5,3,15,High,P037,Lucas Wilson,Mitigating,2026-05-06,63
+R00564,M0098,TR010250,limited test coverage could cause production defects,1,4,4,Low,P046,Ethan Kim,Open,2026-05-06,17
+R00565,M0098,TR010295,the API latency may reduce conversion,1,2,2,Low,P037,Lucas Wilson,Open,2026-05-06,45
+R00566,M0098,TR010324,the current query may understate revenue,2,4,8,Medium,P002,Benjamin Davis,Closed,2026-05-06,35
+R00567,M0099,TR010345,missing approvals may block deployment,1,5,5,Low,P043,Ava White,Open,2026-05-07,10
+R00568,M0099,TR010349,the experiment sample may be too small,5,5,25,Critical,P047,Sophia Perez,Open,2026-05-07,60
+R00569,M0099,TR010353,the current query may understate revenue,5,3,15,High,P038,Owen Patel,Open,2026-05-07,54
+R00570,M0099,TR010361,the forecast error may impact planning,2,2,4,Low,P013,Lily Garcia,Closed,2026-05-07,13
+R00571,M0099,TR010371,the current query may understate revenue,5,3,15,High,P016,Mia Davis,Open,2026-05-07,54
+R00572,M0099,TR010374,missing approvals may block deployment,4,2,8,Medium,P007,Layla Davis,Open,2026-05-07,7
+R00573,M0099,TR010381,the forecast error may impact planning,5,5,25,Critical,P043,Ava White,Open,2026-05-07,6
+R00574,M0099,TR010383,the API latency may reduce conversion,4,3,12,High,P043,Ava White,Mitigating,2026-05-07,51
+R00575,M0099,TR010386,the current query may understate revenue,1,5,5,Low,P043,Ava White,Open,2026-05-07,18
+R00576,M0099,TR010414,the API latency may reduce conversion,5,3,15,High,P007,Layla Davis,Mitigating,2026-05-07,16
+R00577,M0099,TR010436,the support backlog may breach the SLA,3,3,9,Medium,P038,Owen Patel,Closed,2026-05-07,64
+R00578,M0100,TR010458,the data mismatch may delay the release,3,3,9,Medium,P009,Daniel Martinez,Open,2026-05-08,6
+R00579,M0100,TR010462,the support backlog may breach the SLA,1,2,2,Low,P014,David Wilson,Open,2026-05-08,63
+R00580,M0100,TR010512,the data mismatch may delay the release,2,5,10,Medium,P007,Layla Davis,Open,2026-05-08,23
+R00581,M0100,TR010514,the forecast error may impact planning,1,5,5,Low,P022,Chloe Martinez,Open,2026-05-08,8
+R00582,M0101,TR010545,the customer escalation could increase churn,4,5,20,Critical,P019,Scarlett Brown,Closed,2026-05-10,18
+R00583,M0101,TR010558,the experiment sample may be too small,2,2,4,Low,P033,Wyatt Moore,Mitigating,2026-05-10,42
+R00584,M0101,TR010571,the vendor feed could arrive late,3,5,15,High,P009,Daniel Martinez,Open,2026-05-10,2
+R00585,M0101,TR010574,the experiment sample may be too small,4,3,12,High,P032,Lucas Chen,Open,2026-05-10,52
+R00586,M0101,TR010575,the experiment sample may be too small,5,4,20,Critical,P019,Scarlett Brown,Open,2026-05-10,12
+R00587,M0101,TR010601,the current query may understate revenue,1,4,4,Low,P015,Hannah Brown,Closed,2026-05-10,29
+R00588,M0101,TR010647,the vendor feed could arrive late,5,2,10,Medium,P048,Avery Martin,Mitigating,2026-05-10,41
+R00589,M0102,TR010668,the customer escalation could increase churn,1,4,4,Low,P028,Luke Perez,Mitigating,2026-05-11,29
+R00590,M0102,TR010692,the experiment sample may be too small,3,2,6,Medium,P042,Aubrey Williams,Open,2026-05-11,63
+R00591,M0102,TR010697,the vendor feed could arrive late,1,3,3,Low,P041,Grace Brown,Open,2026-05-11,65
+R00592,M0102,TR010700,the forecast error may impact planning,5,3,15,High,P022,Chloe Martinez,Closed,2026-05-11,12
+R00593,M0102,TR010703,the current query may understate revenue,4,5,20,Critical,P041,Grace Brown,Mitigating,2026-05-11,56
+R00594,M0102,TR010715,limited test coverage could cause production defects,1,5,5,Low,P012,Grace Martinez,Open,2026-05-11,6
+R00595,M0102,TR010742,the forecast error may impact planning,4,3,12,High,P012,Grace Martinez,Closed,2026-05-11,0
+R00596,M0103,TR010784,the customer escalation could increase churn,2,4,8,Medium,P011,Chloe Garcia,Mitigating,2026-05-12,52
+R00597,M0103,TR010789,the data mismatch may delay the release,3,5,15,High,P005,James Davis,Open,2026-05-12,19
+R00598,M0103,TR010794,the data mismatch may delay the release,4,4,16,High,P011,Chloe Garcia,Open,2026-05-12,58
+R00599,M0103,TR010829,the support backlog may breach the SLA,5,4,20,Critical,P011,Chloe Garcia,Open,2026-05-12,38
+R00600,M0103,TR010840,the migration dependency may affect the launch date,5,3,15,High,P003,Wyatt Perez,Mitigating,2026-05-12,17
+R00601,M0103,TR010846,the data mismatch may delay the release,3,4,12,High,P011,Chloe Garcia,Closed,2026-05-12,46
+R00602,M0103,TR010852,the experiment sample may be too small,1,4,4,Low,P005,James Davis,Closed,2026-05-12,61
+R00603,M0104,TR010859,the API latency may reduce conversion,4,3,12,High,P033,Wyatt Moore,Open,2026-05-13,30
+R00604,M0104,TR010888,the vendor feed could arrive late,5,4,20,Critical,P010,Aubrey Anderson,Closed,2026-05-13,23
+R00605,M0104,TR010891,the experiment sample may be too small,1,4,4,Low,P033,Wyatt Moore,Open,2026-05-13,51
+R00606,M0104,TR010900,the API latency may reduce conversion,4,2,8,Medium,P033,Wyatt Moore,Closed,2026-05-13,33
+R00607,M0104,TR010916,the forecast error may impact planning,4,2,8,Medium,P046,Ethan Kim,Closed,2026-05-13,25
+R00608,M0104,TR010953,the forecast error may impact planning,5,2,10,Medium,P033,Wyatt Moore,Open,2026-05-13,60
+R00609,M0105,TR010972,the customer escalation could increase churn,4,2,8,Medium,P027,Mason Martinez,Open,2026-05-15,54
+R00610,M0105,TR010990,limited test coverage could cause production defects,3,4,12,High,P025,Sophia Brown,Open,2026-05-15,35
+R00611,M0105,TR010997,the support backlog may breach the SLA,5,2,10,Medium,P041,Grace Brown,Mitigating,2026-05-15,65
+R00612,M0105,TR011005,the current query may understate revenue,2,5,10,Medium,P025,Sophia Brown,Open,2026-05-15,51
+R00613,M0105,TR011016,the control gap could create an audit issue,2,4,8,Medium,P025,Sophia Brown,Closed,2026-05-15,25
+R00614,M0105,TR011023,the vendor feed could arrive late,2,2,4,Low,P025,Sophia Brown,Closed,2026-05-15,36
+R00615,M0106,TR011084,the vendor feed could arrive late,1,2,2,Low,P004,Jack Johnson,Closed,2026-05-16,46
+R00616,M0106,TR011102,the support backlog may breach the SLA,5,5,25,Critical,P028,Luke Perez,Mitigating,2026-05-16,20
+R00617,M0106,TR011104,the support backlog may breach the SLA,5,5,25,Critical,P008,Henry Patel,Closed,2026-05-16,19
+R00618,M0106,TR011130,the support backlog may breach the SLA,3,2,6,Medium,P008,Henry Patel,Closed,2026-05-16,50
+R00619,M0106,TR011155,the API latency may reduce conversion,1,2,2,Low,P008,Henry Patel,Mitigating,2026-05-16,6
+R00620,M0107,TR011160,the control gap could create an audit issue,1,3,3,Low,P028,Luke Perez,Open,2026-05-17,52
+R00621,M0107,TR011161,the API latency may reduce conversion,4,4,16,High,P028,Luke Perez,Mitigating,2026-05-17,48
+R00622,M0107,TR011192,the migration dependency may affect the launch date,2,4,8,Medium,P035,Camila Perez,Open,2026-05-17,10
+R00623,M0107,TR011200,the control gap could create an audit issue,4,5,20,Critical,P019,Scarlett Brown,Closed,2026-05-17,16
+R00624,M0107,TR011208,missing approvals may block deployment,1,4,4,Low,P003,Wyatt Perez,Mitigating,2026-05-17,12
+R00625,M0107,TR011213,the vendor feed could arrive late,2,2,4,Low,P028,Luke Perez,Closed,2026-05-17,9
+R00626,M0107,TR011224,the control gap could create an audit issue,4,3,12,High,P019,Scarlett Brown,Mitigating,2026-05-17,56
+R00627,M0107,TR011226,the control gap could create an audit issue,2,2,4,Low,P035,Camila Perez,Mitigating,2026-05-17,17
+R00628,M0107,TR011230,the migration dependency may affect the launch date,1,5,5,Low,P035,Camila Perez,Open,2026-05-17,63
+R00629,M0107,TR011238,the migration dependency may affect the launch date,3,5,15,High,P028,Luke Perez,Closed,2026-05-17,8
+R00630,M0108,TR011273,the customer escalation could increase churn,2,2,4,Low,P034,Chloe White,Mitigating,2026-05-18,14
+R00631,M0108,TR011285,missing approvals may block deployment,2,5,10,Medium,P032,Lucas Chen,Open,2026-05-18,33
+R00632,M0108,TR011299,missing approvals may block deployment,3,2,6,Medium,P010,Aubrey Anderson,Closed,2026-05-18,48
+R00633,M0108,TR011328,the migration dependency may affect the launch date,5,4,20,Critical,P026,Carter Martin,Closed,2026-05-18,31
+R00634,M0109,TR011357,the control gap could create an audit issue,4,4,16,High,P048,Avery Martin,Open,2026-05-20,6
+R00635,M0109,TR011359,limited test coverage could cause production defects,2,4,8,Medium,P012,Grace Martinez,Open,2026-05-20,51
+R00636,M0109,TR011388,the experiment sample may be too small,4,5,20,Critical,P048,Avery Martin,Open,2026-05-20,54
+R00637,M0109,TR011434,limited test coverage could cause production defects,5,5,25,Critical,P022,Chloe Martinez,Open,2026-05-20,51
+R00638,M0110,TR011461,the customer escalation could increase churn,4,3,12,High,P021,Lily Davis,Mitigating,2026-05-21,29
+R00639,M0110,TR011467,missing approvals may block deployment,1,3,3,Low,P048,Avery Martin,Closed,2026-05-21,47
+R00640,M0110,TR011469,the migration dependency may affect the launch date,3,3,9,Medium,P046,Ethan Kim,Open,2026-05-21,12
+R00641,M0110,TR011500,limited test coverage could cause production defects,3,2,6,Medium,P036,Aubrey Martinez,Mitigating,2026-05-21,21
+R00642,M0110,TR011503,the customer escalation could increase churn,5,5,25,Critical,P048,Avery Martin,Mitigating,2026-05-21,5
+R00643,M0110,TR011506,the support backlog may breach the SLA,1,4,4,Low,P024,Mia Anderson,Mitigating,2026-05-21,60
+R00644,M0110,TR011509,limited test coverage could cause production defects,3,3,9,Medium,P024,Mia Anderson,Open,2026-05-21,25
+R00645,M0110,TR011531,the data mismatch may delay the release,1,2,2,Low,P036,Aubrey Martinez,Mitigating,2026-05-21,1
+R00646,M0110,TR011539,the API latency may reduce conversion,3,3,9,Medium,P036,Aubrey Martinez,Open,2026-05-21,53
+R00647,M0110,TR011560,the current query may understate revenue,5,4,20,Critical,P008,Henry Patel,Open,2026-05-21,10
+R00648,M0111,TR011623,the migration dependency may affect the launch date,1,2,2,Low,P019,Scarlett Brown,Open,2026-05-22,65
+R00649,M0111,TR011629,the vendor feed could arrive late,5,5,25,Critical,P006,David Brown,Closed,2026-05-22,0
+R00650,M0111,TR011639,missing approvals may block deployment,1,3,3,Low,P047,Sophia Perez,Open,2026-05-22,35
+R00651,M0111,TR011652,the data mismatch may delay the release,5,2,10,Medium,P002,Benjamin Davis,Open,2026-05-22,2
+R00652,M0111,TR011656,missing approvals may block deployment,4,2,8,Medium,P006,David Brown,Closed,2026-05-22,51
+R00653,M0112,TR011692,the API latency may reduce conversion,2,3,6,Medium,P018,Owen Thomas,Open,2026-05-23,34
+R00654,M0112,TR011695,missing approvals may block deployment,5,2,10,Medium,P050,Lily Brown,Mitigating,2026-05-23,43
+R00655,M0112,TR011704,the forecast error may impact planning,2,5,10,Medium,P002,Benjamin Davis,Open,2026-05-23,58
+R00656,M0112,TR011713,the migration dependency may affect the launch date,2,3,6,Medium,P050,Lily Brown,Mitigating,2026-05-23,28
+R00657,M0113,TR011768,the experiment sample may be too small,3,3,9,Medium,P045,Benjamin Johnson,Mitigating,2026-05-25,42
+R00658,M0113,TR011771,the API latency may reduce conversion,2,2,4,Low,P003,Wyatt Perez,Closed,2026-05-25,57
+R00659,M0113,TR011776,the support backlog may breach the SLA,5,5,25,Critical,P045,Benjamin Johnson,Open,2026-05-25,42
+R00660,M0113,TR011794,the migration dependency may affect the launch date,1,3,3,Low,P045,Benjamin Johnson,Open,2026-05-25,0
+R00661,M0113,TR011834,the current query may understate revenue,2,2,4,Low,P003,Wyatt Perez,Mitigating,2026-05-25,45
+R00662,M0113,TR011848,limited test coverage could cause production defects,2,2,4,Low,P045,Benjamin Johnson,Mitigating,2026-05-25,53
+R00663,M0114,TR011924,the data mismatch may delay the release,2,3,6,Medium,P031,Zoey Martin,Open,2026-05-26,5
+R00664,M0114,TR011950,the vendor feed could arrive late,1,4,4,Low,P011,Chloe Garcia,Open,2026-05-26,51
+R00665,M0114,TR011963,the experiment sample may be too small,4,4,16,High,P008,Henry Patel,Mitigating,2026-05-26,15
+R00666,M0114,TR011965,the current query may understate revenue,3,2,6,Medium,P008,Henry Patel,Mitigating,2026-05-26,0
+R00667,M0114,TR011978,the migration dependency may affect the launch date,4,2,8,Medium,P023,Luna Anderson,Open,2026-05-26,45
+R00668,M0114,TR011988,the forecast error may impact planning,3,4,12,High,P023,Luna Anderson,Open,2026-05-26,37
+R00669,M0115,TR012001,the experiment sample may be too small,2,4,8,Medium,P047,Sophia Perez,Mitigating,2026-05-27,48
+R00670,M0115,TR012006,missing approvals may block deployment,4,2,8,Medium,P047,Sophia Perez,Mitigating,2026-05-27,64
+R00671,M0115,TR012011,the control gap could create an audit issue,1,2,2,Low,P037,Lucas Wilson,Closed,2026-05-27,52
+R00672,M0115,TR012032,the data mismatch may delay the release,3,5,15,High,P006,David Brown,Open,2026-05-27,26
+R00673,M0115,TR012040,the control gap could create an audit issue,4,3,12,High,P045,Benjamin Johnson,Mitigating,2026-05-27,31
+R00674,M0115,TR012053,the data mismatch may delay the release,4,3,12,High,P015,Hannah Brown,Open,2026-05-27,3
+R00675,M0115,TR012093,the experiment sample may be too small,5,3,15,High,P015,Hannah Brown,Open,2026-05-27,6
+R00676,M0116,TR012125,the support backlog may breach the SLA,3,2,6,Medium,P035,Camila Perez,Open,2026-05-28,37
+R00677,M0116,TR012173,the customer escalation could increase churn,2,4,8,Medium,P009,Daniel Martinez,Mitigating,2026-05-28,20
+R00678,M0116,TR012174,the API latency may reduce conversion,3,5,15,High,P026,Carter Martin,Mitigating,2026-05-28,4
+R00679,M0116,TR012185,the vendor feed could arrive late,3,5,15,High,P026,Carter Martin,Closed,2026-05-28,40
+R00680,M0116,TR012193,limited test coverage could cause production defects,5,5,25,Critical,P009,Daniel Martinez,Mitigating,2026-05-28,52
+R00681,M0117,TR012223,limited test coverage could cause production defects,5,4,20,Critical,P033,Wyatt Moore,Open,2026-05-30,50
+R00682,M0117,TR012237,the support backlog may breach the SLA,4,5,20,Critical,P039,Zoey Williams,Open,2026-05-30,23
+R00683,M0117,TR012240,the experiment sample may be too small,2,4,8,Medium,P047,Sophia Perez,Mitigating,2026-05-30,37
+R00684,M0117,TR012253,the forecast error may impact planning,1,4,4,Low,P021,Lily Davis,Closed,2026-05-30,60
+R00685,M0117,TR012293,limited test coverage could cause production defects,3,4,12,High,P023,Luna Anderson,Closed,2026-05-30,53
+R00686,M0118,TR012319,the experiment sample may be too small,5,3,15,High,P016,Mia Davis,Mitigating,2026-05-31,44
+R00687,M0118,TR012350,limited test coverage could cause production defects,5,4,20,Critical,P002,Benjamin Davis,Open,2026-05-31,37
+R00688,M0118,TR012360,the forecast error may impact planning,2,3,6,Medium,P002,Benjamin Davis,Mitigating,2026-05-31,10
+R00689,M0118,TR012392,the current query may understate revenue,4,3,12,High,P016,Mia Davis,Open,2026-05-31,55
+R00690,M0118,TR012398,the vendor feed could arrive late,2,3,6,Medium,P036,Aubrey Martinez,Open,2026-05-31,43
+R00691,M0118,TR012411,the current query may understate revenue,1,3,3,Low,P016,Mia Davis,Mitigating,2026-05-31,20
+R00692,M0118,TR012412,the current query may understate revenue,2,2,4,Low,P038,Owen Patel,Open,2026-05-31,59
+R00693,M0119,TR012434,the vendor feed could arrive late,4,4,16,High,P035,Camila Perez,Mitigating,2026-06-01,36
+R00694,M0119,TR012441,the current query may understate revenue,2,2,4,Low,P027,Mason Martinez,Open,2026-06-01,26
+R00695,M0119,TR012477,limited test coverage could cause production defects,1,2,2,Low,P023,Luna Anderson,Open,2026-06-01,16
+R00696,M0119,TR012528,the support backlog may breach the SLA,4,2,8,Medium,P035,Camila Perez,Mitigating,2026-06-01,26
+R00697,M0119,TR012541,the forecast error may impact planning,2,3,6,Medium,P035,Camila Perez,Mitigating,2026-06-01,16
+R00698,M0120,TR012551,missing approvals may block deployment,4,4,16,High,P031,Zoey Martin,Closed,2026-06-02,22
+R00699,M0120,TR012586,the forecast error may impact planning,3,4,12,High,P038,Owen Patel,Mitigating,2026-06-02,9
+R00700,M0120,TR012601,the API latency may reduce conversion,5,5,25,Critical,P038,Owen Patel,Mitigating,2026-06-02,65
+R00701,M0120,TR012616,the experiment sample may be too small,5,5,25,Critical,P006,David Brown,Closed,2026-06-02,50
+R00702,M0120,TR012623,the data mismatch may delay the release,3,3,9,Medium,P038,Owen Patel,Closed,2026-06-02,54
+R00703,M0121,TR012638,the control gap could create an audit issue,1,3,3,Low,P049,Camila Lee,Open,2026-06-04,62
+R00704,M0121,TR012654,missing approvals may block deployment,3,5,15,High,P047,Sophia Perez,Open,2026-06-04,59
+R00705,M0121,TR012666,the API latency may reduce conversion,3,3,9,Medium,P047,Sophia Perez,Mitigating,2026-06-04,25
+R00706,M0121,TR012677,missing approvals may block deployment,3,2,6,Medium,P043,Ava White,Open,2026-06-04,27
+R00707,M0121,TR012716,the vendor feed could arrive late,2,3,6,Medium,P001,Sofia Garcia,Closed,2026-06-04,48
+R00708,M0121,TR012717,the API latency may reduce conversion,1,5,5,Low,P003,Wyatt Perez,Mitigating,2026-06-04,19
+R00709,M0121,TR012736,the API latency may reduce conversion,4,4,16,High,P043,Ava White,Mitigating,2026-06-04,7
+R00710,M0121,TR012741,the vendor feed could arrive late,5,2,10,Medium,P003,Wyatt Perez,Open,2026-06-04,47
+R00711,M0122,TR012767,limited test coverage could cause production defects,2,5,10,Medium,P028,Luke Perez,Closed,2026-06-05,47
+R00712,M0122,TR012791,the vendor feed could arrive late,2,5,10,Medium,P011,Chloe Garcia,Mitigating,2026-06-05,14
+R00713,M0122,TR012828,the support backlog may breach the SLA,4,3,12,High,P036,Aubrey Martinez,Mitigating,2026-06-05,58
+R00714,M0123,TR012866,the forecast error may impact planning,4,2,8,Medium,P025,Sophia Brown,Open,2026-06-06,4
+R00715,M0123,TR012893,the experiment sample may be too small,1,4,4,Low,P027,Mason Martinez,Closed,2026-06-06,41
+R00716,M0123,TR012921,the control gap could create an audit issue,2,2,4,Low,P010,Aubrey Anderson,Mitigating,2026-06-06,38
+R00717,M0123,TR012927,the experiment sample may be too small,3,4,12,High,P027,Mason Martinez,Closed,2026-06-06,15
+R00718,M0124,TR012976,the current query may understate revenue,1,5,5,Low,P045,Benjamin Johnson,Closed,2026-06-07,56
+R00719,M0124,TR013015,the API latency may reduce conversion,2,4,8,Medium,P040,Sofia Wilson,Open,2026-06-07,56
+R00720,M0125,TR013077,the support backlog may breach the SLA,5,3,15,High,P041,Grace Brown,Mitigating,2026-06-09,40
+R00721,M0125,TR013084,missing approvals may block deployment,5,3,15,High,P039,Zoey Williams,Open,2026-06-09,46
+R00722,M0125,TR013112,the support backlog may breach the SLA,2,3,6,Medium,P006,David Brown,Open,2026-06-09,13
+R00723,M0125,TR013123,limited test coverage could cause production defects,4,5,20,Critical,P028,Luke Perez,Open,2026-06-09,10
+R00724,M0125,TR013124,the control gap could create an audit issue,2,2,4,Low,P045,Benjamin Johnson,Closed,2026-06-09,37
+R00725,M0125,TR013131,the data mismatch may delay the release,1,4,4,Low,P041,Grace Brown,Mitigating,2026-06-09,31
+R00726,M0125,TR013147,the experiment sample may be too small,3,3,9,Medium,P049,Camila Lee,Mitigating,2026-06-09,37
+R00727,M0126,TR013152,missing approvals may block deployment,5,5,25,Critical,P019,Scarlett Brown,Closed,2026-06-10,63
+R00728,M0126,TR013161,the experiment sample may be too small,1,5,5,Low,P038,Owen Patel,Open,2026-06-10,60
+R00729,M0126,TR013168,the current query may understate revenue,2,2,4,Low,P038,Owen Patel,Open,2026-06-10,46
+R00730,M0126,TR013200,the vendor feed could arrive late,3,5,15,High,P022,Chloe Martinez,Closed,2026-06-10,10
+R00731,M0126,TR013206,the control gap could create an audit issue,3,5,15,High,P038,Owen Patel,Closed,2026-06-10,50
+R00732,M0126,TR013222,the migration dependency may affect the launch date,3,3,9,Medium,P038,Owen Patel,Open,2026-06-10,22
+R00733,M0126,TR013238,the forecast error may impact planning,5,3,15,High,P016,Mia Davis,Mitigating,2026-06-10,41
+R00734,M0127,TR013270,the vendor feed could arrive late,1,3,3,Low,P019,Scarlett Brown,Closed,2026-06-11,31
+R00735,M0127,TR013294,missing approvals may block deployment,5,2,10,Medium,P029,Luke Thompson,Open,2026-06-11,38
+R00736,M0127,TR013297,the customer escalation could increase churn,5,2,10,Medium,P029,Luke Thompson,Open,2026-06-11,49
+R00737,M0127,TR013306,missing approvals may block deployment,5,4,20,Critical,P019,Scarlett Brown,Closed,2026-06-11,47
+R00738,M0127,TR013315,the vendor feed could arrive late,5,4,20,Critical,P043,Ava White,Mitigating,2026-06-11,16
+R00739,M0128,TR013332,limited test coverage could cause production defects,5,3,15,High,P020,Ella Kim,Open,2026-06-12,13
+R00740,M0128,TR013334,missing approvals may block deployment,1,3,3,Low,P014,David Wilson,Mitigating,2026-06-12,59
+R00741,M0128,TR013340,the experiment sample may be too small,5,2,10,Medium,P046,Ethan Kim,Mitigating,2026-06-12,6
+R00742,M0128,TR013342,the API latency may reduce conversion,4,2,8,Medium,P046,Ethan Kim,Open,2026-06-12,16
+R00743,M0128,TR013367,the control gap could create an audit issue,4,5,20,Critical,P046,Ethan Kim,Open,2026-06-12,4
+R00744,M0128,TR013374,the vendor feed could arrive late,4,5,20,Critical,P041,Grace Brown,Mitigating,2026-06-12,56
+R00745,M0128,TR013395,the control gap could create an audit issue,5,5,25,Critical,P046,Ethan Kim,Closed,2026-06-12,63
+R00746,M0128,TR013407,the control gap could create an audit issue,3,2,6,Medium,P014,David Wilson,Open,2026-06-12,56
+R00747,M0128,TR013414,the control gap could create an audit issue,3,4,12,High,P020,Ella Kim,Open,2026-06-12,24
+R00748,M0128,TR013423,the control gap could create an audit issue,5,2,10,Medium,P005,James Davis,Mitigating,2026-06-12,63
+R00749,M0129,TR013437,the migration dependency may affect the launch date,3,3,9,Medium,P021,Lily Davis,Mitigating,2026-06-14,60
+R00750,M0129,TR013463,the customer escalation could increase churn,1,2,2,Low,P029,Luke Thompson,Mitigating,2026-06-14,60
+R00751,M0129,TR013478,the forecast error may impact planning,5,3,15,High,P037,Lucas Wilson,Mitigating,2026-06-14,27
+R00752,M0129,TR013487,the experiment sample may be too small,4,4,16,High,P037,Lucas Wilson,Open,2026-06-14,52
+R00753,M0129,TR013491,limited test coverage could cause production defects,5,5,25,Critical,P010,Aubrey Anderson,Mitigating,2026-06-14,6
+R00754,M0129,TR013505,the forecast error may impact planning,5,2,10,Medium,P037,Lucas Wilson,Mitigating,2026-06-14,41
+R00755,M0129,TR013507,the experiment sample may be too small,5,5,25,Critical,P037,Lucas Wilson,Mitigating,2026-06-14,54
+R00756,M0129,TR013511,the forecast error may impact planning,4,3,12,High,P037,Lucas Wilson,Closed,2026-06-14,59
+R00757,M0129,TR013520,the data mismatch may delay the release,5,2,10,Medium,P010,Aubrey Anderson,Open,2026-06-14,57
+R00758,M0129,TR013527,the forecast error may impact planning,4,3,12,High,P021,Lily Davis,Open,2026-06-14,41
+R00759,M0129,TR013534,the forecast error may impact planning,3,2,6,Medium,P037,Lucas Wilson,Mitigating,2026-06-14,8
+R00760,M0129,TR013545,limited test coverage could cause production defects,2,3,6,Medium,P029,Luke Thompson,Open,2026-06-14,59
+R00761,M0129,TR013556,the customer escalation could increase churn,4,2,8,Medium,P037,Lucas Wilson,Open,2026-06-14,1
+R00762,M0130,TR013564,the control gap could create an audit issue,3,2,6,Medium,P008,Henry Patel,Mitigating,2026-06-15,10
+R00763,M0130,TR013568,the forecast error may impact planning,4,5,20,Critical,P008,Henry Patel,Open,2026-06-15,44
+R00764,M0130,TR013585,limited test coverage could cause production defects,3,4,12,High,P015,Hannah Brown,Open,2026-06-15,58
+R00765,M0130,TR013598,the current query may understate revenue,2,3,6,Medium,P010,Aubrey Anderson,Mitigating,2026-06-15,53
+R00766,M0130,TR013609,the experiment sample may be too small,2,3,6,Medium,P050,Lily Brown,Mitigating,2026-06-15,47
+R00767,M0130,TR013612,the forecast error may impact planning,4,3,12,High,P010,Aubrey Anderson,Open,2026-06-15,22
+R00768,M0130,TR013632,the migration dependency may affect the launch date,1,5,5,Low,P050,Lily Brown,Open,2026-06-15,14
+R00769,M0130,TR013657,the API latency may reduce conversion,5,2,10,Medium,P044,Noah Garcia,Open,2026-06-15,30
+R00770,M0130,TR013670,the current query may understate revenue,1,4,4,Low,P014,David Wilson,Closed,2026-06-15,11
+R00771,M0131,TR013708,the forecast error may impact planning,3,5,15,High,P016,Mia Davis,Open,2026-06-16,17
+R00772,M0131,TR013717,the migration dependency may affect the launch date,3,2,6,Medium,P045,Benjamin Johnson,Mitigating,2026-06-16,65
+R00773,M0131,TR013721,the forecast error may impact planning,5,5,25,Critical,P045,Benjamin Johnson,Open,2026-06-16,7
+R00774,M0131,TR013730,the forecast error may impact planning,5,5,25,Critical,P033,Wyatt Moore,Mitigating,2026-06-16,36
+R00775,M0131,TR013738,the customer escalation could increase churn,4,5,20,Critical,P021,Lily Davis,Mitigating,2026-06-16,39
+R00776,M0131,TR013763,limited test coverage could cause production defects,1,2,2,Low,P003,Wyatt Perez,Mitigating,2026-06-16,23
+R00777,M0132,TR013782,the customer escalation could increase churn,5,3,15,High,P026,Carter Martin,Open,2026-06-17,13
+R00778,M0132,TR013783,the experiment sample may be too small,2,3,6,Medium,P010,Aubrey Anderson,Closed,2026-06-17,1
+R00779,M0132,TR013784,the migration dependency may affect the launch date,3,3,9,Medium,P003,Wyatt Perez,Closed,2026-06-17,37
+R00780,M0132,TR013816,the forecast error may impact planning,2,3,6,Medium,P042,Aubrey Williams,Mitigating,2026-06-17,5
+R00781,M0132,TR013849,the data mismatch may delay the release,5,5,25,Critical,P003,Wyatt Perez,Closed,2026-06-17,26
+R00782,M0132,TR013863,the forecast error may impact planning,2,3,6,Medium,P042,Aubrey Williams,Mitigating,2026-06-17,49
+R00783,M0133,TR013878,the customer escalation could increase churn,2,5,10,Medium,P025,Sophia Brown,Open,2026-06-19,54
+R00784,M0133,TR013891,the data mismatch may delay the release,5,2,10,Medium,P028,Luke Perez,Open,2026-06-19,45
+R00785,M0133,TR013903,the forecast error may impact planning,4,2,8,Medium,P025,Sophia Brown,Closed,2026-06-19,15
+R00786,M0133,TR013910,the current query may understate revenue,2,5,10,Medium,P006,David Brown,Closed,2026-06-19,63
+R00787,M0133,TR013920,the API latency may reduce conversion,2,2,4,Low,P006,David Brown,Closed,2026-06-19,59
+R00788,M0133,TR013977,the experiment sample may be too small,3,3,9,Medium,P042,Aubrey Williams,Mitigating,2026-06-19,28
+R00789,M0134,TR014000,the forecast error may impact planning,2,2,4,Low,P004,Jack Johnson,Closed,2026-06-20,2
+R00790,M0134,TR014002,the forecast error may impact planning,3,5,15,High,P016,Mia Davis,Closed,2026-06-20,43
+R00791,M0134,TR014018,the vendor feed could arrive late,2,3,6,Medium,P002,Benjamin Davis,Open,2026-06-20,11
+R00792,M0134,TR014041,the experiment sample may be too small,4,5,20,Critical,P020,Ella Kim,Mitigating,2026-06-20,26
+R00793,M0134,TR014049,the data mismatch may delay the release,2,3,6,Medium,P016,Mia Davis,Closed,2026-06-20,54
+R00794,M0134,TR014087,the migration dependency may affect the launch date,1,4,4,Low,P020,Ella Kim,Open,2026-06-20,49
+R00795,M0135,TR014109,missing approvals may block deployment,3,3,9,Medium,P031,Zoey Martin,Closed,2026-06-21,32
+R00796,M0135,TR014116,the forecast error may impact planning,3,4,12,High,P021,Lily Davis,Mitigating,2026-06-21,16
+R00797,M0135,TR014132,the customer escalation could increase churn,3,3,9,Medium,P047,Sophia Perez,Mitigating,2026-06-21,49
+R00798,M0135,TR014133,the migration dependency may affect the launch date,3,5,15,High,P041,Grace Brown,Mitigating,2026-06-21,0
+R00799,M0135,TR014137,the customer escalation could increase churn,3,3,9,Medium,P017,Luna Garcia,Open,2026-06-21,56
+R00800,M0135,TR014155,the current query may understate revenue,5,4,20,Critical,P021,Lily Davis,Closed,2026-06-21,28
+R00801,M0136,TR014204,the customer escalation could increase churn,5,4,20,Critical,P036,Aubrey Martinez,Mitigating,2026-06-22,65
+R00802,M0136,TR014212,the control gap could create an audit issue,1,5,5,Low,P010,Aubrey Anderson,Open,2026-06-22,12
+R00803,M0136,TR014234,the forecast error may impact planning,1,2,2,Low,P010,Aubrey Anderson,Open,2026-06-22,5
+R00804,M0136,TR014236,the current query may understate revenue,5,2,10,Medium,P018,Owen Thomas,Open,2026-06-22,62
+R00805,M0136,TR014266,the forecast error may impact planning,1,5,5,Low,P010,Aubrey Anderson,Closed,2026-06-22,57
+R00806,M0136,TR014273,the vendor feed could arrive late,4,2,8,Medium,P021,Lily Davis,Closed,2026-06-22,58
+R00807,M0136,TR014276,missing approvals may block deployment,2,4,8,Medium,P018,Owen Thomas,Closed,2026-06-22,38
+R00808,M0136,TR014291,missing approvals may block deployment,3,2,6,Medium,P036,Aubrey Martinez,Closed,2026-06-22,48
+R00809,M0137,TR014316,the control gap could create an audit issue,2,5,10,Medium,P039,Zoey Williams,Open,2026-06-24,31
+R00810,M0137,TR014320,the control gap could create an audit issue,5,2,10,Medium,P048,Avery Martin,Open,2026-06-24,64
+R00811,M0137,TR014337,the support backlog may breach the SLA,2,2,4,Low,P048,Avery Martin,Open,2026-06-24,45
+R00812,M0138,TR014411,the control gap could create an audit issue,4,3,12,High,P024,Mia Anderson,Open,2026-06-25,14
+R00813,M0138,TR014476,the vendor feed could arrive late,4,2,8,Medium,P020,Ella Kim,Mitigating,2026-06-25,57
+R00814,M0138,TR014493,the data mismatch may delay the release,3,2,6,Medium,P004,Jack Johnson,Open,2026-06-25,33
+R00815,M0139,TR014517,the forecast error may impact planning,1,5,5,Low,P048,Avery Martin,Open,2026-06-26,43
+R00816,M0139,TR014529,the API latency may reduce conversion,3,5,15,High,P050,Lily Brown,Mitigating,2026-06-26,32
+R00817,M0139,TR014540,the migration dependency may affect the launch date,1,5,5,Low,P048,Avery Martin,Closed,2026-06-26,13
+R00818,M0139,TR014554,the migration dependency may affect the launch date,1,2,2,Low,P007,Layla Davis,Mitigating,2026-06-26,7
+R00819,M0139,TR014557,the data mismatch may delay the release,3,4,12,High,P050,Lily Brown,Mitigating,2026-06-26,45
+R00820,M0139,TR014565,the customer escalation could increase churn,3,2,6,Medium,P037,Lucas Wilson,Mitigating,2026-06-26,61
+R00821,M0139,TR014594,the data mismatch may delay the release,2,2,4,Low,P007,Layla Davis,Open,2026-06-26,3
+R00822,M0139,TR014598,the data mismatch may delay the release,1,3,3,Low,P050,Lily Brown,Open,2026-06-26,17
+R00823,M0140,TR014616,the customer escalation could increase churn,5,4,20,Critical,P035,Camila Perez,Mitigating,2026-06-27,40
+R00824,M0140,TR014639,the vendor feed could arrive late,1,2,2,Low,P026,Carter Martin,Closed,2026-06-27,38
+R00825,M0140,TR014651,the customer escalation could increase churn,2,5,10,Medium,P038,Owen Patel,Open,2026-06-27,58
+R00826,M0140,TR014661,the migration dependency may affect the launch date,2,4,8,Medium,P026,Carter Martin,Closed,2026-06-27,1
+R00827,M0140,TR014692,the current query may understate revenue,1,4,4,Low,P007,Layla Davis,Mitigating,2026-06-27,23
+R00828,M0141,TR014716,the customer escalation could increase churn,4,4,16,High,P045,Benjamin Johnson,Mitigating,2026-06-29,64
+R00829,M0141,TR014734,the data mismatch may delay the release,4,4,16,High,P034,Chloe White,Open,2026-06-29,12
+R00830,M0141,TR014737,the API latency may reduce conversion,3,4,12,High,P025,Sophia Brown,Open,2026-06-29,61
+R00831,M0141,TR014750,the control gap could create an audit issue,2,2,4,Low,P025,Sophia Brown,Closed,2026-06-29,61
+R00832,M0141,TR014768,limited test coverage could cause production defects,5,5,25,Critical,P017,Luna Garcia,Closed,2026-06-29,54
+R00833,M0141,TR014777,missing approvals may block deployment,3,5,15,High,P025,Sophia Brown,Mitigating,2026-06-29,2
+R00834,M0141,TR014779,the forecast error may impact planning,4,2,8,Medium,P017,Luna Garcia,Open,2026-06-29,13
+R00835,M0141,TR014793,the current query may understate revenue,2,3,6,Medium,P034,Chloe White,Closed,2026-06-29,12
+R00836,M0141,TR014796,the support backlog may breach the SLA,3,5,15,High,P047,Sophia Perez,Open,2026-06-29,33
+R00837,M0142,TR014861,the vendor feed could arrive late,5,4,20,Critical,P020,Ella Kim,Open,2026-06-30,56
+R00838,M0142,TR014869,the control gap could create an audit issue,1,4,4,Low,P020,Ella Kim,Open,2026-06-30,48
+R00839,M0142,TR014876,the forecast error may impact planning,3,4,12,High,P024,Mia Anderson,Open,2026-06-30,31
+R00840,M0143,TR014922,the migration dependency may affect the launch date,5,3,15,High,P043,Ava White,Open,2026-07-01,25
+R00841,M0143,TR014951,the experiment sample may be too small,5,4,20,Critical,P017,Luna Garcia,Open,2026-07-01,4
+R00842,M0143,TR014989,the control gap could create an audit issue,4,5,20,Critical,P043,Ava White,Mitigating,2026-07-01,49
+R00843,M0143,TR014990,the experiment sample may be too small,1,3,3,Low,P014,David Wilson,Open,2026-07-01,18
+R00844,M0144,TR015010,the data mismatch may delay the release,3,3,9,Medium,P009,Daniel Martinez,Mitigating,2026-07-02,2
+R00845,M0144,TR015011,the experiment sample may be too small,3,2,6,Medium,P006,David Brown,Closed,2026-07-02,14
+R00846,M0144,TR015029,the customer escalation could increase churn,3,4,12,High,P031,Zoey Martin,Open,2026-07-02,59
+R00847,M0144,TR015041,the API latency may reduce conversion,3,3,9,Medium,P017,Luna Garcia,Mitigating,2026-07-02,60
+R00848,M0144,TR015045,the data mismatch may delay the release,1,3,3,Low,P006,David Brown,Open,2026-07-02,23
+R00849,M0144,TR015049,limited test coverage could cause production defects,4,4,16,High,P021,Lily Davis,Open,2026-07-02,21
+R00850,M0144,TR015075,the vendor feed could arrive late,2,2,4,Low,P017,Luna Garcia,Open,2026-07-02,26
+R00851,M0145,TR015105,the experiment sample may be too small,5,2,10,Medium,P042,Aubrey Williams,Mitigating,2026-07-04,58
+R00852,M0145,TR015121,the data mismatch may delay the release,4,3,12,High,P028,Luke Perez,Open,2026-07-04,54
+R00853,M0145,TR015156,the migration dependency may affect the launch date,3,3,9,Medium,P042,Aubrey Williams,Closed,2026-07-04,63
+R00854,M0145,TR015180,the customer escalation could increase churn,5,3,15,High,P037,Lucas Wilson,Mitigating,2026-07-04,21
+R00855,M0145,TR015184,the API latency may reduce conversion,4,2,8,Medium,P037,Lucas Wilson,Open,2026-07-04,40
+R00856,M0145,TR015185,the experiment sample may be too small,4,2,8,Medium,P009,Daniel Martinez,Open,2026-07-04,58
+R00857,M0146,TR015256,the forecast error may impact planning,1,3,3,Low,P004,Jack Johnson,Mitigating,2026-07-05,47
+R00858,M0146,TR015257,the vendor feed could arrive late,4,4,16,High,P026,Carter Martin,Open,2026-07-05,34
+R00859,M0146,TR015266,the migration dependency may affect the launch date,3,2,6,Medium,P009,Daniel Martinez,Open,2026-07-05,64
+R00860,M0146,TR015292,the migration dependency may affect the launch date,2,3,6,Medium,P021,Lily Davis,Open,2026-07-05,16
+R00861,M0146,TR015300,missing approvals may block deployment,5,5,25,Critical,P005,James Davis,Open,2026-07-05,10
+R00862,M0147,TR015318,the vendor feed could arrive late,5,2,10,Medium,P019,Scarlett Brown,Mitigating,2026-07-06,18
+R00863,M0147,TR015331,the customer escalation could increase churn,2,5,10,Medium,P011,Chloe Garcia,Mitigating,2026-07-06,62
+R00864,M0147,TR015333,missing approvals may block deployment,1,2,2,Low,P022,Chloe Martinez,Open,2026-07-06,30
+R00865,M0147,TR015339,the vendor feed could arrive late,4,4,16,High,P019,Scarlett Brown,Open,2026-07-06,17
+R00866,M0147,TR015343,the API latency may reduce conversion,4,2,8,Medium,P042,Aubrey Williams,Open,2026-07-06,1
+R00867,M0148,TR015417,the support backlog may breach the SLA,4,3,12,High,P008,Henry Patel,Open,2026-07-07,23
+R00868,M0148,TR015418,the experiment sample may be too small,2,4,8,Medium,P008,Henry Patel,Open,2026-07-07,40
+R00869,M0148,TR015422,the support backlog may breach the SLA,2,5,10,Medium,P022,Chloe Martinez,Closed,2026-07-07,5
+R00870,M0148,TR015428,missing approvals may block deployment,3,5,15,High,P046,Ethan Kim,Open,2026-07-07,16
+R00871,M0148,TR015463,the support backlog may breach the SLA,5,5,25,Critical,P022,Chloe Martinez,Open,2026-07-07,26
+R00872,M0148,TR015468,the control gap could create an audit issue,4,2,8,Medium,P030,Sebastian Thomas,Mitigating,2026-07-07,56
+R00873,M0148,TR015470,missing approvals may block deployment,4,5,20,Critical,P008,Henry Patel,Mitigating,2026-07-07,25
+R00874,M0148,TR015481,the current query may understate revenue,2,4,8,Medium,P034,Chloe White,Mitigating,2026-07-07,35
+R00875,M0148,TR015489,missing approvals may block deployment,2,3,6,Medium,P046,Ethan Kim,Closed,2026-07-07,9
+R00876,M0148,TR015499,missing approvals may block deployment,1,5,5,Low,P022,Chloe Martinez,Open,2026-07-07,49
+R00877,M0148,TR015512,the migration dependency may affect the launch date,1,4,4,Low,P008,Henry Patel,Mitigating,2026-07-07,64
+R00878,M0149,TR015555,the current query may understate revenue,4,2,8,Medium,P031,Zoey Martin,Open,2026-07-09,31
+R00879,M0149,TR015558,the support backlog may breach the SLA,1,4,4,Low,P025,Sophia Brown,Open,2026-07-09,5
+R00880,M0149,TR015559,the API latency may reduce conversion,2,5,10,Medium,P041,Grace Brown,Closed,2026-07-09,24
+R00881,M0149,TR015567,limited test coverage could cause production defects,2,2,4,Low,P011,Chloe Garcia,Open,2026-07-09,17
+R00882,M0149,TR015577,the current query may understate revenue,4,5,20,Critical,P045,Benjamin Johnson,Closed,2026-07-09,10
+R00883,M0149,TR015592,missing approvals may block deployment,1,3,3,Low,P011,Chloe Garcia,Closed,2026-07-09,18
+R00884,M0149,TR015597,the forecast error may impact planning,3,4,12,High,P011,Chloe Garcia,Open,2026-07-09,65
+R00885,M0149,TR015601,the vendor feed could arrive late,2,2,4,Low,P039,Zoey Williams,Mitigating,2026-07-09,34
+R00886,M0150,TR015610,limited test coverage could cause production defects,5,3,15,High,P040,Sofia Wilson,Open,2026-07-10,20
+R00887,M0150,TR015654,the migration dependency may affect the launch date,3,3,9,Medium,P001,Sofia Garcia,Mitigating,2026-07-10,46
+R00888,M0150,TR015675,the data mismatch may delay the release,4,4,16,High,P013,Lily Garcia,Mitigating,2026-07-10,39
+R00889,M0150,TR015703,the vendor feed could arrive late,1,3,3,Low,P048,Avery Martin,Open,2026-07-10,15
+R00890,M0150,TR015721,the control gap could create an audit issue,2,5,10,Medium,P048,Avery Martin,Open,2026-07-10,38

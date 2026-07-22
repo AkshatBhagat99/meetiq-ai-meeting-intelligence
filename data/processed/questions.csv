@@ -1,0 +1,1038 @@
+question_id,meeting_id,source_transcript_id,question_text,asked_by_id,asked_by_name,resolved_flag,answer_text,resolution_days,topic_name
+Q00001,M0001,TR000007,Who owns the final validation?,P017,Luna Garcia,0,,,data quality
+Q00002,M0001,TR000015,Is the customer impact already quantified?,P020,Ella Kim,1,The team agreed that the existing source remains authoritative.,10.0,customer dashboard
+Q00003,M0001,TR000052,Has Compliance approved the control?,P002,Benjamin Davis,0,,,data quality
+Q00004,M0001,TR000055,Who owns the final validation?,P006,David Brown,1,The team agreed that the existing source remains authoritative.,9.0,marketing attribution
+Q00005,M0001,TR000061,Which data source should be treated as authoritative?,P017,Luna Garcia,1,The issue affects a limited pilot group and not all customers.,7.0,customer dashboard
+Q00006,M0001,TR000073,What is blocking the vendor feed?,P020,Ella Kim,1,Finance will provide the final definition after validation.,10.0,data quality
+Q00007,M0001,TR000076,Why did the metric change this week?,P002,Benjamin Davis,1,The owner confirmed the answer in the project documentation.,6.0,product adoption
+Q00008,M0001,TR000100,Is the customer impact already quantified?,P006,David Brown,0,,,sales pipeline
+Q00009,M0002,TR000104,Is the customer impact already quantified?,P020,Ella Kim,0,,,support backlog
+Q00010,M0002,TR000124,What is blocking the vendor feed?,P044,Noah Garcia,1,The issue affects a limited pilot group and not all customers.,0.0,support backlog
+Q00011,M0002,TR000133,How many customers are affected?,P020,Ella Kim,1,The team agreed that the existing source remains authoritative.,8.0,support backlog
+Q00012,M0002,TR000137,Should we extend the experiment?,P010,Aubrey Anderson,1,Finance will provide the final definition after validation.,9.0,sales pipeline
+Q00013,M0002,TR000150,Is the customer impact already quantified?,P010,Aubrey Anderson,0,,,model validation
+Q00014,M0002,TR000154,Should we extend the experiment?,P044,Noah Garcia,1,The owner confirmed the answer in the project documentation.,9.0,finance approval
+Q00015,M0002,TR000188,When will testing be completed?,P004,Jack Johnson,1,The owner confirmed the answer in the project documentation.,8.0,sales pipeline
+Q00016,M0002,TR000195,Why did the metric change this week?,P010,Aubrey Anderson,0,,,incident resolution
+Q00017,M0002,TR000199,Has Compliance approved the control?,P020,Ella Kim,0,,,finance approval
+Q00018,M0003,TR000205,What is blocking the vendor feed?,P021,Lily Davis,1,The owner confirmed the answer in the project documentation.,6.0,vendor onboarding
+Q00019,M0003,TR000268,When will testing be completed?,P011,Chloe Garcia,1,The issue affects a limited pilot group and not all customers.,7.0,vendor onboarding
+Q00020,M0003,TR000274,What is blocking the vendor feed?,P020,Ella Kim,1,Finance will provide the final definition after validation.,8.0,support backlog
+Q00021,M0003,TR000279,Which data source should be treated as authoritative?,P033,Wyatt Moore,1,The owner confirmed the answer in the project documentation.,4.0,release readiness
+Q00022,M0003,TR000290,Can the release proceed without Finance approval?,P029,Luke Thompson,1,The issue affects a limited pilot group and not all customers.,6.0,release readiness
+Q00023,M0003,TR000297,What is blocking the vendor feed?,P020,Ella Kim,1,The team agreed that the existing source remains authoritative.,4.0,data quality
+Q00024,M0003,TR000306,Who owns the final validation?,P019,Scarlett Brown,0,,,data quality
+Q00025,M0004,TR000327,How many customers are affected?,P014,David Wilson,1,The team agreed that the existing source remains authoritative.,12.0,model validation
+Q00026,M0004,TR000341,Which data source should be treated as authoritative?,P012,Grace Martinez,0,,,model validation
+Q00027,M0004,TR000343,Has Compliance approved the control?,P014,David Wilson,1,Finance will provide the final definition after validation.,10.0,customer churn
+Q00028,M0004,TR000345,Has Compliance approved the control?,P048,Avery Martin,1,The team agreed that the existing source remains authoritative.,11.0,model validation
+Q00029,M0004,TR000374,Who owns the final validation?,P030,Sebastian Thomas,0,,,invoice reconciliation
+Q00030,M0004,TR000401,How many customers are affected?,P030,Sebastian Thomas,1,The issue affects a limited pilot group and not all customers.,5.0,customer churn
+Q00031,M0004,TR000418,Who owns the final validation?,P012,Grace Martinez,0,,,customer churn
+Q00032,M0004,TR000424,When will testing be completed?,P028,Luke Perez,0,,,customer churn
+Q00033,M0004,TR000434,Why did the metric change this week?,P012,Grace Martinez,1,Finance will provide the final definition after validation.,1.0,customer churn
+Q00034,M0004,TR000444,How will we measure success?,P012,Grace Martinez,1,The issue affects a limited pilot group and not all customers.,5.0,customer churn
+Q00035,M0005,TR000453,How many customers are affected?,P047,Sophia Perez,0,,,revenue calculation
+Q00036,M0005,TR000466,When will testing be completed?,P009,Daniel Martinez,1,The issue affects a limited pilot group and not all customers.,2.0,revenue calculation
+Q00037,M0005,TR000492,Why did the metric change this week?,P010,Aubrey Anderson,0,,,revenue calculation
+Q00038,M0005,TR000504,How many customers are affected?,P009,Daniel Martinez,1,The team agreed that the existing source remains authoritative.,4.0,regulatory controls
+Q00039,M0005,TR000506,Is the customer impact already quantified?,P009,Daniel Martinez,1,The team agreed that the existing source remains authoritative.,4.0,revenue calculation
+Q00040,M0005,TR000538,Which data source should be treated as authoritative?,P016,Mia Davis,0,,,revenue calculation
+Q00041,M0006,TR000620,Is the customer impact already quantified?,P040,Sofia Wilson,1,The team agreed that the existing source remains authoritative.,1.0,regulatory controls
+Q00042,M0006,TR000629,Why did the metric change this week?,P040,Sofia Wilson,0,,,access management
+Q00043,M0006,TR000641,What is the approved revenue definition?,P033,Wyatt Moore,0,,,regulatory controls
+Q00044,M0006,TR000654,Why did the metric change this week?,P011,Chloe Garcia,1,Finance will provide the final definition after validation.,9.0,regulatory controls
+Q00045,M0007,TR000676,Can the release proceed without Finance approval?,P040,Sofia Wilson,1,The owner confirmed the answer in the project documentation.,2.0,forecast accuracy
+Q00046,M0007,TR000683,What is blocking the vendor feed?,P035,Camila Perez,1,Finance will provide the final definition after validation.,9.0,forecast accuracy
+Q00047,M0007,TR000719,Who owns the final validation?,P027,Mason Martinez,1,Finance will provide the final definition after validation.,8.0,regulatory controls
+Q00048,M0007,TR000723,Why did the metric change this week?,P030,Sebastian Thomas,0,,,forecast accuracy
+Q00049,M0007,TR000754,What is blocking the vendor feed?,P034,Chloe White,1,The owner confirmed the answer in the project documentation.,10.0,regulatory controls
+Q00050,M0007,TR000756,Has Compliance approved the control?,P027,Mason Martinez,1,The issue affects a limited pilot group and not all customers.,10.0,forecast accuracy
+Q00051,M0007,TR000758,Should we extend the experiment?,P035,Camila Perez,0,,,forecast accuracy
+Q00052,M0008,TR000770,What is the approved revenue definition?,P004,Jack Johnson,1,The owner confirmed the answer in the project documentation.,3.0,revenue calculation
+Q00053,M0008,TR000788,How will we measure success?,P038,Owen Patel,1,The owner confirmed the answer in the project documentation.,1.0,customer dashboard
+Q00054,M0008,TR000794,What is the approved revenue definition?,P004,Jack Johnson,1,The issue affects a limited pilot group and not all customers.,10.0,marketing attribution
+Q00055,M0008,TR000820,Why did the metric change this week?,P038,Owen Patel,1,The owner confirmed the answer in the project documentation.,12.0,cloud migration
+Q00056,M0008,TR000842,Should we extend the experiment?,P008,Henry Patel,1,The team agreed that the existing source remains authoritative.,1.0,cloud migration
+Q00057,M0008,TR000847,Which data source should be treated as authoritative?,P022,Chloe Martinez,1,The owner confirmed the answer in the project documentation.,11.0,marketing attribution
+Q00058,M0008,TR000854,Should we extend the experiment?,P008,Henry Patel,0,,,cloud migration
+Q00059,M0009,TR000878,What is the approved revenue definition?,P046,Ethan Kim,1,The owner confirmed the answer in the project documentation.,5.0,support backlog
+Q00060,M0009,TR000891,Is the customer impact already quantified?,P043,Ava White,0,,,vendor onboarding
+Q00061,M0009,TR000911,Why did the metric change this week?,P046,Ethan Kim,0,,,invoice reconciliation
+Q00062,M0009,TR000934,How many customers are affected?,P043,Ava White,1,The team agreed that the existing source remains authoritative.,10.0,invoice reconciliation
+Q00063,M0009,TR000947,Should we extend the experiment?,P037,Lucas Wilson,0,,,invoice reconciliation
+Q00064,M0010,TR001011,Can the release proceed without Finance approval?,P024,Mia Anderson,0,,,data quality
+Q00065,M0010,TR001015,How will we measure success?,P008,Henry Patel,0,,,API performance
+Q00066,M0010,TR001018,How many customers are affected?,P015,Hannah Brown,1,The issue affects a limited pilot group and not all customers.,10.0,incident resolution
+Q00067,M0010,TR001030,Should we extend the experiment?,P024,Mia Anderson,1,The owner confirmed the answer in the project documentation.,8.0,API performance
+Q00068,M0010,TR001032,Has Compliance approved the control?,P011,Chloe Garcia,1,Finance will provide the final definition after validation.,0.0,revenue calculation
+Q00069,M0010,TR001041,Is the customer impact already quantified?,P024,Mia Anderson,0,,,release readiness
+Q00070,M0010,TR001043,What is blocking the vendor feed?,P015,Hannah Brown,1,Finance will provide the final definition after validation.,4.0,invoice reconciliation
+Q00071,M0011,TR001090,Is the customer impact already quantified?,P023,Luna Anderson,0,,,API performance
+Q00072,M0011,TR001092,Why did the metric change this week?,P035,Camila Perez,1,Finance will provide the final definition after validation.,8.0,API performance
+Q00073,M0011,TR001099,Who owns the final validation?,P035,Camila Perez,0,,,API performance
+Q00074,M0011,TR001106,What is blocking the vendor feed?,P015,Hannah Brown,0,,,API performance
+Q00075,M0011,TR001121,Should we extend the experiment?,P035,Camila Perez,0,,,finance approval
+Q00076,M0011,TR001141,What is blocking the vendor feed?,P003,Wyatt Perez,1,The owner confirmed the answer in the project documentation.,9.0,data quality
+Q00077,M0011,TR001153,Is the customer impact already quantified?,P011,Chloe Garcia,1,Finance will provide the final definition after validation.,4.0,finance approval
+Q00078,M0011,TR001158,What is the approved revenue definition?,P011,Chloe Garcia,1,The issue affects a limited pilot group and not all customers.,4.0,finance approval
+Q00079,M0011,TR001160,Is the customer impact already quantified?,P023,Luna Anderson,1,The team agreed that the existing source remains authoritative.,0.0,API performance
+Q00080,M0011,TR001163,Can the release proceed without Finance approval?,P023,Luna Anderson,1,The team agreed that the existing source remains authoritative.,10.0,finance approval
+Q00081,M0011,TR001171,Why did the metric change this week?,P015,Hannah Brown,1,The owner confirmed the answer in the project documentation.,12.0,API performance
+Q00082,M0011,TR001174,How many customers are affected?,P004,Jack Johnson,1,The issue affects a limited pilot group and not all customers.,11.0,data quality
+Q00083,M0011,TR001176,Is the customer impact already quantified?,P003,Wyatt Perez,1,The team agreed that the existing source remains authoritative.,9.0,data quality
+Q00084,M0011,TR001185,Can the release proceed without Finance approval?,P023,Luna Anderson,0,,,data quality
+Q00085,M0012,TR001224,How will we measure success?,P050,Lily Brown,0,,,vendor onboarding
+Q00086,M0012,TR001232,How many customers are affected?,P029,Luke Thompson,1,The issue affects a limited pilot group and not all customers.,6.0,vendor onboarding
+Q00087,M0012,TR001241,Should we extend the experiment?,P050,Lily Brown,1,The issue affects a limited pilot group and not all customers.,4.0,forecast accuracy
+Q00088,M0012,TR001248,What is blocking the vendor feed?,P039,Zoey Williams,1,The team agreed that the existing source remains authoritative.,1.0,sales pipeline
+Q00089,M0012,TR001266,Should we extend the experiment?,P029,Luke Thompson,1,The issue affects a limited pilot group and not all customers.,10.0,support backlog
+Q00090,M0012,TR001268,Is the customer impact already quantified?,P029,Luke Thompson,1,The team agreed that the existing source remains authoritative.,0.0,support backlog
+Q00091,M0012,TR001281,Has Compliance approved the control?,P050,Lily Brown,1,The issue affects a limited pilot group and not all customers.,1.0,sales pipeline
+Q00092,M0013,TR001306,Has Compliance approved the control?,P013,Lily Garcia,0,,,API performance
+Q00093,M0013,TR001319,Can the release proceed without Finance approval?,P037,Lucas Wilson,0,,,customer churn
+Q00094,M0013,TR001327,How many customers are affected?,P037,Lucas Wilson,1,Finance will provide the final definition after validation.,11.0,vendor onboarding
+Q00095,M0013,TR001334,Can the release proceed without Finance approval?,P008,Henry Patel,0,,,marketing attribution
+Q00096,M0013,TR001347,Is the customer impact already quantified?,P008,Henry Patel,1,The team agreed that the existing source remains authoritative.,0.0,marketing attribution
+Q00097,M0013,TR001380,Is the customer impact already quantified?,P008,Henry Patel,0,,,invoice reconciliation
+Q00098,M0013,TR001383,How will we measure success?,P013,Lily Garcia,1,The issue affects a limited pilot group and not all customers.,4.0,marketing attribution
+Q00099,M0014,TR001402,What is the approved revenue definition?,P025,Sophia Brown,0,,,customer churn
+Q00100,M0014,TR001443,How many customers are affected?,P005,James Davis,1,The owner confirmed the answer in the project documentation.,10.0,model validation
+Q00101,M0014,TR001457,What is blocking the vendor feed?,P027,Mason Martinez,1,The issue affects a limited pilot group and not all customers.,11.0,data quality
+Q00102,M0014,TR001468,Why did the metric change this week?,P025,Sophia Brown,0,,,data quality
+Q00103,M0014,TR001478,Has Compliance approved the control?,P027,Mason Martinez,1,The owner confirmed the answer in the project documentation.,12.0,data quality
+Q00104,M0014,TR001498,Can the release proceed without Finance approval?,P032,Lucas Chen,0,,,customer churn
+Q00105,M0014,TR001507,Who owns the final validation?,P005,James Davis,1,The owner confirmed the answer in the project documentation.,1.0,model validation
+Q00106,M0014,TR001512,How many customers are affected?,P005,James Davis,1,The owner confirmed the answer in the project documentation.,2.0,customer churn
+Q00107,M0015,TR001526,Can the release proceed without Finance approval?,P029,Luke Thompson,1,The issue affects a limited pilot group and not all customers.,2.0,forecast accuracy
+Q00108,M0015,TR001533,Who owns the final validation?,P029,Luke Thompson,0,,,API performance
+Q00109,M0015,TR001559,Is the customer impact already quantified?,P029,Luke Thompson,1,The team agreed that the existing source remains authoritative.,0.0,forecast accuracy
+Q00110,M0015,TR001619,Which data source should be treated as authoritative?,P031,Zoey Martin,0,,,sales pipeline
+Q00111,M0015,TR001623,Can the release proceed without Finance approval?,P011,Chloe Garcia,1,The owner confirmed the answer in the project documentation.,8.0,sales pipeline
+Q00112,M0015,TR001631,What is the approved revenue definition?,P031,Zoey Martin,0,,,forecast accuracy
+Q00113,M0016,TR001645,Why did the metric change this week?,P026,Carter Martin,0,,,release readiness
+Q00114,M0016,TR001662,Can the release proceed without Finance approval?,P050,Lily Brown,0,,,incident resolution
+Q00115,M0016,TR001684,What is blocking the vendor feed?,P050,Lily Brown,1,Finance will provide the final definition after validation.,0.0,access management
+Q00116,M0016,TR001686,Should we extend the experiment?,P019,Scarlett Brown,1,The issue affects a limited pilot group and not all customers.,8.0,incident resolution
+Q00117,M0016,TR001718,How will we measure success?,P042,Aubrey Williams,1,The team agreed that the existing source remains authoritative.,12.0,access management
+Q00118,M0017,TR001756,Has Compliance approved the control?,P007,Layla Davis,0,,,support backlog
+Q00119,M0017,TR001769,Can the release proceed without Finance approval?,P047,Sophia Perez,1,The team agreed that the existing source remains authoritative.,3.0,sales pipeline
+Q00120,M0017,TR001781,Should we extend the experiment?,P047,Sophia Perez,0,,,sales pipeline
+Q00121,M0017,TR001782,Which data source should be treated as authoritative?,P024,Mia Anderson,0,,,sales pipeline
+Q00122,M0017,TR001793,Can the release proceed without Finance approval?,P005,James Davis,1,The issue affects a limited pilot group and not all customers.,10.0,support backlog
+Q00123,M0017,TR001809,Has Compliance approved the control?,P007,Layla Davis,1,The team agreed that the existing source remains authoritative.,9.0,support backlog
+Q00124,M0017,TR001821,Can the release proceed without Finance approval?,P047,Sophia Perez,0,,,support backlog
+Q00125,M0017,TR001842,When will testing be completed?,P021,Lily Davis,1,The team agreed that the existing source remains authoritative.,7.0,support backlog
+Q00126,M0017,TR001852,What is the approved revenue definition?,P047,Sophia Perez,1,Finance will provide the final definition after validation.,3.0,sales pipeline
+Q00127,M0017,TR001862,When will testing be completed?,P042,Aubrey Williams,1,The team agreed that the existing source remains authoritative.,8.0,sales pipeline
+Q00128,M0018,TR001902,Who owns the final validation?,P029,Luke Thompson,0,,,cloud migration
+Q00129,M0018,TR001903,Which data source should be treated as authoritative?,P046,Ethan Kim,0,,,cloud migration
+Q00130,M0018,TR001911,What is blocking the vendor feed?,P046,Ethan Kim,1,The owner confirmed the answer in the project documentation.,4.0,access management
+Q00131,M0018,TR001923,When will testing be completed?,P033,Wyatt Moore,1,The issue affects a limited pilot group and not all customers.,12.0,access management
+Q00132,M0018,TR001932,Can the release proceed without Finance approval?,P029,Luke Thompson,1,The issue affects a limited pilot group and not all customers.,7.0,cloud migration
+Q00133,M0019,TR001975,Which data source should be treated as authoritative?,P030,Sebastian Thomas,1,The owner confirmed the answer in the project documentation.,11.0,invoice reconciliation
+Q00134,M0019,TR001979,What is the approved revenue definition?,P030,Sebastian Thomas,0,,,invoice reconciliation
+Q00135,M0019,TR001981,When will testing be completed?,P018,Owen Thomas,0,,,invoice reconciliation
+Q00136,M0019,TR001989,Has Compliance approved the control?,P030,Sebastian Thomas,0,,,invoice reconciliation
+Q00137,M0019,TR002000,Can the release proceed without Finance approval?,P018,Owen Thomas,1,The issue affects a limited pilot group and not all customers.,1.0,forecast accuracy
+Q00138,M0019,TR002010,Is the customer impact already quantified?,P025,Sophia Brown,0,,,invoice reconciliation
+Q00139,M0019,TR002028,When will testing be completed?,P015,Hannah Brown,1,The owner confirmed the answer in the project documentation.,6.0,forecast accuracy
+Q00140,M0019,TR002031,Why did the metric change this week?,P047,Sophia Perez,1,The team agreed that the existing source remains authoritative.,10.0,forecast accuracy
+Q00141,M0020,TR002084,Is the customer impact already quantified?,P047,Sophia Perez,1,The team agreed that the existing source remains authoritative.,10.0,revenue calculation
+Q00142,M0020,TR002090,Is the customer impact already quantified?,P038,Owen Patel,1,Finance will provide the final definition after validation.,11.0,pricing experiment
+Q00143,M0020,TR002121,Can the release proceed without Finance approval?,P038,Owen Patel,0,,,incident resolution
+Q00144,M0020,TR002123,What is the approved revenue definition?,P009,Daniel Martinez,1,The issue affects a limited pilot group and not all customers.,11.0,revenue calculation
+Q00145,M0020,TR002137,Who owns the final validation?,P047,Sophia Perez,1,Finance will provide the final definition after validation.,5.0,data quality
+Q00146,M0021,TR002161,How many customers are affected?,P043,Ava White,1,The issue affects a limited pilot group and not all customers.,1.0,support backlog
+Q00147,M0021,TR002168,Who owns the final validation?,P043,Ava White,1,Finance will provide the final definition after validation.,10.0,release readiness
+Q00148,M0021,TR002189,What is blocking the vendor feed?,P043,Ava White,1,The team agreed that the existing source remains authoritative.,8.0,customer churn
+Q00149,M0021,TR002191,Is the customer impact already quantified?,P016,Mia Davis,0,,,data quality
+Q00150,M0021,TR002196,How will we measure success?,P006,David Brown,1,The issue affects a limited pilot group and not all customers.,3.0,customer dashboard
+Q00151,M0021,TR002231,Why did the metric change this week?,P043,Ava White,1,The team agreed that the existing source remains authoritative.,3.0,data quality
+Q00152,M0022,TR002253,Should we extend the experiment?,P040,Sofia Wilson,1,Finance will provide the final definition after validation.,12.0,finance approval
+Q00153,M0022,TR002262,What is blocking the vendor feed?,P046,Ethan Kim,0,,,release readiness
+Q00154,M0022,TR002267,Can the release proceed without Finance approval?,P020,Ella Kim,1,The team agreed that the existing source remains authoritative.,2.0,customer dashboard
+Q00155,M0022,TR002280,Which data source should be treated as authoritative?,P039,Zoey Williams,1,The issue affects a limited pilot group and not all customers.,0.0,finance approval
+Q00156,M0022,TR002285,How will we measure success?,P020,Ella Kim,1,The team agreed that the existing source remains authoritative.,10.0,customer dashboard
+Q00157,M0022,TR002309,How will we measure success?,P046,Ethan Kim,1,The team agreed that the existing source remains authoritative.,1.0,customer churn
+Q00158,M0022,TR002312,Should we extend the experiment?,P020,Ella Kim,1,The issue affects a limited pilot group and not all customers.,0.0,finance approval
+Q00159,M0022,TR002334,What is blocking the vendor feed?,P039,Zoey Williams,1,Finance will provide the final definition after validation.,1.0,customer dashboard
+Q00160,M0023,TR002343,Is the customer impact already quantified?,P040,Sofia Wilson,1,The issue affects a limited pilot group and not all customers.,3.0,vendor onboarding
+Q00161,M0023,TR002397,Has Compliance approved the control?,P010,Aubrey Anderson,1,Finance will provide the final definition after validation.,7.0,release readiness
+Q00162,M0023,TR002413,How will we measure success?,P040,Sofia Wilson,1,The owner confirmed the answer in the project documentation.,1.0,incident resolution
+Q00163,M0023,TR002415,What is the approved revenue definition?,P010,Aubrey Anderson,1,Finance will provide the final definition after validation.,5.0,vendor onboarding
+Q00164,M0023,TR002418,Has Compliance approved the control?,P022,Chloe Martinez,1,The team agreed that the existing source remains authoritative.,5.0,vendor onboarding
+Q00165,M0023,TR002445,Can the release proceed without Finance approval?,P010,Aubrey Anderson,1,The team agreed that the existing source remains authoritative.,1.0,vendor onboarding
+Q00166,M0023,TR002448,Is the customer impact already quantified?,P022,Chloe Martinez,1,Finance will provide the final definition after validation.,0.0,release readiness
+Q00167,M0024,TR002475,Should we extend the experiment?,P039,Zoey Williams,0,,,sales pipeline
+Q00168,M0024,TR002480,Why did the metric change this week?,P014,David Wilson,1,The owner confirmed the answer in the project documentation.,9.0,customer churn
+Q00169,M0024,TR002495,Why did the metric change this week?,P031,Zoey Martin,1,The issue affects a limited pilot group and not all customers.,8.0,customer churn
+Q00170,M0024,TR002504,Who owns the final validation?,P008,Henry Patel,1,The team agreed that the existing source remains authoritative.,2.0,support backlog
+Q00171,M0024,TR002512,What is the approved revenue definition?,P008,Henry Patel,1,The owner confirmed the answer in the project documentation.,0.0,sales pipeline
+Q00172,M0024,TR002538,What is blocking the vendor feed?,P014,David Wilson,1,Finance will provide the final definition after validation.,0.0,model validation
+Q00173,M0024,TR002561,What is the approved revenue definition?,P006,David Brown,1,The team agreed that the existing source remains authoritative.,9.0,revenue calculation
+Q00174,M0025,TR002566,Should we extend the experiment?,P006,David Brown,0,,,revenue calculation
+Q00175,M0025,TR002569,Which data source should be treated as authoritative?,P035,Camila Perez,1,The owner confirmed the answer in the project documentation.,2.0,marketing attribution
+Q00176,M0025,TR002589,Who owns the final validation?,P003,Wyatt Perez,1,Finance will provide the final definition after validation.,0.0,regulatory controls
+Q00177,M0025,TR002603,What is the approved revenue definition?,P001,Sofia Garcia,0,,,forecast accuracy
+Q00178,M0025,TR002605,Can the release proceed without Finance approval?,P001,Sofia Garcia,0,,,forecast accuracy
+Q00179,M0025,TR002623,Has Compliance approved the control?,P026,Carter Martin,1,The issue affects a limited pilot group and not all customers.,8.0,product adoption
+Q00180,M0025,TR002656,Can the release proceed without Finance approval?,P001,Sofia Garcia,1,Finance will provide the final definition after validation.,1.0,regulatory controls
+Q00181,M0026,TR002662,Can the release proceed without Finance approval?,P042,Aubrey Williams,0,,,access management
+Q00182,M0026,TR002671,How will we measure success?,P042,Aubrey Williams,0,,,customer churn
+Q00183,M0026,TR002688,Is the customer impact already quantified?,P016,Mia Davis,0,,,access management
+Q00184,M0026,TR002699,Should we extend the experiment?,P032,Lucas Chen,1,The owner confirmed the answer in the project documentation.,5.0,API performance
+Q00185,M0026,TR002711,Why did the metric change this week?,P032,Lucas Chen,1,The team agreed that the existing source remains authoritative.,1.0,access management
+Q00186,M0026,TR002721,What is blocking the vendor feed?,P032,Lucas Chen,1,The team agreed that the existing source remains authoritative.,11.0,API performance
+Q00187,M0026,TR002725,What is blocking the vendor feed?,P016,Mia Davis,0,,,API performance
+Q00188,M0026,TR002745,How many customers are affected?,P016,Mia Davis,1,The issue affects a limited pilot group and not all customers.,10.0,customer churn
+Q00189,M0026,TR002747,Who owns the final validation?,P016,Mia Davis,0,,,customer churn
+Q00190,M0026,TR002755,Is the customer impact already quantified?,P024,Mia Anderson,0,,,API performance
+Q00191,M0026,TR002757,Why did the metric change this week?,P032,Lucas Chen,1,The issue affects a limited pilot group and not all customers.,11.0,access management
+Q00192,M0027,TR002785,Which data source should be treated as authoritative?,P018,Owen Thomas,0,,,incident resolution
+Q00193,M0027,TR002789,Is the customer impact already quantified?,P018,Owen Thomas,1,Finance will provide the final definition after validation.,11.0,forecast accuracy
+Q00194,M0027,TR002799,Who owns the final validation?,P003,Wyatt Perez,1,The owner confirmed the answer in the project documentation.,7.0,regulatory controls
+Q00195,M0027,TR002811,What is blocking the vendor feed?,P011,Chloe Garcia,0,,,incident resolution
+Q00196,M0027,TR002813,Should we extend the experiment?,P035,Camila Perez,1,The issue affects a limited pilot group and not all customers.,2.0,finance approval
+Q00197,M0027,TR002817,When will testing be completed?,P018,Owen Thomas,0,,,forecast accuracy
+Q00198,M0027,TR002832,Is the customer impact already quantified?,P017,Luna Garcia,0,,,sales pipeline
+Q00199,M0027,TR002833,How many customers are affected?,P006,David Brown,0,,,forecast accuracy
+Q00200,M0028,TR002850,Why did the metric change this week?,P047,Sophia Perez,1,The owner confirmed the answer in the project documentation.,8.0,incident resolution
+Q00201,M0028,TR002857,How will we measure success?,P014,David Wilson,1,The owner confirmed the answer in the project documentation.,12.0,finance approval
+Q00202,M0028,TR002861,How many customers are affected?,P014,David Wilson,1,The owner confirmed the answer in the project documentation.,6.0,vendor onboarding
+Q00203,M0028,TR002895,Which data source should be treated as authoritative?,P016,Mia Davis,0,,,incident resolution
+Q00204,M0028,TR002932,Should we extend the experiment?,P046,Ethan Kim,0,,,cloud migration
+Q00205,M0028,TR002939,Why did the metric change this week?,P047,Sophia Perez,1,Finance will provide the final definition after validation.,7.0,finance approval
+Q00206,M0028,TR002942,What is the approved revenue definition?,P047,Sophia Perez,1,The team agreed that the existing source remains authoritative.,11.0,invoice reconciliation
+Q00207,M0029,TR002987,Has Compliance approved the control?,P009,Daniel Martinez,1,Finance will provide the final definition after validation.,3.0,invoice reconciliation
+Q00208,M0029,TR003012,Has Compliance approved the control?,P021,Lily Davis,1,The issue affects a limited pilot group and not all customers.,12.0,sales pipeline
+Q00209,M0029,TR003017,Is the customer impact already quantified?,P015,Hannah Brown,0,,,sales pipeline
+Q00210,M0030,TR003061,How many customers are affected?,P016,Mia Davis,1,The owner confirmed the answer in the project documentation.,11.0,incident resolution
+Q00211,M0030,TR003068,Which data source should be treated as authoritative?,P022,Chloe Martinez,1,The team agreed that the existing source remains authoritative.,5.0,API performance
+Q00212,M0030,TR003082,Why did the metric change this week?,P016,Mia Davis,0,,,API performance
+Q00213,M0030,TR003084,Who owns the final validation?,P034,Chloe White,1,The owner confirmed the answer in the project documentation.,2.0,revenue calculation
+Q00214,M0030,TR003097,Which data source should be treated as authoritative?,P034,Chloe White,1,Finance will provide the final definition after validation.,3.0,revenue calculation
+Q00215,M0030,TR003119,When will testing be completed?,P045,Benjamin Johnson,0,,,revenue calculation
+Q00216,M0030,TR003139,Has Compliance approved the control?,P022,Chloe Martinez,0,,,revenue calculation
+Q00217,M0030,TR003146,Can the release proceed without Finance approval?,P045,Benjamin Johnson,1,The owner confirmed the answer in the project documentation.,0.0,incident resolution
+Q00218,M0031,TR003156,Can the release proceed without Finance approval?,P006,David Brown,1,The team agreed that the existing source remains authoritative.,8.0,data quality
+Q00219,M0031,TR003170,Can the release proceed without Finance approval?,P011,Chloe Garcia,0,,,data quality
+Q00220,M0031,TR003173,Who owns the final validation?,P011,Chloe Garcia,0,,,data quality
+Q00221,M0031,TR003174,Can the release proceed without Finance approval?,P035,Camila Perez,1,The owner confirmed the answer in the project documentation.,8.0,cloud migration
+Q00222,M0031,TR003176,Can the release proceed without Finance approval?,P035,Camila Perez,0,,,model validation
+Q00223,M0031,TR003177,Should we extend the experiment?,P029,Luke Thompson,0,,,data quality
+Q00224,M0031,TR003180,Who owns the final validation?,P006,David Brown,0,,,model validation
+Q00225,M0031,TR003229,Has Compliance approved the control?,P035,Camila Perez,1,The owner confirmed the answer in the project documentation.,3.0,cloud migration
+Q00226,M0031,TR003249,When will testing be completed?,P011,Chloe Garcia,1,The owner confirmed the answer in the project documentation.,12.0,data quality
+Q00227,M0032,TR003261,Why did the metric change this week?,P038,Owen Patel,1,The owner confirmed the answer in the project documentation.,2.0,release readiness
+Q00228,M0032,TR003268,Can the release proceed without Finance approval?,P038,Owen Patel,0,,,API performance
+Q00229,M0032,TR003280,Who owns the final validation?,P006,David Brown,1,The issue affects a limited pilot group and not all customers.,6.0,release readiness
+Q00230,M0032,TR003300,Has Compliance approved the control?,P043,Ava White,0,,,release readiness
+Q00231,M0032,TR003304,How many customers are affected?,P040,Sofia Wilson,0,,,release readiness
+Q00232,M0032,TR003324,What is the approved revenue definition?,P006,David Brown,1,Finance will provide the final definition after validation.,12.0,API performance
+Q00233,M0032,TR003366,Which data source should be treated as authoritative?,P038,Owen Patel,0,,,API performance
+Q00234,M0032,TR003374,When will testing be completed?,P002,Benjamin Davis,0,,,sales pipeline
+Q00235,M0033,TR003387,Has Compliance approved the control?,P033,Wyatt Moore,1,The team agreed that the existing source remains authoritative.,11.0,forecast accuracy
+Q00236,M0033,TR003390,Can the release proceed without Finance approval?,P033,Wyatt Moore,1,The owner confirmed the answer in the project documentation.,2.0,cloud migration
+Q00237,M0033,TR003392,Is the customer impact already quantified?,P033,Wyatt Moore,0,,,forecast accuracy
+Q00238,M0033,TR003393,When will testing be completed?,P037,Lucas Wilson,1,The issue affects a limited pilot group and not all customers.,2.0,vendor onboarding
+Q00239,M0033,TR003402,Can the release proceed without Finance approval?,P007,Layla Davis,1,The owner confirmed the answer in the project documentation.,1.0,API performance
+Q00240,M0033,TR003415,When will testing be completed?,P033,Wyatt Moore,0,,,customer churn
+Q00241,M0033,TR003416,Which data source should be treated as authoritative?,P037,Lucas Wilson,0,,,support backlog
+Q00242,M0033,TR003431,Has Compliance approved the control?,P021,Lily Davis,1,Finance will provide the final definition after validation.,2.0,vendor onboarding
+Q00243,M0034,TR003491,Who owns the final validation?,P034,Chloe White,1,The issue affects a limited pilot group and not all customers.,12.0,product adoption
+Q00244,M0034,TR003533,What is blocking the vendor feed?,P040,Sofia Wilson,1,Finance will provide the final definition after validation.,5.0,finance approval
+Q00245,M0034,TR003550,What is blocking the vendor feed?,P040,Sofia Wilson,0,,,customer churn
+Q00246,M0034,TR003585,Has Compliance approved the control?,P040,Sofia Wilson,1,The team agreed that the existing source remains authoritative.,1.0,pricing experiment
+Q00247,M0035,TR003628,Can the release proceed without Finance approval?,P003,Wyatt Perez,1,Finance will provide the final definition after validation.,3.0,forecast accuracy
+Q00248,M0035,TR003641,Can the release proceed without Finance approval?,P014,David Wilson,1,The team agreed that the existing source remains authoritative.,9.0,access management
+Q00249,M0035,TR003649,How many customers are affected?,P007,Layla Davis,1,The team agreed that the existing source remains authoritative.,6.0,pricing experiment
+Q00250,M0035,TR003665,Who owns the final validation?,P044,Noah Garcia,1,The issue affects a limited pilot group and not all customers.,11.0,forecast accuracy
+Q00251,M0035,TR003669,Who owns the final validation?,P003,Wyatt Perez,1,The owner confirmed the answer in the project documentation.,1.0,forecast accuracy
+Q00252,M0035,TR003686,Why did the metric change this week?,P044,Noah Garcia,0,,,access management
+Q00253,M0035,TR003692,When will testing be completed?,P014,David Wilson,0,,,access management
+Q00254,M0035,TR003701,Can the release proceed without Finance approval?,P007,Layla Davis,1,The issue affects a limited pilot group and not all customers.,2.0,forecast accuracy
+Q00255,M0036,TR003739,Should we extend the experiment?,P050,Lily Brown,1,Finance will provide the final definition after validation.,0.0,revenue calculation
+Q00256,M0036,TR003765,Has Compliance approved the control?,P013,Lily Garcia,1,The team agreed that the existing source remains authoritative.,12.0,access management
+Q00257,M0036,TR003774,Can the release proceed without Finance approval?,P047,Sophia Perez,1,The issue affects a limited pilot group and not all customers.,4.0,revenue calculation
+Q00258,M0036,TR003788,When will testing be completed?,P026,Carter Martin,1,The owner confirmed the answer in the project documentation.,11.0,access management
+Q00259,M0036,TR003791,Has Compliance approved the control?,P034,Chloe White,1,The issue affects a limited pilot group and not all customers.,10.0,access management
+Q00260,M0036,TR003804,Can the release proceed without Finance approval?,P047,Sophia Perez,1,The owner confirmed the answer in the project documentation.,7.0,regulatory controls
+Q00261,M0037,TR003817,What is the approved revenue definition?,P045,Benjamin Johnson,0,,,sales pipeline
+Q00262,M0037,TR003838,Why did the metric change this week?,P037,Lucas Wilson,0,,,sales pipeline
+Q00263,M0037,TR003870,When will testing be completed?,P037,Lucas Wilson,1,The team agreed that the existing source remains authoritative.,6.0,sales pipeline
+Q00264,M0037,TR003878,When will testing be completed?,P039,Zoey Williams,1,Finance will provide the final definition after validation.,6.0,sales pipeline
+Q00265,M0037,TR003881,Which data source should be treated as authoritative?,P037,Lucas Wilson,0,,,sales pipeline
+Q00266,M0037,TR003883,How will we measure success?,P045,Benjamin Johnson,0,,,finance approval
+Q00267,M0037,TR003894,What is the approved revenue definition?,P013,Lily Garcia,1,The team agreed that the existing source remains authoritative.,6.0,finance approval
+Q00268,M0037,TR003900,What is the approved revenue definition?,P013,Lily Garcia,0,,,finance approval
+Q00269,M0037,TR003916,Has Compliance approved the control?,P013,Lily Garcia,1,Finance will provide the final definition after validation.,12.0,sales pipeline
+Q00270,M0038,TR003940,How will we measure success?,P002,Benjamin Davis,1,The owner confirmed the answer in the project documentation.,7.0,data quality
+Q00271,M0038,TR003944,What is the approved revenue definition?,P002,Benjamin Davis,1,The issue affects a limited pilot group and not all customers.,3.0,cloud migration
+Q00272,M0038,TR003958,How will we measure success?,P013,Lily Garcia,1,The issue affects a limited pilot group and not all customers.,4.0,data quality
+Q00273,M0038,TR003972,What is the approved revenue definition?,P036,Aubrey Martinez,1,The issue affects a limited pilot group and not all customers.,3.0,cloud migration
+Q00274,M0038,TR004009,Is the customer impact already quantified?,P042,Aubrey Williams,0,,,forecast accuracy
+Q00275,M0039,TR004019,What is blocking the vendor feed?,P039,Zoey Williams,0,,,API performance
+Q00276,M0039,TR004054,Has Compliance approved the control?,P039,Zoey Williams,1,The issue affects a limited pilot group and not all customers.,6.0,invoice reconciliation
+Q00277,M0039,TR004065,Who owns the final validation?,P047,Sophia Perez,1,The team agreed that the existing source remains authoritative.,8.0,cloud migration
+Q00278,M0039,TR004101,Which data source should be treated as authoritative?,P039,Zoey Williams,1,Finance will provide the final definition after validation.,9.0,cloud migration
+Q00279,M0039,TR004122,How will we measure success?,P005,James Davis,0,,,invoice reconciliation
+Q00280,M0040,TR004137,How many customers are affected?,P018,Owen Thomas,0,,,revenue calculation
+Q00281,M0040,TR004193,Who owns the final validation?,P038,Owen Patel,1,Finance will provide the final definition after validation.,10.0,cloud migration
+Q00282,M0040,TR004197,Is the customer impact already quantified?,P032,Lucas Chen,1,The issue affects a limited pilot group and not all customers.,5.0,cloud migration
+Q00283,M0040,TR004210,Why did the metric change this week?,P038,Owen Patel,1,The team agreed that the existing source remains authoritative.,8.0,revenue calculation
+Q00284,M0040,TR004217,Why did the metric change this week?,P010,Aubrey Anderson,0,,,vendor onboarding
+Q00285,M0040,TR004219,Why did the metric change this week?,P038,Owen Patel,1,The owner confirmed the answer in the project documentation.,5.0,cloud migration
+Q00286,M0041,TR004252,Which data source should be treated as authoritative?,P041,Grace Brown,0,,,cloud migration
+Q00287,M0041,TR004256,Is the customer impact already quantified?,P009,Daniel Martinez,0,,,data quality
+Q00288,M0041,TR004300,Who owns the final validation?,P022,Chloe Martinez,0,,,invoice reconciliation
+Q00289,M0041,TR004303,What is the approved revenue definition?,P041,Grace Brown,0,,,cloud migration
+Q00290,M0041,TR004308,Has Compliance approved the control?,P048,Avery Martin,0,,,data quality
+Q00291,M0041,TR004331,Who owns the final validation?,P022,Chloe Martinez,1,The issue affects a limited pilot group and not all customers.,1.0,cloud migration
+Q00292,M0041,TR004338,How many customers are affected?,P048,Avery Martin,1,Finance will provide the final definition after validation.,0.0,finance approval
+Q00293,M0042,TR004346,Is the customer impact already quantified?,P034,Chloe White,1,The issue affects a limited pilot group and not all customers.,5.0,finance approval
+Q00294,M0042,TR004371,Can the release proceed without Finance approval?,P030,Sebastian Thomas,0,,,sales pipeline
+Q00295,M0042,TR004404,Who owns the final validation?,P050,Lily Brown,1,The issue affects a limited pilot group and not all customers.,0.0,invoice reconciliation
+Q00296,M0042,TR004420,How many customers are affected?,P034,Chloe White,1,Finance will provide the final definition after validation.,3.0,invoice reconciliation
+Q00297,M0043,TR004430,How many customers are affected?,P043,Ava White,0,,,model validation
+Q00298,M0043,TR004437,What is the approved revenue definition?,P027,Mason Martinez,1,The owner confirmed the answer in the project documentation.,12.0,data quality
+Q00299,M0043,TR004446,How many customers are affected?,P027,Mason Martinez,0,,,product adoption
+Q00300,M0043,TR004472,When will testing be completed?,P037,Lucas Wilson,0,,,model validation
+Q00301,M0043,TR004489,Can the release proceed without Finance approval?,P043,Ava White,1,Finance will provide the final definition after validation.,1.0,customer churn
+Q00302,M0043,TR004498,Which data source should be treated as authoritative?,P027,Mason Martinez,1,The owner confirmed the answer in the project documentation.,3.0,vendor onboarding
+Q00303,M0043,TR004506,What is the approved revenue definition?,P004,Jack Johnson,1,The team agreed that the existing source remains authoritative.,8.0,vendor onboarding
+Q00304,M0044,TR004525,Is the customer impact already quantified?,P022,Chloe Martinez,1,Finance will provide the final definition after validation.,0.0,cloud migration
+Q00305,M0044,TR004527,Who owns the final validation?,P036,Aubrey Martinez,0,,,model validation
+Q00306,M0044,TR004556,What is the approved revenue definition?,P007,Layla Davis,1,Finance will provide the final definition after validation.,2.0,regulatory controls
+Q00307,M0044,TR004558,When will testing be completed?,P003,Wyatt Perez,1,The owner confirmed the answer in the project documentation.,4.0,customer churn
+Q00308,M0044,TR004572,Should we extend the experiment?,P022,Chloe Martinez,0,,,model validation
+Q00309,M0045,TR004608,How many customers are affected?,P027,Mason Martinez,1,The team agreed that the existing source remains authoritative.,8.0,vendor onboarding
+Q00310,M0045,TR004616,Why did the metric change this week?,P040,Sofia Wilson,1,The issue affects a limited pilot group and not all customers.,5.0,forecast accuracy
+Q00311,M0045,TR004618,Who owns the final validation?,P001,Sofia Garcia,1,Finance will provide the final definition after validation.,11.0,sales pipeline
+Q00312,M0045,TR004631,What is blocking the vendor feed?,P008,Henry Patel,0,,,customer dashboard
+Q00313,M0045,TR004642,Why did the metric change this week?,P008,Henry Patel,1,Finance will provide the final definition after validation.,2.0,forecast accuracy
+Q00314,M0045,TR004646,Why did the metric change this week?,P040,Sofia Wilson,0,,,customer dashboard
+Q00315,M0045,TR004652,When will testing be completed?,P008,Henry Patel,1,The team agreed that the existing source remains authoritative.,5.0,forecast accuracy
+Q00316,M0045,TR004655,Should we extend the experiment?,P008,Henry Patel,0,,,sales pipeline
+Q00317,M0045,TR004656,Can the release proceed without Finance approval?,P040,Sofia Wilson,1,The issue affects a limited pilot group and not all customers.,6.0,sales pipeline
+Q00318,M0045,TR004662,How many customers are affected?,P001,Sofia Garcia,0,,,forecast accuracy
+Q00319,M0045,TR004667,What is the approved revenue definition?,P027,Mason Martinez,0,,,sales pipeline
+Q00320,M0045,TR004681,Who owns the final validation?,P001,Sofia Garcia,1,The team agreed that the existing source remains authoritative.,11.0,forecast accuracy
+Q00321,M0046,TR004709,What is blocking the vendor feed?,P028,Luke Perez,1,The team agreed that the existing source remains authoritative.,11.0,access management
+Q00322,M0046,TR004751,What is the approved revenue definition?,P040,Sofia Wilson,1,The issue affects a limited pilot group and not all customers.,6.0,data quality
+Q00323,M0046,TR004759,What is blocking the vendor feed?,P008,Henry Patel,1,The team agreed that the existing source remains authoritative.,9.0,data quality
+Q00324,M0046,TR004779,What is the approved revenue definition?,P028,Luke Perez,1,The issue affects a limited pilot group and not all customers.,0.0,regulatory controls
+Q00325,M0046,TR004783,Should we extend the experiment?,P019,Scarlett Brown,0,,,regulatory controls
+Q00326,M0046,TR004788,Has Compliance approved the control?,P024,Mia Anderson,0,,,data quality
+Q00327,M0046,TR004806,Has Compliance approved the control?,P024,Mia Anderson,1,The issue affects a limited pilot group and not all customers.,4.0,access management
+Q00328,M0046,TR004810,What is the approved revenue definition?,P038,Owen Patel,0,,,data quality
+Q00329,M0046,TR004814,Who owns the final validation?,P031,Zoey Martin,1,The team agreed that the existing source remains authoritative.,12.0,data quality
+Q00330,M0047,TR004820,Which data source should be treated as authoritative?,P043,Ava White,1,The team agreed that the existing source remains authoritative.,5.0,sales pipeline
+Q00331,M0047,TR004825,When will testing be completed?,P048,Avery Martin,1,Finance will provide the final definition after validation.,4.0,product adoption
+Q00332,M0047,TR004838,What is the approved revenue definition?,P002,Benjamin Davis,1,The team agreed that the existing source remains authoritative.,12.0,sales pipeline
+Q00333,M0047,TR004847,Has Compliance approved the control?,P045,Benjamin Johnson,1,The owner confirmed the answer in the project documentation.,7.0,sales pipeline
+Q00334,M0047,TR004852,How many customers are affected?,P032,Lucas Chen,0,,,product adoption
+Q00335,M0048,TR004935,Why did the metric change this week?,P014,David Wilson,1,The owner confirmed the answer in the project documentation.,4.0,vendor onboarding
+Q00336,M0048,TR004939,Why did the metric change this week?,P013,Lily Garcia,1,The owner confirmed the answer in the project documentation.,6.0,customer churn
+Q00337,M0048,TR004950,What is blocking the vendor feed?,P038,Owen Patel,1,The issue affects a limited pilot group and not all customers.,9.0,support backlog
+Q00338,M0048,TR004985,Which data source should be treated as authoritative?,P023,Luna Anderson,0,,,customer churn
+Q00339,M0049,TR005015,How many customers are affected?,P029,Luke Thompson,1,The team agreed that the existing source remains authoritative.,5.0,model validation
+Q00340,M0049,TR005024,What is the approved revenue definition?,P029,Luke Thompson,1,Finance will provide the final definition after validation.,9.0,invoice reconciliation
+Q00341,M0049,TR005039,Is the customer impact already quantified?,P023,Luna Anderson,1,The owner confirmed the answer in the project documentation.,8.0,invoice reconciliation
+Q00342,M0049,TR005050,Has Compliance approved the control?,P023,Luna Anderson,1,The owner confirmed the answer in the project documentation.,5.0,data quality
+Q00343,M0049,TR005089,Has Compliance approved the control?,P006,David Brown,0,,,API performance
+Q00344,M0049,TR005096,Is the customer impact already quantified?,P005,James Davis,0,,,data quality
+Q00345,M0049,TR005098,Has Compliance approved the control?,P006,David Brown,1,The owner confirmed the answer in the project documentation.,9.0,invoice reconciliation
+Q00346,M0049,TR005101,Why did the metric change this week?,P005,James Davis,0,,,data quality
+Q00347,M0050,TR005131,Is the customer impact already quantified?,P005,James Davis,1,The team agreed that the existing source remains authoritative.,7.0,finance approval
+Q00348,M0050,TR005168,How will we measure success?,P015,Hannah Brown,0,,,revenue calculation
+Q00349,M0050,TR005189,Has Compliance approved the control?,P016,Mia Davis,0,,,revenue calculation
+Q00350,M0050,TR005223,Who owns the final validation?,P008,Henry Patel,0,,,finance approval
+Q00351,M0051,TR005263,Why did the metric change this week?,P029,Luke Thompson,1,The team agreed that the existing source remains authoritative.,2.0,revenue calculation
+Q00352,M0051,TR005270,Which data source should be treated as authoritative?,P004,Jack Johnson,0,,,revenue calculation
+Q00353,M0051,TR005272,How many customers are affected?,P011,Chloe Garcia,1,Finance will provide the final definition after validation.,11.0,data quality
+Q00354,M0051,TR005299,Why did the metric change this week?,P047,Sophia Perez,1,The issue affects a limited pilot group and not all customers.,9.0,revenue calculation
+Q00355,M0051,TR005303,What is blocking the vendor feed?,P034,Chloe White,1,Finance will provide the final definition after validation.,10.0,revenue calculation
+Q00356,M0051,TR005307,Why did the metric change this week?,P019,Scarlett Brown,1,The team agreed that the existing source remains authoritative.,7.0,revenue calculation
+Q00357,M0051,TR005311,How many customers are affected?,P019,Scarlett Brown,0,,,pricing experiment
+Q00358,M0052,TR005332,Why did the metric change this week?,P034,Chloe White,0,,,data quality
+Q00359,M0052,TR005361,How many customers are affected?,P050,Lily Brown,1,Finance will provide the final definition after validation.,4.0,sales pipeline
+Q00360,M0052,TR005375,Who owns the final validation?,P030,Sebastian Thomas,1,The team agreed that the existing source remains authoritative.,3.0,finance approval
+Q00361,M0052,TR005392,Why did the metric change this week?,P033,Wyatt Moore,0,,,customer churn
+Q00362,M0052,TR005398,Who owns the final validation?,P019,Scarlett Brown,0,,,support backlog
+Q00363,M0052,TR005409,Is the customer impact already quantified?,P012,Grace Martinez,0,,,customer churn
+Q00364,M0052,TR005424,Should we extend the experiment?,P015,Hannah Brown,0,,,support backlog
+Q00365,M0052,TR005426,Has Compliance approved the control?,P004,Jack Johnson,0,,,incident resolution
+Q00366,M0053,TR005436,How will we measure success?,P050,Lily Brown,1,The issue affects a limited pilot group and not all customers.,6.0,data quality
+Q00367,M0053,TR005448,How will we measure success?,P008,Henry Patel,1,The issue affects a limited pilot group and not all customers.,7.0,revenue calculation
+Q00368,M0053,TR005459,Has Compliance approved the control?,P003,Wyatt Perez,1,The owner confirmed the answer in the project documentation.,1.0,regulatory controls
+Q00369,M0053,TR005473,Why did the metric change this week?,P021,Lily Davis,0,,,vendor onboarding
+Q00370,M0053,TR005490,Who owns the final validation?,P016,Mia Davis,1,The issue affects a limited pilot group and not all customers.,5.0,regulatory controls
+Q00371,M0053,TR005499,Is the customer impact already quantified?,P016,Mia Davis,1,Finance will provide the final definition after validation.,4.0,regulatory controls
+Q00372,M0053,TR005525,How many customers are affected?,P050,Lily Brown,0,,,vendor onboarding
+Q00373,M0054,TR005566,Can the release proceed without Finance approval?,P032,Lucas Chen,0,,,customer dashboard
+Q00374,M0054,TR005590,How will we measure success?,P034,Chloe White,1,The issue affects a limited pilot group and not all customers.,3.0,data quality
+Q00375,M0054,TR005606,Is the customer impact already quantified?,P032,Lucas Chen,1,The team agreed that the existing source remains authoritative.,3.0,model validation
+Q00376,M0054,TR005629,Should we extend the experiment?,P034,Chloe White,0,,,customer dashboard
+Q00377,M0054,TR005651,Can the release proceed without Finance approval?,P032,Lucas Chen,1,Finance will provide the final definition after validation.,2.0,customer dashboard
+Q00378,M0055,TR005667,Why did the metric change this week?,P008,Henry Patel,1,The issue affects a limited pilot group and not all customers.,4.0,customer dashboard
+Q00379,M0055,TR005674,Which data source should be treated as authoritative?,P038,Owen Patel,0,,,release readiness
+Q00380,M0055,TR005675,How many customers are affected?,P047,Sophia Perez,1,The issue affects a limited pilot group and not all customers.,10.0,data quality
+Q00381,M0055,TR005683,Is the customer impact already quantified?,P038,Owen Patel,1,Finance will provide the final definition after validation.,8.0,customer dashboard
+Q00382,M0055,TR005685,Is the customer impact already quantified?,P013,Lily Garcia,0,,,data quality
+Q00383,M0055,TR005695,Should we extend the experiment?,P004,Jack Johnson,0,,,release readiness
+Q00384,M0055,TR005725,When will testing be completed?,P004,Jack Johnson,1,The issue affects a limited pilot group and not all customers.,2.0,forecast accuracy
+Q00385,M0055,TR005756,Which data source should be treated as authoritative?,P018,Owen Thomas,0,,,product adoption
+Q00386,M0056,TR005781,How will we measure success?,P032,Lucas Chen,0,,,model validation
+Q00387,M0056,TR005786,Why did the metric change this week?,P043,Ava White,1,The issue affects a limited pilot group and not all customers.,1.0,access management
+Q00388,M0056,TR005791,When will testing be completed?,P042,Aubrey Williams,0,,,model validation
+Q00389,M0056,TR005806,How many customers are affected?,P042,Aubrey Williams,1,Finance will provide the final definition after validation.,6.0,model validation
+Q00390,M0057,TR005844,What is blocking the vendor feed?,P021,Lily Davis,0,,,product adoption
+Q00391,M0057,TR005851,Should we extend the experiment?,P037,Lucas Wilson,0,,,finance approval
+Q00392,M0057,TR005867,How many customers are affected?,P014,David Wilson,1,The owner confirmed the answer in the project documentation.,6.0,marketing attribution
+Q00393,M0057,TR005873,Who owns the final validation?,P015,Hannah Brown,0,,,product adoption
+Q00394,M0057,TR005887,How many customers are affected?,P015,Hannah Brown,1,The owner confirmed the answer in the project documentation.,9.0,sales pipeline
+Q00395,M0057,TR005897,Should we extend the experiment?,P024,Mia Anderson,0,,,product adoption
+Q00396,M0057,TR005943,Should we extend the experiment?,P034,Chloe White,1,The owner confirmed the answer in the project documentation.,7.0,product adoption
+Q00397,M0058,TR005961,Why did the metric change this week?,P046,Ethan Kim,0,,,model validation
+Q00398,M0058,TR005969,Why did the metric change this week?,P046,Ethan Kim,1,The team agreed that the existing source remains authoritative.,8.0,invoice reconciliation
+Q00399,M0058,TR005986,Which data source should be treated as authoritative?,P016,Mia Davis,1,The team agreed that the existing source remains authoritative.,11.0,model validation
+Q00400,M0058,TR006014,How many customers are affected?,P025,Sophia Brown,1,The owner confirmed the answer in the project documentation.,2.0,model validation
+Q00401,M0058,TR006054,Who owns the final validation?,P016,Mia Davis,0,,,model validation
+Q00402,M0058,TR006055,When will testing be completed?,P020,Ella Kim,1,The team agreed that the existing source remains authoritative.,0.0,cloud migration
+Q00403,M0059,TR006074,How will we measure success?,P047,Sophia Perez,1,The team agreed that the existing source remains authoritative.,3.0,data quality
+Q00404,M0059,TR006094,How many customers are affected?,P002,Benjamin Davis,0,,,cloud migration
+Q00405,M0059,TR006107,How will we measure success?,P007,Layla Davis,0,,,data quality
+Q00406,M0059,TR006109,When will testing be completed?,P031,Zoey Martin,1,Finance will provide the final definition after validation.,2.0,cloud migration
+Q00407,M0059,TR006159,Should we extend the experiment?,P002,Benjamin Davis,1,The owner confirmed the answer in the project documentation.,5.0,access management
+Q00408,M0060,TR006192,What is the approved revenue definition?,P014,David Wilson,1,The team agreed that the existing source remains authoritative.,0.0,revenue calculation
+Q00409,M0060,TR006198,Who owns the final validation?,P004,Jack Johnson,1,The owner confirmed the answer in the project documentation.,12.0,revenue calculation
+Q00410,M0060,TR006224,How will we measure success?,P004,Jack Johnson,1,The owner confirmed the answer in the project documentation.,5.0,model validation
+Q00411,M0060,TR006230,What is the approved revenue definition?,P014,David Wilson,0,,,customer dashboard
+Q00412,M0060,TR006249,Is the customer impact already quantified?,P032,Lucas Chen,1,The team agreed that the existing source remains authoritative.,2.0,access management
+Q00413,M0060,TR006292,When will testing be completed?,P046,Ethan Kim,1,The team agreed that the existing source remains authoritative.,9.0,access management
+Q00414,M0060,TR006308,What is blocking the vendor feed?,P046,Ethan Kim,1,Finance will provide the final definition after validation.,10.0,support backlog
+Q00415,M0061,TR006320,What is the approved revenue definition?,P046,Ethan Kim,1,The owner confirmed the answer in the project documentation.,3.0,data quality
+Q00416,M0061,TR006342,How many customers are affected?,P001,Sofia Garcia,1,The issue affects a limited pilot group and not all customers.,12.0,regulatory controls
+Q00417,M0061,TR006357,When will testing be completed?,P046,Ethan Kim,1,The owner confirmed the answer in the project documentation.,9.0,incident resolution
+Q00418,M0061,TR006370,Which data source should be treated as authoritative?,P046,Ethan Kim,0,,,data quality
+Q00419,M0061,TR006373,How will we measure success?,P001,Sofia Garcia,1,The issue affects a limited pilot group and not all customers.,11.0,incident resolution
+Q00420,M0061,TR006381,When will testing be completed?,P001,Sofia Garcia,1,The owner confirmed the answer in the project documentation.,5.0,regulatory controls
+Q00421,M0061,TR006390,Can the release proceed without Finance approval?,P023,Luna Anderson,1,The team agreed that the existing source remains authoritative.,0.0,data quality
+Q00422,M0061,TR006406,Why did the metric change this week?,P046,Ethan Kim,0,,,incident resolution
+Q00423,M0062,TR006410,Which data source should be treated as authoritative?,P001,Sofia Garcia,1,The issue affects a limited pilot group and not all customers.,10.0,release readiness
+Q00424,M0062,TR006414,When will testing be completed?,P028,Luke Perez,1,The owner confirmed the answer in the project documentation.,10.0,product adoption
+Q00425,M0062,TR006417,When will testing be completed?,P024,Mia Anderson,1,The issue affects a limited pilot group and not all customers.,7.0,vendor onboarding
+Q00426,M0062,TR006427,When will testing be completed?,P031,Zoey Martin,1,The owner confirmed the answer in the project documentation.,0.0,finance approval
+Q00427,M0062,TR006431,Has Compliance approved the control?,P024,Mia Anderson,1,The team agreed that the existing source remains authoritative.,3.0,finance approval
+Q00428,M0062,TR006450,Why did the metric change this week?,P024,Mia Anderson,1,Finance will provide the final definition after validation.,1.0,finance approval
+Q00429,M0062,TR006467,How will we measure success?,P001,Sofia Garcia,0,,,product adoption
+Q00430,M0062,TR006478,Who owns the final validation?,P031,Zoey Martin,0,,,support backlog
+Q00431,M0062,TR006482,How many customers are affected?,P004,Jack Johnson,1,The issue affects a limited pilot group and not all customers.,3.0,support backlog
+Q00432,M0062,TR006500,Is the customer impact already quantified?,P029,Luke Thompson,0,,,release readiness
+Q00433,M0062,TR006503,Who owns the final validation?,P024,Mia Anderson,0,,,support backlog
+Q00434,M0062,TR006509,When will testing be completed?,P004,Jack Johnson,1,The owner confirmed the answer in the project documentation.,0.0,product adoption
+Q00435,M0062,TR006515,How many customers are affected?,P001,Sofia Garcia,0,,,product adoption
+Q00436,M0063,TR006531,Which data source should be treated as authoritative?,P047,Sophia Perez,0,,,vendor onboarding
+Q00437,M0063,TR006536,How many customers are affected?,P018,Owen Thomas,0,,,API performance
+Q00438,M0063,TR006548,Is the customer impact already quantified?,P018,Owen Thomas,0,,,vendor onboarding
+Q00439,M0063,TR006571,What is the approved revenue definition?,P019,Scarlett Brown,0,,,vendor onboarding
+Q00440,M0063,TR006582,Why did the metric change this week?,P019,Scarlett Brown,1,Finance will provide the final definition after validation.,5.0,regulatory controls
+Q00441,M0063,TR006600,How will we measure success?,P019,Scarlett Brown,1,The team agreed that the existing source remains authoritative.,7.0,vendor onboarding
+Q00442,M0063,TR006609,Why did the metric change this week?,P044,Noah Garcia,1,The team agreed that the existing source remains authoritative.,12.0,incident resolution
+Q00443,M0064,TR006687,What is blocking the vendor feed?,P038,Owen Patel,0,,,release readiness
+Q00444,M0064,TR006700,How many customers are affected?,P047,Sophia Perez,1,The team agreed that the existing source remains authoritative.,4.0,release readiness
+Q00445,M0064,TR006725,Should we extend the experiment?,P024,Mia Anderson,1,The owner confirmed the answer in the project documentation.,4.0,incident resolution
+Q00446,M0064,TR006732,Can the release proceed without Finance approval?,P046,Ethan Kim,0,,,regulatory controls
+Q00447,M0064,TR006733,Why did the metric change this week?,P047,Sophia Perez,0,,,release readiness
+Q00448,M0065,TR006748,Who owns the final validation?,P041,Grace Brown,1,Finance will provide the final definition after validation.,9.0,customer churn
+Q00449,M0065,TR006757,Why did the metric change this week?,P042,Aubrey Williams,0,,,revenue calculation
+Q00450,M0065,TR006772,What is the approved revenue definition?,P018,Owen Thomas,0,,,access management
+Q00451,M0065,TR006792,What is blocking the vendor feed?,P023,Luna Anderson,1,The team agreed that the existing source remains authoritative.,2.0,pricing experiment
+Q00452,M0065,TR006803,Who owns the final validation?,P023,Luna Anderson,0,,,customer churn
+Q00453,M0065,TR006812,Has Compliance approved the control?,P041,Grace Brown,0,,,pricing experiment
+Q00454,M0066,TR006891,What is the approved revenue definition?,P040,Sofia Wilson,1,The owner confirmed the answer in the project documentation.,5.0,pricing experiment
+Q00455,M0066,TR006929,What is the approved revenue definition?,P008,Henry Patel,1,The issue affects a limited pilot group and not all customers.,4.0,pricing experiment
+Q00456,M0066,TR006936,When will testing be completed?,P040,Sofia Wilson,1,The team agreed that the existing source remains authoritative.,7.0,access management
+Q00457,M0067,TR006971,How many customers are affected?,P010,Aubrey Anderson,1,Finance will provide the final definition after validation.,9.0,invoice reconciliation
+Q00458,M0067,TR006979,Has Compliance approved the control?,P035,Camila Perez,1,Finance will provide the final definition after validation.,4.0,invoice reconciliation
+Q00459,M0067,TR007006,How will we measure success?,P045,Benjamin Johnson,1,The issue affects a limited pilot group and not all customers.,4.0,finance approval
+Q00460,M0067,TR007010,Is the customer impact already quantified?,P019,Scarlett Brown,1,Finance will provide the final definition after validation.,4.0,vendor onboarding
+Q00461,M0067,TR007018,How will we measure success?,P010,Aubrey Anderson,1,The owner confirmed the answer in the project documentation.,11.0,support backlog
+Q00462,M0068,TR007087,When will testing be completed?,P002,Benjamin Davis,1,Finance will provide the final definition after validation.,7.0,model validation
+Q00463,M0068,TR007094,How many customers are affected?,P022,Chloe Martinez,1,The owner confirmed the answer in the project documentation.,8.0,model validation
+Q00464,M0068,TR007107,Which data source should be treated as authoritative?,P022,Chloe Martinez,1,The issue affects a limited pilot group and not all customers.,0.0,cloud migration
+Q00465,M0068,TR007109,When will testing be completed?,P010,Aubrey Anderson,0,,,customer churn
+Q00466,M0068,TR007160,How many customers are affected?,P046,Ethan Kim,0,,,cloud migration
+Q00467,M0068,TR007161,What is blocking the vendor feed?,P006,David Brown,1,The team agreed that the existing source remains authoritative.,1.0,marketing attribution
+Q00468,M0068,TR007164,Should we extend the experiment?,P033,Wyatt Moore,1,The owner confirmed the answer in the project documentation.,3.0,model validation
+Q00469,M0069,TR007173,Which data source should be treated as authoritative?,P039,Zoey Williams,0,,,model validation
+Q00470,M0069,TR007184,What is the approved revenue definition?,P013,Lily Garcia,1,The owner confirmed the answer in the project documentation.,0.0,invoice reconciliation
+Q00471,M0069,TR007195,Can the release proceed without Finance approval?,P039,Zoey Williams,1,The issue affects a limited pilot group and not all customers.,4.0,regulatory controls
+Q00472,M0069,TR007213,Who owns the final validation?,P010,Aubrey Anderson,0,,,vendor onboarding
+Q00473,M0069,TR007215,What is blocking the vendor feed?,P003,Wyatt Perez,0,,,invoice reconciliation
+Q00474,M0069,TR007223,Can the release proceed without Finance approval?,P010,Aubrey Anderson,0,,,regulatory controls
+Q00475,M0069,TR007247,How many customers are affected?,P021,Lily Davis,1,Finance will provide the final definition after validation.,11.0,invoice reconciliation
+Q00476,M0069,TR007249,When will testing be completed?,P012,Grace Martinez,1,The team agreed that the existing source remains authoritative.,9.0,invoice reconciliation
+Q00477,M0070,TR007297,Why did the metric change this week?,P005,James Davis,1,Finance will provide the final definition after validation.,8.0,revenue calculation
+Q00478,M0070,TR007303,What is blocking the vendor feed?,P049,Camila Lee,1,Finance will provide the final definition after validation.,2.0,customer churn
+Q00479,M0070,TR007315,Which data source should be treated as authoritative?,P045,Benjamin Johnson,1,The team agreed that the existing source remains authoritative.,12.0,customer churn
+Q00480,M0070,TR007350,Can the release proceed without Finance approval?,P003,Wyatt Perez,1,The team agreed that the existing source remains authoritative.,12.0,forecast accuracy
+Q00481,M0070,TR007358,Who owns the final validation?,P021,Lily Davis,0,,,customer churn
+Q00482,M0070,TR007359,Who owns the final validation?,P045,Benjamin Johnson,0,,,customer churn
+Q00483,M0070,TR007363,How many customers are affected?,P026,Carter Martin,0,,,revenue calculation
+Q00484,M0070,TR007364,Who owns the final validation?,P018,Owen Thomas,0,,,incident resolution
+Q00485,M0070,TR007382,What is the approved revenue definition?,P021,Lily Davis,0,,,forecast accuracy
+Q00486,M0071,TR007390,What is blocking the vendor feed?,P011,Chloe Garcia,0,,,access management
+Q00487,M0071,TR007401,How many customers are affected?,P011,Chloe Garcia,1,The issue affects a limited pilot group and not all customers.,10.0,data quality
+Q00488,M0071,TR007438,How many customers are affected?,P005,James Davis,1,The team agreed that the existing source remains authoritative.,11.0,access management
+Q00489,M0071,TR007440,How will we measure success?,P003,Wyatt Perez,0,,,data quality
+Q00490,M0071,TR007457,What is the approved revenue definition?,P018,Owen Thomas,1,The issue affects a limited pilot group and not all customers.,4.0,vendor onboarding
+Q00491,M0071,TR007461,Why did the metric change this week?,P011,Chloe Garcia,1,The owner confirmed the answer in the project documentation.,11.0,marketing attribution
+Q00492,M0071,TR007486,Why did the metric change this week?,P023,Luna Anderson,0,,,data quality
+Q00493,M0071,TR007487,Is the customer impact already quantified?,P018,Owen Thomas,1,The issue affects a limited pilot group and not all customers.,9.0,data quality
+Q00494,M0072,TR007509,What is the approved revenue definition?,P009,Daniel Martinez,0,,,finance approval
+Q00495,M0072,TR007521,Which data source should be treated as authoritative?,P041,Grace Brown,1,The team agreed that the existing source remains authoritative.,11.0,model validation
+Q00496,M0072,TR007529,Why did the metric change this week?,P034,Chloe White,0,,,finance approval
+Q00497,M0072,TR007531,How many customers are affected?,P047,Sophia Perez,1,Finance will provide the final definition after validation.,9.0,model validation
+Q00498,M0072,TR007539,Has Compliance approved the control?,P041,Grace Brown,1,The team agreed that the existing source remains authoritative.,2.0,API performance
+Q00499,M0072,TR007542,Has Compliance approved the control?,P041,Grace Brown,1,The owner confirmed the answer in the project documentation.,8.0,finance approval
+Q00500,M0072,TR007564,What is the approved revenue definition?,P010,Aubrey Anderson,1,The issue affects a limited pilot group and not all customers.,12.0,finance approval
+Q00501,M0072,TR007570,Why did the metric change this week?,P037,Lucas Wilson,0,,,finance approval
+Q00502,M0072,TR007586,What is the approved revenue definition?,P039,Zoey Williams,0,,,model validation
+Q00503,M0072,TR007588,Is the customer impact already quantified?,P035,Camila Perez,0,,,API performance
+Q00504,M0072,TR007595,What is blocking the vendor feed?,P041,Grace Brown,0,,,API performance
+Q00505,M0073,TR007631,Is the customer impact already quantified?,P024,Mia Anderson,0,,,revenue calculation
+Q00506,M0073,TR007671,What is blocking the vendor feed?,P026,Carter Martin,1,The team agreed that the existing source remains authoritative.,5.0,finance approval
+Q00507,M0073,TR007695,How will we measure success?,P026,Carter Martin,1,The team agreed that the existing source remains authoritative.,9.0,revenue calculation
+Q00508,M0074,TR007725,Why did the metric change this week?,P029,Luke Thompson,1,The team agreed that the existing source remains authoritative.,10.0,product adoption
+Q00509,M0074,TR007744,Why did the metric change this week?,P050,Lily Brown,1,The issue affects a limited pilot group and not all customers.,11.0,cloud migration
+Q00510,M0074,TR007754,How many customers are affected?,P044,Noah Garcia,0,,,revenue calculation
+Q00511,M0074,TR007761,Who owns the final validation?,P044,Noah Garcia,1,Finance will provide the final definition after validation.,10.0,invoice reconciliation
+Q00512,M0074,TR007773,How will we measure success?,P050,Lily Brown,0,,,incident resolution
+Q00513,M0074,TR007804,Which data source should be treated as authoritative?,P016,Mia Davis,0,,,revenue calculation
+Q00514,M0075,TR007807,Is the customer impact already quantified?,P046,Ethan Kim,0,,,API performance
+Q00515,M0075,TR007823,How many customers are affected?,P013,Lily Garcia,1,The issue affects a limited pilot group and not all customers.,4.0,pricing experiment
+Q00516,M0075,TR007838,Has Compliance approved the control?,P013,Lily Garcia,1,The team agreed that the existing source remains authoritative.,6.0,vendor onboarding
+Q00517,M0075,TR007863,What is blocking the vendor feed?,P023,Luna Anderson,1,Finance will provide the final definition after validation.,12.0,vendor onboarding
+Q00518,M0076,TR007929,What is blocking the vendor feed?,P050,Lily Brown,0,,,incident resolution
+Q00519,M0076,TR007989,Why did the metric change this week?,P050,Lily Brown,1,Finance will provide the final definition after validation.,10.0,release readiness
+Q00520,M0076,TR008003,How will we measure success?,P050,Lily Brown,1,Finance will provide the final definition after validation.,8.0,access management
+Q00521,M0077,TR008021,Why did the metric change this week?,P005,James Davis,1,Finance will provide the final definition after validation.,3.0,customer churn
+Q00522,M0077,TR008044,What is blocking the vendor feed?,P008,Henry Patel,1,Finance will provide the final definition after validation.,1.0,sales pipeline
+Q00523,M0077,TR008094,Can the release proceed without Finance approval?,P013,Lily Garcia,1,The owner confirmed the answer in the project documentation.,7.0,forecast accuracy
+Q00524,M0077,TR008096,Should we extend the experiment?,P017,Luna Garcia,1,The team agreed that the existing source remains authoritative.,6.0,pricing experiment
+Q00525,M0078,TR008114,Who owns the final validation?,P012,Grace Martinez,1,The issue affects a limited pilot group and not all customers.,10.0,revenue calculation
+Q00526,M0078,TR008141,Which data source should be treated as authoritative?,P043,Ava White,0,,,invoice reconciliation
+Q00527,M0078,TR008153,How many customers are affected?,P008,Henry Patel,0,,,revenue calculation
+Q00528,M0078,TR008181,When will testing be completed?,P008,Henry Patel,1,Finance will provide the final definition after validation.,3.0,invoice reconciliation
+Q00529,M0079,TR008239,Has Compliance approved the control?,P015,Hannah Brown,1,Finance will provide the final definition after validation.,3.0,forecast accuracy
+Q00530,M0079,TR008249,Which data source should be treated as authoritative?,P049,Camila Lee,1,Finance will provide the final definition after validation.,10.0,invoice reconciliation
+Q00531,M0079,TR008251,When will testing be completed?,P049,Camila Lee,1,The issue affects a limited pilot group and not all customers.,2.0,forecast accuracy
+Q00532,M0079,TR008262,How many customers are affected?,P027,Mason Martinez,1,The owner confirmed the answer in the project documentation.,6.0,regulatory controls
+Q00533,M0079,TR008281,How will we measure success?,P048,Avery Martin,1,Finance will provide the final definition after validation.,0.0,data quality
+Q00534,M0080,TR008295,What is blocking the vendor feed?,P046,Ethan Kim,1,The team agreed that the existing source remains authoritative.,9.0,invoice reconciliation
+Q00535,M0080,TR008319,Should we extend the experiment?,P014,David Wilson,1,The issue affects a limited pilot group and not all customers.,11.0,revenue calculation
+Q00536,M0080,TR008353,How will we measure success?,P046,Ethan Kim,1,Finance will provide the final definition after validation.,2.0,invoice reconciliation
+Q00537,M0080,TR008363,Who owns the final validation?,P033,Wyatt Moore,0,,,revenue calculation
+Q00538,M0080,TR008390,How will we measure success?,P030,Sebastian Thomas,0,,,product adoption
+Q00539,M0080,TR008408,Can the release proceed without Finance approval?,P046,Ethan Kim,1,The team agreed that the existing source remains authoritative.,10.0,revenue calculation
+Q00540,M0081,TR008411,Who owns the final validation?,P025,Sophia Brown,0,,,API performance
+Q00541,M0081,TR008418,Is the customer impact already quantified?,P010,Aubrey Anderson,1,The owner confirmed the answer in the project documentation.,3.0,data quality
+Q00542,M0081,TR008442,How will we measure success?,P025,Sophia Brown,1,The owner confirmed the answer in the project documentation.,5.0,API performance
+Q00543,M0081,TR008448,Should we extend the experiment?,P025,Sophia Brown,1,The issue affects a limited pilot group and not all customers.,6.0,finance approval
+Q00544,M0081,TR008457,What is blocking the vendor feed?,P009,Daniel Martinez,1,The owner confirmed the answer in the project documentation.,5.0,data quality
+Q00545,M0081,TR008463,Has Compliance approved the control?,P010,Aubrey Anderson,1,The owner confirmed the answer in the project documentation.,10.0,data quality
+Q00546,M0081,TR008470,What is blocking the vendor feed?,P009,Daniel Martinez,1,The team agreed that the existing source remains authoritative.,2.0,data quality
+Q00547,M0081,TR008484,What is blocking the vendor feed?,P009,Daniel Martinez,0,,,vendor onboarding
+Q00548,M0081,TR008498,When will testing be completed?,P025,Sophia Brown,1,Finance will provide the final definition after validation.,2.0,finance approval
+Q00549,M0081,TR008518,How will we measure success?,P009,Daniel Martinez,1,The issue affects a limited pilot group and not all customers.,8.0,vendor onboarding
+Q00550,M0081,TR008520,Should we extend the experiment?,P009,Daniel Martinez,0,,,finance approval
+Q00551,M0082,TR008545,What is blocking the vendor feed?,P023,Luna Anderson,0,,,finance approval
+Q00552,M0082,TR008555,When will testing be completed?,P007,Layla Davis,0,,,customer dashboard
+Q00553,M0082,TR008562,Why did the metric change this week?,P004,Jack Johnson,1,The team agreed that the existing source remains authoritative.,0.0,customer dashboard
+Q00554,M0082,TR008577,How many customers are affected?,P023,Luna Anderson,0,,,finance approval
+Q00555,M0082,TR008593,What is blocking the vendor feed?,P049,Camila Lee,0,,,model validation
+Q00556,M0082,TR008612,When will testing be completed?,P007,Layla Davis,0,,,model validation
+Q00557,M0082,TR008615,How many customers are affected?,P007,Layla Davis,1,The team agreed that the existing source remains authoritative.,9.0,regulatory controls
+Q00558,M0082,TR008626,When will testing be completed?,P049,Camila Lee,1,The issue affects a limited pilot group and not all customers.,0.0,customer dashboard
+Q00559,M0083,TR008659,Is the customer impact already quantified?,P011,Chloe Garcia,1,The owner confirmed the answer in the project documentation.,12.0,API performance
+Q00560,M0083,TR008678,How many customers are affected?,P005,James Davis,1,Finance will provide the final definition after validation.,1.0,access management
+Q00561,M0083,TR008681,Has Compliance approved the control?,P024,Mia Anderson,0,,,access management
+Q00562,M0083,TR008722,What is the approved revenue definition?,P024,Mia Anderson,1,Finance will provide the final definition after validation.,5.0,access management
+Q00563,M0083,TR008724,Can the release proceed without Finance approval?,P005,James Davis,1,Finance will provide the final definition after validation.,3.0,access management
+Q00564,M0083,TR008728,How many customers are affected?,P024,Mia Anderson,0,,,API performance
+Q00565,M0083,TR008737,Is the customer impact already quantified?,P024,Mia Anderson,1,The issue affects a limited pilot group and not all customers.,10.0,API performance
+Q00566,M0084,TR008784,What is blocking the vendor feed?,P049,Camila Lee,1,Finance will provide the final definition after validation.,6.0,customer churn
+Q00567,M0084,TR008789,Should we extend the experiment?,P045,Benjamin Johnson,1,Finance will provide the final definition after validation.,12.0,invoice reconciliation
+Q00568,M0084,TR008825,Has Compliance approved the control?,P049,Camila Lee,1,The issue affects a limited pilot group and not all customers.,2.0,invoice reconciliation
+Q00569,M0084,TR008829,Has Compliance approved the control?,P032,Lucas Chen,1,Finance will provide the final definition after validation.,9.0,model validation
+Q00570,M0085,TR008860,Is the customer impact already quantified?,P029,Luke Thompson,1,The team agreed that the existing source remains authoritative.,10.0,vendor onboarding
+Q00571,M0085,TR008867,Which data source should be treated as authoritative?,P040,Sofia Wilson,1,The issue affects a limited pilot group and not all customers.,5.0,support backlog
+Q00572,M0085,TR008899,Should we extend the experiment?,P046,Ethan Kim,1,The owner confirmed the answer in the project documentation.,4.0,support backlog
+Q00573,M0085,TR008916,Has Compliance approved the control?,P029,Luke Thompson,0,,,vendor onboarding
+Q00574,M0085,TR008924,Is the customer impact already quantified?,P040,Sofia Wilson,0,,,vendor onboarding
+Q00575,M0085,TR008927,Which data source should be treated as authoritative?,P046,Ethan Kim,1,Finance will provide the final definition after validation.,5.0,support backlog
+Q00576,M0086,TR008941,What is the approved revenue definition?,P013,Lily Garcia,0,,,invoice reconciliation
+Q00577,M0086,TR008948,What is the approved revenue definition?,P040,Sofia Wilson,0,,,invoice reconciliation
+Q00578,M0086,TR008952,What is the approved revenue definition?,P012,Grace Martinez,0,,,sales pipeline
+Q00579,M0086,TR008962,How will we measure success?,P012,Grace Martinez,0,,,finance approval
+Q00580,M0086,TR008979,What is the approved revenue definition?,P013,Lily Garcia,0,,,finance approval
+Q00581,M0086,TR008988,Why did the metric change this week?,P012,Grace Martinez,1,The team agreed that the existing source remains authoritative.,2.0,sales pipeline
+Q00582,M0086,TR009002,Is the customer impact already quantified?,P013,Lily Garcia,0,,,customer dashboard
+Q00583,M0086,TR009013,Is the customer impact already quantified?,P040,Sofia Wilson,1,The issue affects a limited pilot group and not all customers.,3.0,finance approval
+Q00584,M0086,TR009035,Can the release proceed without Finance approval?,P040,Sofia Wilson,1,The issue affects a limited pilot group and not all customers.,9.0,access management
+Q00585,M0087,TR009050,What is the approved revenue definition?,P035,Camila Perez,1,Finance will provide the final definition after validation.,8.0,pricing experiment
+Q00586,M0087,TR009061,When will testing be completed?,P009,Daniel Martinez,0,,,pricing experiment
+Q00587,M0087,TR009127,How will we measure success?,P030,Sebastian Thomas,1,Finance will provide the final definition after validation.,2.0,sales pipeline
+Q00588,M0087,TR009129,Why did the metric change this week?,P009,Daniel Martinez,1,Finance will provide the final definition after validation.,6.0,incident resolution
+Q00589,M0088,TR009169,Can the release proceed without Finance approval?,P046,Ethan Kim,1,The team agreed that the existing source remains authoritative.,11.0,marketing attribution
+Q00590,M0088,TR009178,How will we measure success?,P044,Noah Garcia,1,The team agreed that the existing source remains authoritative.,8.0,forecast accuracy
+Q00591,M0088,TR009215,When will testing be completed?,P010,Aubrey Anderson,1,The issue affects a limited pilot group and not all customers.,3.0,data quality
+Q00592,M0088,TR009219,Has Compliance approved the control?,P042,Aubrey Williams,1,The owner confirmed the answer in the project documentation.,4.0,cloud migration
+Q00593,M0088,TR009229,When will testing be completed?,P042,Aubrey Williams,1,The team agreed that the existing source remains authoritative.,4.0,forecast accuracy
+Q00594,M0088,TR009237,How will we measure success?,P046,Ethan Kim,1,The team agreed that the existing source remains authoritative.,5.0,marketing attribution
+Q00595,M0088,TR009241,How will we measure success?,P006,David Brown,1,The owner confirmed the answer in the project documentation.,9.0,cloud migration
+Q00596,M0089,TR009305,Which data source should be treated as authoritative?,P005,James Davis,0,,,customer dashboard
+Q00597,M0089,TR009306,Can the release proceed without Finance approval?,P043,Ava White,1,The team agreed that the existing source remains authoritative.,1.0,customer dashboard
+Q00598,M0089,TR009325,How will we measure success?,P005,James Davis,1,Finance will provide the final definition after validation.,9.0,customer dashboard
+Q00599,M0089,TR009337,How will we measure success?,P013,Lily Garcia,0,,,invoice reconciliation
+Q00600,M0090,TR009341,Who owns the final validation?,P026,Carter Martin,0,,,vendor onboarding
+Q00601,M0090,TR009357,Who owns the final validation?,P025,Sophia Brown,1,The issue affects a limited pilot group and not all customers.,10.0,API performance
+Q00602,M0090,TR009370,Which data source should be treated as authoritative?,P026,Carter Martin,0,,,product adoption
+Q00603,M0090,TR009373,Which data source should be treated as authoritative?,P008,Henry Patel,0,,,product adoption
+Q00604,M0090,TR009404,Has Compliance approved the control?,P021,Lily Davis,0,,,API performance
+Q00605,M0090,TR009410,Is the customer impact already quantified?,P021,Lily Davis,1,The issue affects a limited pilot group and not all customers.,12.0,vendor onboarding
+Q00606,M0090,TR009428,Who owns the final validation?,P032,Lucas Chen,1,The team agreed that the existing source remains authoritative.,1.0,revenue calculation
+Q00607,M0090,TR009432,Who owns the final validation?,P008,Henry Patel,0,,,API performance
+Q00608,M0091,TR009474,Has Compliance approved the control?,P009,Daniel Martinez,1,The owner confirmed the answer in the project documentation.,7.0,pricing experiment
+Q00609,M0091,TR009480,Has Compliance approved the control?,P027,Mason Martinez,0,,,data quality
+Q00610,M0091,TR009482,Has Compliance approved the control?,P001,Sofia Garcia,1,The team agreed that the existing source remains authoritative.,4.0,data quality
+Q00611,M0091,TR009493,Who owns the final validation?,P019,Scarlett Brown,1,The team agreed that the existing source remains authoritative.,5.0,data quality
+Q00612,M0091,TR009502,How many customers are affected?,P009,Daniel Martinez,0,,,forecast accuracy
+Q00613,M0091,TR009558,How will we measure success?,P027,Mason Martinez,0,,,data quality
+Q00614,M0091,TR009563,Can the release proceed without Finance approval?,P031,Zoey Martin,0,,,pricing experiment
+Q00615,M0092,TR009568,How will we measure success?,P050,Lily Brown,1,The team agreed that the existing source remains authoritative.,0.0,revenue calculation
+Q00616,M0092,TR009581,When will testing be completed?,P033,Wyatt Moore,0,,,finance approval
+Q00617,M0092,TR009604,How will we measure success?,P049,Camila Lee,1,Finance will provide the final definition after validation.,1.0,model validation
+Q00618,M0092,TR009619,How will we measure success?,P050,Lily Brown,1,The owner confirmed the answer in the project documentation.,0.0,API performance
+Q00619,M0092,TR009633,How many customers are affected?,P050,Lily Brown,1,Finance will provide the final definition after validation.,2.0,revenue calculation
+Q00620,M0092,TR009637,When will testing be completed?,P044,Noah Garcia,1,Finance will provide the final definition after validation.,8.0,model validation
+Q00621,M0092,TR009643,How many customers are affected?,P044,Noah Garcia,0,,,model validation
+Q00622,M0092,TR009646,Who owns the final validation?,P027,Mason Martinez,1,Finance will provide the final definition after validation.,11.0,revenue calculation
+Q00623,M0092,TR009658,Is the customer impact already quantified?,P040,Sofia Wilson,1,The owner confirmed the answer in the project documentation.,9.0,regulatory controls
+Q00624,M0092,TR009674,How many customers are affected?,P031,Zoey Martin,1,The team agreed that the existing source remains authoritative.,3.0,model validation
+Q00625,M0092,TR009683,Who owns the final validation?,P040,Sofia Wilson,1,Finance will provide the final definition after validation.,1.0,model validation
+Q00626,M0093,TR009711,When will testing be completed?,P026,Carter Martin,1,The issue affects a limited pilot group and not all customers.,12.0,vendor onboarding
+Q00627,M0093,TR009719,Has Compliance approved the control?,P039,Zoey Williams,1,The owner confirmed the answer in the project documentation.,7.0,vendor onboarding
+Q00628,M0093,TR009724,What is blocking the vendor feed?,P009,Daniel Martinez,0,,,invoice reconciliation
+Q00629,M0093,TR009731,Is the customer impact already quantified?,P028,Luke Perez,1,The issue affects a limited pilot group and not all customers.,5.0,invoice reconciliation
+Q00630,M0093,TR009741,Has Compliance approved the control?,P013,Lily Garcia,1,Finance will provide the final definition after validation.,8.0,vendor onboarding
+Q00631,M0093,TR009755,How many customers are affected?,P026,Carter Martin,0,,,vendor onboarding
+Q00632,M0093,TR009760,What is the approved revenue definition?,P013,Lily Garcia,1,The team agreed that the existing source remains authoritative.,11.0,invoice reconciliation
+Q00633,M0093,TR009765,Why did the metric change this week?,P026,Carter Martin,1,The issue affects a limited pilot group and not all customers.,8.0,forecast accuracy
+Q00634,M0093,TR009774,Has Compliance approved the control?,P023,Luna Anderson,0,,,finance approval
+Q00635,M0093,TR009785,Is the customer impact already quantified?,P028,Luke Perez,0,,,invoice reconciliation
+Q00636,M0093,TR009799,What is blocking the vendor feed?,P044,Noah Garcia,1,The owner confirmed the answer in the project documentation.,4.0,forecast accuracy
+Q00637,M0094,TR009833,Can the release proceed without Finance approval?,P008,Henry Patel,1,Finance will provide the final definition after validation.,1.0,forecast accuracy
+Q00638,M0094,TR009837,Has Compliance approved the control?,P004,Jack Johnson,1,The owner confirmed the answer in the project documentation.,4.0,customer churn
+Q00639,M0094,TR009840,Who owns the final validation?,P020,Ella Kim,1,The owner confirmed the answer in the project documentation.,3.0,vendor onboarding
+Q00640,M0094,TR009863,How will we measure success?,P008,Henry Patel,1,The owner confirmed the answer in the project documentation.,6.0,product adoption
+Q00641,M0094,TR009865,Why did the metric change this week?,P004,Jack Johnson,1,The issue affects a limited pilot group and not all customers.,7.0,vendor onboarding
+Q00642,M0094,TR009874,Which data source should be treated as authoritative?,P020,Ella Kim,1,The team agreed that the existing source remains authoritative.,7.0,forecast accuracy
+Q00643,M0094,TR009880,Why did the metric change this week?,P040,Sofia Wilson,0,,,customer dashboard
+Q00644,M0094,TR009915,Why did the metric change this week?,P004,Jack Johnson,0,,,forecast accuracy
+Q00645,M0094,TR009916,Can the release proceed without Finance approval?,P020,Ella Kim,0,,,forecast accuracy
+Q00646,M0095,TR009922,Who owns the final validation?,P049,Camila Lee,1,The team agreed that the existing source remains authoritative.,3.0,cloud migration
+Q00647,M0095,TR009945,How will we measure success?,P015,Hannah Brown,0,,,cloud migration
+Q00648,M0095,TR009948,When will testing be completed?,P019,Scarlett Brown,1,The issue affects a limited pilot group and not all customers.,10.0,cloud migration
+Q00649,M0095,TR009957,Can the release proceed without Finance approval?,P049,Camila Lee,1,The issue affects a limited pilot group and not all customers.,1.0,cloud migration
+Q00650,M0095,TR009960,When will testing be completed?,P015,Hannah Brown,0,,,cloud migration
+Q00651,M0095,TR009967,Is the customer impact already quantified?,P041,Grace Brown,1,The issue affects a limited pilot group and not all customers.,7.0,forecast accuracy
+Q00652,M0095,TR009975,When will testing be completed?,P041,Grace Brown,0,,,cloud migration
+Q00653,M0095,TR009981,What is the approved revenue definition?,P015,Hannah Brown,0,,,forecast accuracy
+Q00654,M0095,TR009990,When will testing be completed?,P041,Grace Brown,1,The owner confirmed the answer in the project documentation.,0.0,forecast accuracy
+Q00655,M0095,TR009992,How will we measure success?,P039,Zoey Williams,0,,,cloud migration
+Q00656,M0096,TR010034,When will testing be completed?,P012,Grace Martinez,0,,,support backlog
+Q00657,M0096,TR010037,Which data source should be treated as authoritative?,P041,Grace Brown,1,The issue affects a limited pilot group and not all customers.,12.0,support backlog
+Q00658,M0096,TR010047,How many customers are affected?,P050,Lily Brown,1,The issue affects a limited pilot group and not all customers.,4.0,access management
+Q00659,M0096,TR010060,Is the customer impact already quantified?,P002,Benjamin Davis,1,The owner confirmed the answer in the project documentation.,9.0,API performance
+Q00660,M0096,TR010069,What is the approved revenue definition?,P041,Grace Brown,0,,,vendor onboarding
+Q00661,M0096,TR010083,Has Compliance approved the control?,P041,Grace Brown,0,,,support backlog
+Q00662,M0096,TR010094,Can the release proceed without Finance approval?,P012,Grace Martinez,0,,,access management
+Q00663,M0097,TR010144,What is the approved revenue definition?,P030,Sebastian Thomas,0,,,customer dashboard
+Q00664,M0097,TR010145,When will testing be completed?,P013,Lily Garcia,1,The issue affects a limited pilot group and not all customers.,1.0,finance approval
+Q00665,M0097,TR010147,Should we extend the experiment?,P013,Lily Garcia,1,The team agreed that the existing source remains authoritative.,8.0,sales pipeline
+Q00666,M0097,TR010152,When will testing be completed?,P029,Luke Thompson,1,Finance will provide the final definition after validation.,8.0,finance approval
+Q00667,M0097,TR010179,Why did the metric change this week?,P013,Lily Garcia,1,The issue affects a limited pilot group and not all customers.,6.0,sales pipeline
+Q00668,M0097,TR010198,Why did the metric change this week?,P020,Ella Kim,1,Finance will provide the final definition after validation.,1.0,finance approval
+Q00669,M0097,TR010201,Which data source should be treated as authoritative?,P020,Ella Kim,1,The owner confirmed the answer in the project documentation.,2.0,finance approval
+Q00670,M0097,TR010218,How will we measure success?,P013,Lily Garcia,0,,,sales pipeline
+Q00671,M0097,TR010221,Has Compliance approved the control?,P030,Sebastian Thomas,0,,,finance approval
+Q00672,M0098,TR010240,Should we extend the experiment?,P037,Lucas Wilson,0,,,marketing attribution
+Q00673,M0098,TR010248,Is the customer impact already quantified?,P018,Owen Thomas,1,The issue affects a limited pilot group and not all customers.,11.0,marketing attribution
+Q00674,M0098,TR010251,Should we extend the experiment?,P028,Luke Perez,0,,,cloud migration
+Q00675,M0098,TR010289,Has Compliance approved the control?,P022,Chloe Martinez,1,The team agreed that the existing source remains authoritative.,1.0,cloud migration
+Q00676,M0098,TR010328,Who owns the final validation?,P018,Owen Thomas,0,,,pricing experiment
+Q00677,M0098,TR010330,Which data source should be treated as authoritative?,P002,Benjamin Davis,1,Finance will provide the final definition after validation.,0.0,pricing experiment
+Q00678,M0098,TR010336,Has Compliance approved the control?,P018,Owen Thomas,1,The issue affects a limited pilot group and not all customers.,12.0,pricing experiment
+Q00679,M0099,TR010364,When will testing be completed?,P023,Luna Anderson,1,Finance will provide the final definition after validation.,10.0,access management
+Q00680,M0099,TR010388,Which data source should be treated as authoritative?,P043,Ava White,1,The team agreed that the existing source remains authoritative.,1.0,pricing experiment
+Q00681,M0100,TR010455,How will we measure success?,P007,Layla Davis,0,,,revenue calculation
+Q00682,M0100,TR010456,Is the customer impact already quantified?,P009,Daniel Martinez,1,The team agreed that the existing source remains authoritative.,5.0,cloud migration
+Q00683,M0100,TR010468,Can the release proceed without Finance approval?,P022,Chloe Martinez,0,,,finance approval
+Q00684,M0100,TR010483,What is blocking the vendor feed?,P039,Zoey Williams,0,,,cloud migration
+Q00685,M0100,TR010484,Has Compliance approved the control?,P009,Daniel Martinez,1,The issue affects a limited pilot group and not all customers.,3.0,cloud migration
+Q00686,M0100,TR010488,How many customers are affected?,P007,Layla Davis,1,The team agreed that the existing source remains authoritative.,6.0,finance approval
+Q00687,M0100,TR010492,Is the customer impact already quantified?,P009,Daniel Martinez,1,The owner confirmed the answer in the project documentation.,9.0,revenue calculation
+Q00688,M0100,TR010498,Can the release proceed without Finance approval?,P022,Chloe Martinez,1,Finance will provide the final definition after validation.,5.0,revenue calculation
+Q00689,M0100,TR010500,What is the approved revenue definition?,P014,David Wilson,1,Finance will provide the final definition after validation.,2.0,revenue calculation
+Q00690,M0100,TR010505,How many customers are affected?,P007,Layla Davis,1,The team agreed that the existing source remains authoritative.,0.0,revenue calculation
+Q00691,M0100,TR010509,When will testing be completed?,P007,Layla Davis,1,The team agreed that the existing source remains authoritative.,10.0,customer churn
+Q00692,M0100,TR010517,Has Compliance approved the control?,P007,Layla Davis,0,,,revenue calculation
+Q00693,M0100,TR010522,Can the release proceed without Finance approval?,P014,David Wilson,1,Finance will provide the final definition after validation.,0.0,finance approval
+Q00694,M0100,TR010540,What is blocking the vendor feed?,P009,Daniel Martinez,0,,,revenue calculation
+Q00695,M0101,TR010582,How many customers are affected?,P042,Aubrey Williams,0,,,cloud migration
+Q00696,M0101,TR010587,Should we extend the experiment?,P032,Lucas Chen,1,The issue affects a limited pilot group and not all customers.,12.0,cloud migration
+Q00697,M0101,TR010590,Why did the metric change this week?,P023,Luna Anderson,0,,,cloud migration
+Q00698,M0101,TR010596,Who owns the final validation?,P048,Avery Martin,1,The team agreed that the existing source remains authoritative.,6.0,pricing experiment
+Q00699,M0101,TR010606,Why did the metric change this week?,P023,Luna Anderson,0,,,pricing experiment
+Q00700,M0101,TR010618,Can the release proceed without Finance approval?,P025,Sophia Brown,1,The owner confirmed the answer in the project documentation.,0.0,cloud migration
+Q00701,M0101,TR010621,Why did the metric change this week?,P042,Aubrey Williams,1,The team agreed that the existing source remains authoritative.,1.0,data quality
+Q00702,M0101,TR010627,When will testing be completed?,P009,Daniel Martinez,0,,,pricing experiment
+Q00703,M0101,TR010635,Can the release proceed without Finance approval?,P048,Avery Martin,1,The owner confirmed the answer in the project documentation.,6.0,pricing experiment
+Q00704,M0101,TR010637,Can the release proceed without Finance approval?,P033,Wyatt Moore,0,,,pricing experiment
+Q00705,M0101,TR010643,Is the customer impact already quantified?,P033,Wyatt Moore,0,,,data quality
+Q00706,M0101,TR010644,What is the approved revenue definition?,P033,Wyatt Moore,1,The issue affects a limited pilot group and not all customers.,0.0,cloud migration
+Q00707,M0102,TR010677,What is blocking the vendor feed?,P028,Luke Perez,1,The issue affects a limited pilot group and not all customers.,7.0,finance approval
+Q00708,M0102,TR010680,Has Compliance approved the control?,P041,Grace Brown,0,,,finance approval
+Q00709,M0102,TR010705,Why did the metric change this week?,P012,Grace Martinez,0,,,marketing attribution
+Q00710,M0102,TR010716,How many customers are affected?,P042,Aubrey Williams,1,Finance will provide the final definition after validation.,8.0,support backlog
+Q00711,M0102,TR010731,How will we measure success?,P012,Grace Martinez,1,The issue affects a limited pilot group and not all customers.,7.0,support backlog
+Q00712,M0102,TR010748,Can the release proceed without Finance approval?,P028,Luke Perez,0,,,finance approval
+Q00713,M0103,TR010772,Is the customer impact already quantified?,P009,Daniel Martinez,1,The team agreed that the existing source remains authoritative.,10.0,invoice reconciliation
+Q00714,M0103,TR010776,Who owns the final validation?,P003,Wyatt Perez,1,Finance will provide the final definition after validation.,0.0,invoice reconciliation
+Q00715,M0103,TR010812,Is the customer impact already quantified?,P005,James Davis,1,The owner confirmed the answer in the project documentation.,5.0,invoice reconciliation
+Q00716,M0103,TR010833,Should we extend the experiment?,P005,James Davis,0,,,marketing attribution
+Q00717,M0104,TR010882,Is the customer impact already quantified?,P037,Lucas Wilson,1,Finance will provide the final definition after validation.,7.0,customer churn
+Q00718,M0104,TR010904,Why did the metric change this week?,P006,David Brown,0,,,regulatory controls
+Q00719,M0104,TR010905,What is blocking the vendor feed?,P006,David Brown,1,Finance will provide the final definition after validation.,12.0,access management
+Q00720,M0104,TR010931,Has Compliance approved the control?,P010,Aubrey Anderson,1,The team agreed that the existing source remains authoritative.,2.0,regulatory controls
+Q00721,M0104,TR010950,Has Compliance approved the control?,P033,Wyatt Moore,1,The owner confirmed the answer in the project documentation.,1.0,customer churn
+Q00722,M0104,TR010959,Can the release proceed without Finance approval?,P006,David Brown,1,Finance will provide the final definition after validation.,6.0,access management
+Q00723,M0105,TR010983,How many customers are affected?,P041,Grace Brown,1,Finance will provide the final definition after validation.,6.0,incident resolution
+Q00724,M0105,TR010991,Which data source should be treated as authoritative?,P044,Noah Garcia,1,The issue affects a limited pilot group and not all customers.,6.0,regulatory controls
+Q00725,M0105,TR010993,When will testing be completed?,P041,Grace Brown,0,,,incident resolution
+Q00726,M0105,TR011025,When will testing be completed?,P018,Owen Thomas,0,,,forecast accuracy
+Q00727,M0105,TR011034,Is the customer impact already quantified?,P004,Jack Johnson,1,The team agreed that the existing source remains authoritative.,4.0,regulatory controls
+Q00728,M0106,TR011071,What is blocking the vendor feed?,P028,Luke Perez,0,,,API performance
+Q00729,M0106,TR011087,Is the customer impact already quantified?,P028,Luke Perez,0,,,forecast accuracy
+Q00730,M0106,TR011109,Why did the metric change this week?,P028,Luke Perez,1,The team agreed that the existing source remains authoritative.,8.0,forecast accuracy
+Q00731,M0106,TR011121,Has Compliance approved the control?,P008,Henry Patel,0,,,incident resolution
+Q00732,M0106,TR011125,What is blocking the vendor feed?,P005,James Davis,0,,,data quality
+Q00733,M0106,TR011138,What is blocking the vendor feed?,P008,Henry Patel,1,Finance will provide the final definition after validation.,3.0,data quality
+Q00734,M0106,TR011142,Can the release proceed without Finance approval?,P005,James Davis,0,,,model validation
+Q00735,M0106,TR011150,Which data source should be treated as authoritative?,P008,Henry Patel,1,The owner confirmed the answer in the project documentation.,10.0,forecast accuracy
+Q00736,M0106,TR011157,Who owns the final validation?,P001,Sofia Garcia,0,,,forecast accuracy
+Q00737,M0107,TR011169,Is the customer impact already quantified?,P019,Scarlett Brown,1,The issue affects a limited pilot group and not all customers.,4.0,sales pipeline
+Q00738,M0107,TR011184,Should we extend the experiment?,P035,Camila Perez,1,The owner confirmed the answer in the project documentation.,0.0,support backlog
+Q00739,M0107,TR011203,What is the approved revenue definition?,P035,Camila Perez,1,The team agreed that the existing source remains authoritative.,1.0,invoice reconciliation
+Q00740,M0107,TR011210,Has Compliance approved the control?,P050,Lily Brown,1,The issue affects a limited pilot group and not all customers.,3.0,invoice reconciliation
+Q00741,M0107,TR011233,Has Compliance approved the control?,P019,Scarlett Brown,1,Finance will provide the final definition after validation.,2.0,support backlog
+Q00742,M0107,TR011240,What is blocking the vendor feed?,P003,Wyatt Perez,1,The team agreed that the existing source remains authoritative.,9.0,sales pipeline
+Q00743,M0107,TR011246,Should we extend the experiment?,P035,Camila Perez,0,,,invoice reconciliation
+Q00744,M0108,TR011249,Has Compliance approved the control?,P046,Ethan Kim,0,,,API performance
+Q00745,M0108,TR011252,What is the approved revenue definition?,P038,Owen Patel,1,The team agreed that the existing source remains authoritative.,4.0,cloud migration
+Q00746,M0108,TR011257,Should we extend the experiment?,P006,David Brown,0,,,API performance
+Q00747,M0108,TR011297,When will testing be completed?,P034,Chloe White,0,,,marketing attribution
+Q00748,M0108,TR011326,Is the customer impact already quantified?,P046,Ethan Kim,0,,,marketing attribution
+Q00749,M0109,TR011374,What is blocking the vendor feed?,P012,Grace Martinez,1,Finance will provide the final definition after validation.,0.0,invoice reconciliation
+Q00750,M0109,TR011399,Is the customer impact already quantified?,P025,Sophia Brown,1,Finance will provide the final definition after validation.,10.0,access management
+Q00751,M0109,TR011410,Is the customer impact already quantified?,P006,David Brown,0,,,access management
+Q00752,M0109,TR011413,Can the release proceed without Finance approval?,P048,Avery Martin,1,The owner confirmed the answer in the project documentation.,6.0,vendor onboarding
+Q00753,M0110,TR011453,When will testing be completed?,P036,Aubrey Martinez,1,Finance will provide the final definition after validation.,6.0,API performance
+Q00754,M0110,TR011455,Why did the metric change this week?,P008,Henry Patel,1,The team agreed that the existing source remains authoritative.,1.0,API performance
+Q00755,M0110,TR011487,Has Compliance approved the control?,P036,Aubrey Martinez,0,,,release readiness
+Q00756,M0110,TR011492,Should we extend the experiment?,P008,Henry Patel,1,The issue affects a limited pilot group and not all customers.,5.0,revenue calculation
+Q00757,M0110,TR011510,Has Compliance approved the control?,P046,Ethan Kim,1,Finance will provide the final definition after validation.,1.0,API performance
+Q00758,M0110,TR011519,Should we extend the experiment?,P021,Lily Davis,1,The issue affects a limited pilot group and not all customers.,4.0,API performance
+Q00759,M0110,TR011521,Which data source should be treated as authoritative?,P024,Mia Anderson,1,The owner confirmed the answer in the project documentation.,8.0,revenue calculation
+Q00760,M0110,TR011549,Who owns the final validation?,P024,Mia Anderson,0,,,API performance
+Q00761,M0110,TR011552,How many customers are affected?,P046,Ethan Kim,0,,,release readiness
+Q00762,M0111,TR011585,Has Compliance approved the control?,P021,Lily Davis,0,,,cloud migration
+Q00763,M0111,TR011586,How many customers are affected?,P006,David Brown,1,The team agreed that the existing source remains authoritative.,0.0,data quality
+Q00764,M0111,TR011594,Should we extend the experiment?,P006,David Brown,0,,,access management
+Q00765,M0111,TR011595,Is the customer impact already quantified?,P021,Lily Davis,0,,,cloud migration
+Q00766,M0111,TR011601,Which data source should be treated as authoritative?,P019,Scarlett Brown,1,The issue affects a limited pilot group and not all customers.,4.0,sales pipeline
+Q00767,M0111,TR011620,Which data source should be treated as authoritative?,P027,Mason Martinez,1,The owner confirmed the answer in the project documentation.,8.0,sales pipeline
+Q00768,M0111,TR011640,Why did the metric change this week?,P021,Lily Davis,1,The owner confirmed the answer in the project documentation.,5.0,cloud migration
+Q00769,M0111,TR011665,Who owns the final validation?,P047,Sophia Perez,0,,,access management
+Q00770,M0112,TR011678,What is blocking the vendor feed?,P020,Ella Kim,1,The owner confirmed the answer in the project documentation.,8.0,data quality
+Q00771,M0112,TR011687,What is the approved revenue definition?,P050,Lily Brown,0,,,finance approval
+Q00772,M0112,TR011688,How will we measure success?,P002,Benjamin Davis,0,,,finance approval
+Q00773,M0112,TR011700,Is the customer impact already quantified?,P050,Lily Brown,1,The issue affects a limited pilot group and not all customers.,12.0,finance approval
+Q00774,M0112,TR011725,Has Compliance approved the control?,P020,Ella Kim,1,The team agreed that the existing source remains authoritative.,8.0,data quality
+Q00775,M0112,TR011744,When will testing be completed?,P018,Owen Thomas,0,,,finance approval
+Q00776,M0112,TR011748,Can the release proceed without Finance approval?,P018,Owen Thomas,1,The team agreed that the existing source remains authoritative.,7.0,finance approval
+Q00777,M0112,TR011756,Is the customer impact already quantified?,P008,Henry Patel,1,The owner confirmed the answer in the project documentation.,5.0,data quality
+Q00778,M0113,TR011779,Why did the metric change this week?,P003,Wyatt Perez,1,The owner confirmed the answer in the project documentation.,3.0,vendor onboarding
+Q00779,M0113,TR011814,Why did the metric change this week?,P047,Sophia Perez,1,The owner confirmed the answer in the project documentation.,12.0,vendor onboarding
+Q00780,M0113,TR011830,What is the approved revenue definition?,P029,Luke Thompson,0,,,forecast accuracy
+Q00781,M0113,TR011831,What is blocking the vendor feed?,P029,Luke Thompson,1,Finance will provide the final definition after validation.,10.0,invoice reconciliation
+Q00782,M0113,TR011839,Should we extend the experiment?,P047,Sophia Perez,1,The owner confirmed the answer in the project documentation.,1.0,regulatory controls
+Q00783,M0113,TR011867,Why did the metric change this week?,P047,Sophia Perez,1,The team agreed that the existing source remains authoritative.,1.0,invoice reconciliation
+Q00784,M0114,TR011874,What is the approved revenue definition?,P049,Camila Lee,1,The issue affects a limited pilot group and not all customers.,3.0,API performance
+Q00785,M0114,TR011877,Why did the metric change this week?,P009,Daniel Martinez,1,The team agreed that the existing source remains authoritative.,2.0,API performance
+Q00786,M0114,TR011883,Why did the metric change this week?,P049,Camila Lee,0,,,API performance
+Q00787,M0114,TR011890,Should we extend the experiment?,P025,Sophia Brown,1,The issue affects a limited pilot group and not all customers.,0.0,API performance
+Q00788,M0114,TR011938,What is blocking the vendor feed?,P025,Sophia Brown,1,The team agreed that the existing source remains authoritative.,12.0,API performance
+Q00789,M0114,TR011959,Which data source should be treated as authoritative?,P008,Henry Patel,1,Finance will provide the final definition after validation.,1.0,data quality
+Q00790,M0114,TR011971,When will testing be completed?,P031,Zoey Martin,1,The owner confirmed the answer in the project documentation.,2.0,data quality
+Q00791,M0114,TR011973,When will testing be completed?,P032,Lucas Chen,1,The team agreed that the existing source remains authoritative.,11.0,customer churn
+Q00792,M0114,TR011979,How many customers are affected?,P023,Luna Anderson,1,The team agreed that the existing source remains authoritative.,2.0,customer churn
+Q00793,M0114,TR011981,Why did the metric change this week?,P031,Zoey Martin,1,The issue affects a limited pilot group and not all customers.,9.0,API performance
+Q00794,M0115,TR012037,Should we extend the experiment?,P021,Lily Davis,1,The team agreed that the existing source remains authoritative.,4.0,forecast accuracy
+Q00795,M0115,TR012051,Has Compliance approved the control?,P019,Scarlett Brown,1,Finance will provide the final definition after validation.,2.0,customer churn
+Q00796,M0115,TR012056,Should we extend the experiment?,P015,Hannah Brown,0,,,customer churn
+Q00797,M0115,TR012072,How many customers are affected?,P019,Scarlett Brown,1,The team agreed that the existing source remains authoritative.,4.0,customer churn
+Q00798,M0115,TR012088,Which data source should be treated as authoritative?,P015,Hannah Brown,1,The team agreed that the existing source remains authoritative.,8.0,cloud migration
+Q00799,M0115,TR012098,How will we measure success?,P037,Lucas Wilson,1,The team agreed that the existing source remains authoritative.,0.0,cloud migration
+Q00800,M0116,TR012122,Has Compliance approved the control?,P009,Daniel Martinez,0,,,product adoption
+Q00801,M0116,TR012131,Should we extend the experiment?,P034,Chloe White,0,,,cloud migration
+Q00802,M0116,TR012135,Has Compliance approved the control?,P009,Daniel Martinez,1,Finance will provide the final definition after validation.,0.0,invoice reconciliation
+Q00803,M0116,TR012140,Should we extend the experiment?,P042,Aubrey Williams,1,The issue affects a limited pilot group and not all customers.,11.0,sales pipeline
+Q00804,M0116,TR012143,Who owns the final validation?,P042,Aubrey Williams,0,,,invoice reconciliation
+Q00805,M0116,TR012147,What is blocking the vendor feed?,P009,Daniel Martinez,1,The team agreed that the existing source remains authoritative.,5.0,cloud migration
+Q00806,M0116,TR012157,When will testing be completed?,P009,Daniel Martinez,0,,,sales pipeline
+Q00807,M0116,TR012162,Should we extend the experiment?,P050,Lily Brown,1,Finance will provide the final definition after validation.,2.0,product adoption
+Q00808,M0116,TR012168,Who owns the final validation?,P034,Chloe White,0,,,sales pipeline
+Q00809,M0116,TR012186,Why did the metric change this week?,P009,Daniel Martinez,1,The team agreed that the existing source remains authoritative.,7.0,access management
+Q00810,M0116,TR012191,When will testing be completed?,P009,Daniel Martinez,0,,,invoice reconciliation
+Q00811,M0116,TR012201,Why did the metric change this week?,P050,Lily Brown,1,The owner confirmed the answer in the project documentation.,4.0,pricing experiment
+Q00812,M0117,TR012241,What is the approved revenue definition?,P033,Wyatt Moore,1,Finance will provide the final definition after validation.,7.0,model validation
+Q00813,M0117,TR012247,How many customers are affected?,P035,Camila Perez,0,,,support backlog
+Q00814,M0117,TR012256,When will testing be completed?,P039,Zoey Williams,1,The team agreed that the existing source remains authoritative.,0.0,model validation
+Q00815,M0117,TR012275,Can the release proceed without Finance approval?,P032,Lucas Chen,1,Finance will provide the final definition after validation.,5.0,support backlog
+Q00816,M0117,TR012278,Who owns the final validation?,P023,Luna Anderson,1,Finance will provide the final definition after validation.,6.0,sales pipeline
+Q00817,M0117,TR012283,What is the approved revenue definition?,P032,Lucas Chen,0,,,sales pipeline
+Q00818,M0117,TR012290,Is the customer impact already quantified?,P039,Zoey Williams,1,The issue affects a limited pilot group and not all customers.,12.0,sales pipeline
+Q00819,M0117,TR012297,What is blocking the vendor feed?,P003,Wyatt Perez,1,The owner confirmed the answer in the project documentation.,7.0,support backlog
+Q00820,M0118,TR012316,What is blocking the vendor feed?,P038,Owen Patel,0,,,invoice reconciliation
+Q00821,M0118,TR012389,How many customers are affected?,P016,Mia Davis,1,The issue affects a limited pilot group and not all customers.,10.0,marketing attribution
+Q00822,M0118,TR012399,Why did the metric change this week?,P038,Owen Patel,0,,,cloud migration
+Q00823,M0118,TR012413,Has Compliance approved the control?,P005,James Davis,1,The team agreed that the existing source remains authoritative.,7.0,customer dashboard
+Q00824,M0118,TR012421,What is blocking the vendor feed?,P038,Owen Patel,1,The issue affects a limited pilot group and not all customers.,8.0,cloud migration
+Q00825,M0118,TR012424,Is the customer impact already quantified?,P038,Owen Patel,0,,,marketing attribution
+Q00826,M0119,TR012428,Has Compliance approved the control?,P015,Hannah Brown,1,The issue affects a limited pilot group and not all customers.,9.0,revenue calculation
+Q00827,M0119,TR012437,Should we extend the experiment?,P023,Luna Anderson,0,,,product adoption
+Q00828,M0119,TR012484,Why did the metric change this week?,P035,Camila Perez,0,,,data quality
+Q00829,M0119,TR012488,When will testing be completed?,P015,Hannah Brown,1,The owner confirmed the answer in the project documentation.,10.0,revenue calculation
+Q00830,M0119,TR012494,How will we measure success?,P023,Luna Anderson,1,Finance will provide the final definition after validation.,8.0,revenue calculation
+Q00831,M0119,TR012517,When will testing be completed?,P027,Mason Martinez,1,Finance will provide the final definition after validation.,4.0,revenue calculation
+Q00832,M0119,TR012534,Who owns the final validation?,P015,Hannah Brown,0,,,revenue calculation
+Q00833,M0120,TR012548,When will testing be completed?,P038,Owen Patel,1,Finance will provide the final definition after validation.,9.0,invoice reconciliation
+Q00834,M0120,TR012564,When will testing be completed?,P021,Lily Davis,1,The team agreed that the existing source remains authoritative.,4.0,model validation
+Q00835,M0120,TR012593,When will testing be completed?,P011,Chloe Garcia,1,The owner confirmed the answer in the project documentation.,7.0,model validation
+Q00836,M0120,TR012603,What is the approved revenue definition?,P038,Owen Patel,1,The issue affects a limited pilot group and not all customers.,8.0,cloud migration
+Q00837,M0120,TR012608,What is blocking the vendor feed?,P011,Chloe Garcia,1,The owner confirmed the answer in the project documentation.,4.0,product adoption
+Q00838,M0120,TR012613,Can the release proceed without Finance approval?,P011,Chloe Garcia,1,The issue affects a limited pilot group and not all customers.,3.0,revenue calculation
+Q00839,M0121,TR012663,What is blocking the vendor feed?,P003,Wyatt Perez,1,Finance will provide the final definition after validation.,3.0,data quality
+Q00840,M0121,TR012680,Can the release proceed without Finance approval?,P025,Sophia Brown,0,,,model validation
+Q00841,M0121,TR012688,Should we extend the experiment?,P003,Wyatt Perez,0,,,data quality
+Q00842,M0121,TR012694,How many customers are affected?,P001,Sofia Garcia,1,The issue affects a limited pilot group and not all customers.,0.0,pricing experiment
+Q00843,M0121,TR012699,Who owns the final validation?,P047,Sophia Perez,1,The issue affects a limited pilot group and not all customers.,0.0,model validation
+Q00844,M0121,TR012702,Can the release proceed without Finance approval?,P047,Sophia Perez,1,The team agreed that the existing source remains authoritative.,9.0,sales pipeline
+Q00845,M0121,TR012720,When will testing be completed?,P001,Sofia Garcia,0,,,pricing experiment
+Q00846,M0121,TR012734,Who owns the final validation?,P043,Ava White,1,The team agreed that the existing source remains authoritative.,6.0,sales pipeline
+Q00847,M0121,TR012745,When will testing be completed?,P003,Wyatt Perez,0,,,sales pipeline
+Q00848,M0122,TR012762,What is blocking the vendor feed?,P021,Lily Davis,0,,,data quality
+Q00849,M0122,TR012772,Who owns the final validation?,P046,Ethan Kim,1,Finance will provide the final definition after validation.,6.0,sales pipeline
+Q00850,M0122,TR012785,How will we measure success?,P021,Lily Davis,1,The owner confirmed the answer in the project documentation.,7.0,data quality
+Q00851,M0122,TR012797,Which data source should be treated as authoritative?,P046,Ethan Kim,1,Finance will provide the final definition after validation.,2.0,sales pipeline
+Q00852,M0122,TR012817,Should we extend the experiment?,P046,Ethan Kim,0,,,model validation
+Q00853,M0122,TR012821,Should we extend the experiment?,P028,Luke Perez,1,Finance will provide the final definition after validation.,9.0,sales pipeline
+Q00854,M0122,TR012824,How many customers are affected?,P035,Camila Perez,1,The owner confirmed the answer in the project documentation.,6.0,sales pipeline
+Q00855,M0122,TR012840,Why did the metric change this week?,P034,Chloe White,0,,,sales pipeline
+Q00856,M0122,TR012841,Who owns the final validation?,P037,Lucas Wilson,1,The team agreed that the existing source remains authoritative.,6.0,sales pipeline
+Q00857,M0122,TR012854,What is the approved revenue definition?,P028,Luke Perez,1,The team agreed that the existing source remains authoritative.,2.0,sales pipeline
+Q00858,M0122,TR012862,Is the customer impact already quantified?,P011,Chloe Garcia,0,,,data quality
+Q00859,M0123,TR012869,When will testing be completed?,P017,Luna Garcia,0,,,support backlog
+Q00860,M0123,TR012897,How will we measure success?,P018,Owen Thomas,1,The team agreed that the existing source remains authoritative.,8.0,incident resolution
+Q00861,M0123,TR012914,Has Compliance approved the control?,P027,Mason Martinez,1,The issue affects a limited pilot group and not all customers.,7.0,data quality
+Q00862,M0123,TR012935,Who owns the final validation?,P017,Luna Garcia,1,Finance will provide the final definition after validation.,1.0,vendor onboarding
+Q00863,M0123,TR012952,How will we measure success?,P011,Chloe Garcia,1,Finance will provide the final definition after validation.,0.0,data quality
+Q00864,M0124,TR012971,When will testing be completed?,P040,Sofia Wilson,1,The issue affects a limited pilot group and not all customers.,12.0,incident resolution
+Q00865,M0124,TR012973,Who owns the final validation?,P040,Sofia Wilson,1,The owner confirmed the answer in the project documentation.,9.0,customer dashboard
+Q00866,M0124,TR012997,Can the release proceed without Finance approval?,P030,Sebastian Thomas,0,,,vendor onboarding
+Q00867,M0124,TR013016,How will we measure success?,P026,Carter Martin,1,The issue affects a limited pilot group and not all customers.,7.0,regulatory controls
+Q00868,M0124,TR013041,How will we measure success?,P045,Benjamin Johnson,1,Finance will provide the final definition after validation.,9.0,API performance
+Q00869,M0125,TR013057,How will we measure success?,P006,David Brown,0,,,forecast accuracy
+Q00870,M0125,TR013073,Can the release proceed without Finance approval?,P039,Zoey Williams,0,,,incident resolution
+Q00871,M0125,TR013081,Who owns the final validation?,P041,Grace Brown,0,,,forecast accuracy
+Q00872,M0125,TR013100,Why did the metric change this week?,P006,David Brown,1,The issue affects a limited pilot group and not all customers.,11.0,incident resolution
+Q00873,M0125,TR013104,Should we extend the experiment?,P006,David Brown,0,,,incident resolution
+Q00874,M0125,TR013107,When will testing be completed?,P028,Luke Perez,0,,,incident resolution
+Q00875,M0125,TR013108,Can the release proceed without Finance approval?,P045,Benjamin Johnson,1,Finance will provide the final definition after validation.,3.0,incident resolution
+Q00876,M0125,TR013135,How will we measure success?,P045,Benjamin Johnson,1,Finance will provide the final definition after validation.,0.0,incident resolution
+Q00877,M0125,TR013148,Which data source should be treated as authoritative?,P041,Grace Brown,0,,,forecast accuracy
+Q00878,M0126,TR013163,Has Compliance approved the control?,P022,Chloe Martinez,1,Finance will provide the final definition after validation.,11.0,sales pipeline
+Q00879,M0126,TR013188,What is blocking the vendor feed?,P019,Scarlett Brown,1,The owner confirmed the answer in the project documentation.,12.0,incident resolution
+Q00880,M0126,TR013192,How many customers are affected?,P038,Owen Patel,1,Finance will provide the final definition after validation.,6.0,incident resolution
+Q00881,M0126,TR013198,Is the customer impact already quantified?,P038,Owen Patel,1,The owner confirmed the answer in the project documentation.,5.0,access management
+Q00882,M0126,TR013212,What is blocking the vendor feed?,P022,Chloe Martinez,1,The issue affects a limited pilot group and not all customers.,8.0,access management
+Q00883,M0126,TR013220,Why did the metric change this week?,P038,Owen Patel,1,The team agreed that the existing source remains authoritative.,7.0,incident resolution
+Q00884,M0126,TR013224,Should we extend the experiment?,P008,Henry Patel,1,The team agreed that the existing source remains authoritative.,1.0,sales pipeline
+Q00885,M0127,TR013246,What is blocking the vendor feed?,P011,Chloe Garcia,0,,,regulatory controls
+Q00886,M0127,TR013249,How many customers are affected?,P029,Luke Thompson,0,,,access management
+Q00887,M0127,TR013253,Has Compliance approved the control?,P043,Ava White,0,,,sales pipeline
+Q00888,M0127,TR013264,Why did the metric change this week?,P029,Luke Thompson,1,The team agreed that the existing source remains authoritative.,12.0,sales pipeline
+Q00889,M0127,TR013312,What is blocking the vendor feed?,P002,Benjamin Davis,1,The issue affects a limited pilot group and not all customers.,9.0,access management
+Q00890,M0127,TR013319,When will testing be completed?,P029,Luke Thompson,1,The owner confirmed the answer in the project documentation.,8.0,regulatory controls
+Q00891,M0128,TR013346,Who owns the final validation?,P041,Grace Brown,0,,,model validation
+Q00892,M0128,TR013359,Who owns the final validation?,P005,James Davis,0,,,support backlog
+Q00893,M0128,TR013360,What is the approved revenue definition?,P041,Grace Brown,1,The team agreed that the existing source remains authoritative.,1.0,sales pipeline
+Q00894,M0128,TR013362,Which data source should be treated as authoritative?,P005,James Davis,0,,,sales pipeline
+Q00895,M0128,TR013391,Why did the metric change this week?,P046,Ethan Kim,1,The team agreed that the existing source remains authoritative.,1.0,sales pipeline
+Q00896,M0128,TR013402,Is the customer impact already quantified?,P041,Grace Brown,1,The team agreed that the existing source remains authoritative.,1.0,regulatory controls
+Q00897,M0128,TR013415,Has Compliance approved the control?,P014,David Wilson,0,,,sales pipeline
+Q00898,M0128,TR013418,Is the customer impact already quantified?,P020,Ella Kim,1,The team agreed that the existing source remains authoritative.,10.0,cloud migration
+Q00899,M0128,TR013421,Has Compliance approved the control?,P020,Ella Kim,0,,,sales pipeline
+Q00900,M0129,TR013436,Which data source should be treated as authoritative?,P010,Aubrey Anderson,0,,,support backlog
+Q00901,M0129,TR013442,When will testing be completed?,P021,Lily Davis,1,The team agreed that the existing source remains authoritative.,4.0,support backlog
+Q00902,M0129,TR013445,How many customers are affected?,P021,Lily Davis,0,,,sales pipeline
+Q00903,M0129,TR013453,How will we measure success?,P010,Aubrey Anderson,0,,,release readiness
+Q00904,M0129,TR013464,Why did the metric change this week?,P021,Lily Davis,1,Finance will provide the final definition after validation.,10.0,invoice reconciliation
+Q00905,M0129,TR013469,What is blocking the vendor feed?,P021,Lily Davis,1,The team agreed that the existing source remains authoritative.,2.0,support backlog
+Q00906,M0129,TR013476,Should we extend the experiment?,P037,Lucas Wilson,1,Finance will provide the final definition after validation.,2.0,sales pipeline
+Q00907,M0129,TR013483,Which data source should be treated as authoritative?,P029,Luke Thompson,1,The issue affects a limited pilot group and not all customers.,6.0,support backlog
+Q00908,M0129,TR013508,How many customers are affected?,P010,Aubrey Anderson,1,Finance will provide the final definition after validation.,9.0,invoice reconciliation
+Q00909,M0129,TR013512,How many customers are affected?,P029,Luke Thompson,1,The owner confirmed the answer in the project documentation.,12.0,sales pipeline
+Q00910,M0129,TR013537,Is the customer impact already quantified?,P021,Lily Davis,0,,,sales pipeline
+Q00911,M0130,TR013562,How will we measure success?,P044,Noah Garcia,1,Finance will provide the final definition after validation.,1.0,regulatory controls
+Q00912,M0130,TR013565,What is blocking the vendor feed?,P032,Lucas Chen,1,Finance will provide the final definition after validation.,0.0,invoice reconciliation
+Q00913,M0130,TR013614,Has Compliance approved the control?,P040,Sofia Wilson,1,Finance will provide the final definition after validation.,6.0,regulatory controls
+Q00914,M0130,TR013649,Who owns the final validation?,P044,Noah Garcia,0,,,regulatory controls
+Q00915,M0130,TR013655,Is the customer impact already quantified?,P014,David Wilson,0,,,revenue calculation
+Q00916,M0130,TR013660,How will we measure success?,P008,Henry Patel,1,The team agreed that the existing source remains authoritative.,10.0,regulatory controls
+Q00917,M0131,TR013692,What is the approved revenue definition?,P027,Mason Martinez,1,The team agreed that the existing source remains authoritative.,10.0,release readiness
+Q00918,M0131,TR013716,Can the release proceed without Finance approval?,P019,Scarlett Brown,0,,,data quality
+Q00919,M0131,TR013731,What is the approved revenue definition?,P021,Lily Davis,1,The team agreed that the existing source remains authoritative.,9.0,data quality
+Q00920,M0131,TR013754,Is the customer impact already quantified?,P020,Ella Kim,0,,,vendor onboarding
+Q00921,M0131,TR013755,When will testing be completed?,P003,Wyatt Perez,0,,,revenue calculation
+Q00922,M0132,TR013770,Should we extend the experiment?,P042,Aubrey Williams,1,The owner confirmed the answer in the project documentation.,3.0,finance approval
+Q00923,M0132,TR013774,Can the release proceed without Finance approval?,P042,Aubrey Williams,1,The issue affects a limited pilot group and not all customers.,8.0,finance approval
+Q00924,M0132,TR013797,How many customers are affected?,P026,Carter Martin,1,The team agreed that the existing source remains authoritative.,1.0,regulatory controls
+Q00925,M0132,TR013829,Who owns the final validation?,P010,Aubrey Anderson,1,Finance will provide the final definition after validation.,7.0,regulatory controls
+Q00926,M0132,TR013857,When will testing be completed?,P042,Aubrey Williams,0,,,regulatory controls
+Q00927,M0133,TR013865,What is the approved revenue definition?,P005,James Davis,0,,,cloud migration
+Q00928,M0133,TR013869,Who owns the final validation?,P025,Sophia Brown,1,The issue affects a limited pilot group and not all customers.,4.0,data quality
+Q00929,M0133,TR013887,How will we measure success?,P028,Luke Perez,1,Finance will provide the final definition after validation.,5.0,marketing attribution
+Q00930,M0133,TR013898,Should we extend the experiment?,P005,James Davis,1,Finance will provide the final definition after validation.,0.0,data quality
+Q00931,M0133,TR013921,How many customers are affected?,P029,Luke Thompson,1,The team agreed that the existing source remains authoritative.,1.0,data quality
+Q00932,M0133,TR013941,Why did the metric change this week?,P006,David Brown,1,Finance will provide the final definition after validation.,9.0,marketing attribution
+Q00933,M0133,TR013943,Should we extend the experiment?,P025,Sophia Brown,0,,,cloud migration
+Q00934,M0133,TR013949,Has Compliance approved the control?,P006,David Brown,1,Finance will provide the final definition after validation.,10.0,pricing experiment
+Q00935,M0134,TR013992,How many customers are affected?,P020,Ella Kim,0,,,revenue calculation
+Q00936,M0134,TR014009,How will we measure success?,P006,David Brown,1,The team agreed that the existing source remains authoritative.,8.0,incident resolution
+Q00937,M0134,TR014044,How many customers are affected?,P024,Mia Anderson,0,,,incident resolution
+Q00938,M0134,TR014068,Is the customer impact already quantified?,P016,Mia Davis,0,,,revenue calculation
+Q00939,M0134,TR014072,Who owns the final validation?,P016,Mia Davis,0,,,customer churn
+Q00940,M0135,TR014139,Why did the metric change this week?,P041,Grace Brown,0,,,forecast accuracy
+Q00941,M0135,TR014145,Why did the metric change this week?,P041,Grace Brown,1,Finance will provide the final definition after validation.,10.0,support backlog
+Q00942,M0135,TR014149,Who owns the final validation?,P025,Sophia Brown,1,The owner confirmed the answer in the project documentation.,10.0,forecast accuracy
+Q00943,M0136,TR014181,Can the release proceed without Finance approval?,P017,Luna Garcia,1,The team agreed that the existing source remains authoritative.,4.0,access management
+Q00944,M0136,TR014194,What is blocking the vendor feed?,P021,Lily Davis,0,,,invoice reconciliation
+Q00945,M0136,TR014200,Which data source should be treated as authoritative?,P023,Luna Anderson,1,The issue affects a limited pilot group and not all customers.,6.0,forecast accuracy
+Q00946,M0136,TR014208,How many customers are affected?,P017,Luna Garcia,0,,,access management
+Q00947,M0136,TR014210,Is the customer impact already quantified?,P018,Owen Thomas,0,,,access management
+Q00948,M0137,TR014314,Why did the metric change this week?,P026,Carter Martin,1,The owner confirmed the answer in the project documentation.,10.0,vendor onboarding
+Q00949,M0137,TR014322,Has Compliance approved the control?,P005,James Davis,1,The owner confirmed the answer in the project documentation.,8.0,API performance
+Q00950,M0137,TR014345,Should we extend the experiment?,P039,Zoey Williams,0,,,pricing experiment
+Q00951,M0137,TR014374,How will we measure success?,P045,Benjamin Johnson,1,The team agreed that the existing source remains authoritative.,2.0,product adoption
+Q00952,M0138,TR014399,How many customers are affected?,P025,Sophia Brown,1,The owner confirmed the answer in the project documentation.,9.0,cloud migration
+Q00953,M0138,TR014420,Which data source should be treated as authoritative?,P025,Sophia Brown,1,Finance will provide the final definition after validation.,10.0,cloud migration
+Q00954,M0138,TR014429,What is the approved revenue definition?,P032,Lucas Chen,1,The issue affects a limited pilot group and not all customers.,3.0,access management
+Q00955,M0138,TR014454,How will we measure success?,P034,Chloe White,1,The owner confirmed the answer in the project documentation.,10.0,cloud migration
+Q00956,M0138,TR014465,What is the approved revenue definition?,P030,Sebastian Thomas,1,The team agreed that the existing source remains authoritative.,0.0,access management
+Q00957,M0138,TR014467,Can the release proceed without Finance approval?,P008,Henry Patel,1,The issue affects a limited pilot group and not all customers.,12.0,access management
+Q00958,M0138,TR014486,What is blocking the vendor feed?,P025,Sophia Brown,1,The team agreed that the existing source remains authoritative.,0.0,revenue calculation
+Q00959,M0138,TR014497,How will we measure success?,P020,Ella Kim,1,The issue affects a limited pilot group and not all customers.,2.0,revenue calculation
+Q00960,M0139,TR014525,Is the customer impact already quantified?,P048,Avery Martin,1,Finance will provide the final definition after validation.,11.0,sales pipeline
+Q00961,M0139,TR014530,Which data source should be treated as authoritative?,P023,Luna Anderson,0,,,cloud migration
+Q00962,M0139,TR014536,Has Compliance approved the control?,P037,Lucas Wilson,1,Finance will provide the final definition after validation.,4.0,invoice reconciliation
+Q00963,M0139,TR014580,What is the approved revenue definition?,P037,Lucas Wilson,0,,,invoice reconciliation
+Q00964,M0139,TR014592,What is blocking the vendor feed?,P040,Sofia Wilson,1,The owner confirmed the answer in the project documentation.,5.0,sales pipeline
+Q00965,M0139,TR014595,What is the approved revenue definition?,P048,Avery Martin,0,,,support backlog
+Q00966,M0140,TR014622,Who owns the final validation?,P005,James Davis,0,,,marketing attribution
+Q00967,M0140,TR014671,How will we measure success?,P005,James Davis,1,The issue affects a limited pilot group and not all customers.,11.0,marketing attribution
+Q00968,M0140,TR014678,What is blocking the vendor feed?,P026,Carter Martin,1,The owner confirmed the answer in the project documentation.,3.0,regulatory controls
+Q00969,M0140,TR014682,What is blocking the vendor feed?,P038,Owen Patel,0,,,incident resolution
+Q00970,M0140,TR014686,Can the release proceed without Finance approval?,P030,Sebastian Thomas,0,,,incident resolution
+Q00971,M0140,TR014700,Which data source should be treated as authoritative?,P005,James Davis,1,The issue affects a limited pilot group and not all customers.,12.0,revenue calculation
+Q00972,M0140,TR014704,How many customers are affected?,P046,Ethan Kim,1,The team agreed that the existing source remains authoritative.,8.0,revenue calculation
+Q00973,M0141,TR014718,What is the approved revenue definition?,P018,Owen Thomas,0,,,API performance
+Q00974,M0141,TR014719,What is blocking the vendor feed?,P017,Luna Garcia,1,The issue affects a limited pilot group and not all customers.,10.0,API performance
+Q00975,M0141,TR014782,Has Compliance approved the control?,P010,Aubrey Anderson,1,Finance will provide the final definition after validation.,4.0,invoice reconciliation
+Q00976,M0141,TR014808,Why did the metric change this week?,P047,Sophia Perez,1,The owner confirmed the answer in the project documentation.,10.0,invoice reconciliation
+Q00977,M0141,TR014815,Why did the metric change this week?,P010,Aubrey Anderson,1,The team agreed that the existing source remains authoritative.,8.0,invoice reconciliation
+Q00978,M0142,TR014830,What is blocking the vendor feed?,P024,Mia Anderson,1,Finance will provide the final definition after validation.,1.0,access management
+Q00979,M0142,TR014850,Should we extend the experiment?,P045,Benjamin Johnson,0,,,finance approval
+Q00980,M0142,TR014870,What is blocking the vendor feed?,P044,Noah Garcia,1,The owner confirmed the answer in the project documentation.,5.0,access management
+Q00981,M0142,TR014895,Has Compliance approved the control?,P045,Benjamin Johnson,1,The issue affects a limited pilot group and not all customers.,0.0,customer dashboard
+Q00982,M0143,TR014916,Is the customer impact already quantified?,P043,Ava White,1,The issue affects a limited pilot group and not all customers.,11.0,customer dashboard
+Q00983,M0143,TR014963,Which data source should be treated as authoritative?,P017,Luna Garcia,1,The owner confirmed the answer in the project documentation.,6.0,forecast accuracy
+Q00984,M0143,TR014970,Should we extend the experiment?,P014,David Wilson,1,The issue affects a limited pilot group and not all customers.,5.0,data quality
+Q00985,M0143,TR014973,Can the release proceed without Finance approval?,P043,Ava White,1,The owner confirmed the answer in the project documentation.,2.0,data quality
+Q00986,M0143,TR014978,Who owns the final validation?,P027,Mason Martinez,1,The owner confirmed the answer in the project documentation.,5.0,product adoption
+Q00987,M0143,TR014986,Which data source should be treated as authoritative?,P027,Mason Martinez,0,,,revenue calculation
+Q00988,M0143,TR014997,What is the approved revenue definition?,P017,Luna Garcia,1,Finance will provide the final definition after validation.,4.0,product adoption
+Q00989,M0144,TR015021,Has Compliance approved the control?,P017,Luna Garcia,0,,,access management
+Q00990,M0144,TR015024,Has Compliance approved the control?,P013,Lily Garcia,1,The issue affects a limited pilot group and not all customers.,6.0,release readiness
+Q00991,M0144,TR015028,Is the customer impact already quantified?,P006,David Brown,0,,,release readiness
+Q00992,M0144,TR015037,Who owns the final validation?,P031,Zoey Martin,1,The owner confirmed the answer in the project documentation.,11.0,marketing attribution
+Q00993,M0144,TR015077,Can the release proceed without Finance approval?,P029,Luke Thompson,1,Finance will provide the final definition after validation.,11.0,release readiness
+Q00994,M0144,TR015092,How will we measure success?,P021,Lily Davis,0,,,release readiness
+Q00995,M0144,TR015094,What is the approved revenue definition?,P029,Luke Thompson,1,Finance will provide the final definition after validation.,12.0,marketing attribution
+Q00996,M0145,TR015101,How many customers are affected?,P049,Camila Lee,1,The issue affects a limited pilot group and not all customers.,1.0,pricing experiment
+Q00997,M0145,TR015109,How many customers are affected?,P049,Camila Lee,1,The team agreed that the existing source remains authoritative.,9.0,customer dashboard
+Q00998,M0145,TR015133,Should we extend the experiment?,P049,Camila Lee,1,The owner confirmed the answer in the project documentation.,2.0,invoice reconciliation
+Q00999,M0145,TR015162,What is blocking the vendor feed?,P042,Aubrey Williams,1,The issue affects a limited pilot group and not all customers.,12.0,forecast accuracy
+Q01000,M0145,TR015177,How will we measure success?,P037,Lucas Wilson,1,Finance will provide the final definition after validation.,1.0,pricing experiment
+Q01001,M0146,TR015210,Has Compliance approved the control?,P026,Carter Martin,1,Finance will provide the final definition after validation.,2.0,revenue calculation
+Q01002,M0146,TR015226,What is blocking the vendor feed?,P008,Henry Patel,1,The owner confirmed the answer in the project documentation.,7.0,product adoption
+Q01003,M0146,TR015240,Why did the metric change this week?,P004,Jack Johnson,0,,,API performance
+Q01004,M0146,TR015241,Why did the metric change this week?,P032,Lucas Chen,0,,,API performance
+Q01005,M0146,TR015274,What is the approved revenue definition?,P021,Lily Davis,1,Finance will provide the final definition after validation.,9.0,revenue calculation
+Q01006,M0146,TR015281,Can the release proceed without Finance approval?,P021,Lily Davis,1,The owner confirmed the answer in the project documentation.,12.0,API performance
+Q01007,M0147,TR015307,What is the approved revenue definition?,P042,Aubrey Williams,0,,,forecast accuracy
+Q01008,M0147,TR015314,What is the approved revenue definition?,P042,Aubrey Williams,1,The team agreed that the existing source remains authoritative.,1.0,marketing attribution
+Q01009,M0147,TR015328,What is blocking the vendor feed?,P022,Chloe Martinez,0,,,marketing attribution
+Q01010,M0147,TR015336,Has Compliance approved the control?,P019,Scarlett Brown,0,,,vendor onboarding
+Q01011,M0147,TR015368,Should we extend the experiment?,P042,Aubrey Williams,0,,,regulatory controls
+Q01012,M0147,TR015372,When will testing be completed?,P019,Scarlett Brown,1,The issue affects a limited pilot group and not all customers.,3.0,regulatory controls
+Q01013,M0147,TR015376,Has Compliance approved the control?,P022,Chloe Martinez,0,,,forecast accuracy
+Q01014,M0147,TR015393,Can the release proceed without Finance approval?,P019,Scarlett Brown,0,,,forecast accuracy
+Q01015,M0148,TR015411,Has Compliance approved the control?,P008,Henry Patel,1,Finance will provide the final definition after validation.,12.0,forecast accuracy
+Q01016,M0148,TR015431,Can the release proceed without Finance approval?,P020,Ella Kim,0,,,customer churn
+Q01017,M0148,TR015451,Which data source should be treated as authoritative?,P046,Ethan Kim,0,,,customer dashboard
+Q01018,M0148,TR015497,Why did the metric change this week?,P020,Ella Kim,1,The owner confirmed the answer in the project documentation.,0.0,forecast accuracy
+Q01019,M0149,TR015525,How many customers are affected?,P009,Daniel Martinez,1,The owner confirmed the answer in the project documentation.,0.0,invoice reconciliation
+Q01020,M0149,TR015533,Who owns the final validation?,P037,Lucas Wilson,0,,,marketing attribution
+Q01021,M0149,TR015560,How many customers are affected?,P011,Chloe Garcia,1,The issue affects a limited pilot group and not all customers.,10.0,marketing attribution
+Q01022,M0149,TR015581,What is blocking the vendor feed?,P009,Daniel Martinez,0,,,vendor onboarding
+Q01023,M0149,TR015586,How many customers are affected?,P031,Zoey Martin,0,,,data quality
+Q01024,M0149,TR015589,Is the customer impact already quantified?,P025,Sophia Brown,0,,,data quality
+Q01025,M0149,TR015593,Is the customer impact already quantified?,P039,Zoey Williams,0,,,marketing attribution
+Q01026,M0149,TR015604,Is the customer impact already quantified?,P025,Sophia Brown,1,The issue affects a limited pilot group and not all customers.,3.0,marketing attribution
+Q01027,M0150,TR015639,Should we extend the experiment?,P022,Chloe Martinez,1,The team agreed that the existing source remains authoritative.,2.0,finance approval
+Q01028,M0150,TR015642,Has Compliance approved the control?,P028,Luke Perez,0,,,revenue calculation
+Q01029,M0150,TR015648,Has Compliance approved the control?,P042,Aubrey Williams,0,,,finance approval
+Q01030,M0150,TR015659,Which data source should be treated as authoritative?,P046,Ethan Kim,0,,,support backlog
+Q01031,M0150,TR015666,What is blocking the vendor feed?,P042,Aubrey Williams,1,The issue affects a limited pilot group and not all customers.,8.0,invoice reconciliation
+Q01032,M0150,TR015685,What is the approved revenue definition?,P013,Lily Garcia,1,The owner confirmed the answer in the project documentation.,11.0,invoice reconciliation
+Q01033,M0150,TR015692,Has Compliance approved the control?,P032,Lucas Chen,1,Finance will provide the final definition after validation.,8.0,revenue calculation
+Q01034,M0150,TR015694,Which data source should be treated as authoritative?,P046,Ethan Kim,0,,,invoice reconciliation
+Q01035,M0150,TR015700,Should we extend the experiment?,P048,Avery Martin,1,The team agreed that the existing source remains authoritative.,10.0,revenue calculation
+Q01036,M0150,TR015710,Which data source should be treated as authoritative?,P046,Ethan Kim,0,,,support backlog
+Q01037,M0150,TR015716,How will we measure success?,P001,Sofia Garcia,1,The owner confirmed the answer in the project documentation.,12.0,invoice reconciliation

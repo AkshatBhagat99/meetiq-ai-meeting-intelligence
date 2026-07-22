@@ -1,0 +1,1059 @@
+decision_id,meeting_id,source_transcript_id,decision_text,decision_maker_id,decision_maker_name,decision_date,project_id,status,produced_action_flag,decision_turnaround_days
+D00001,M0001,TR000018,use the standardized revenue definition,P006,David Brown,2026-01-05,PRJ008,Active,1,8
+D00002,M0001,TR000024,use weekly rather than monthly reporting,P019,Scarlett Brown,2026-01-05,PRJ008,Active,0,7
+D00003,M0001,TR000035,proceed with the phased rollout,P020,Ella Kim,2026-01-05,PRJ008,Active,0,2
+D00004,M0001,TR000040,escalate critical controls within 24 hours,P041,Grace Brown,2026-01-05,PRJ008,Pending Approval,1,15
+D00005,M0001,TR000041,replace the legacy data source,P020,Ella Kim,2026-01-05,PRJ008,Active,1,14
+D00006,M0001,TR000048,proceed with the phased rollout,P028,Luke Perez,2026-01-05,PRJ008,Active,0,18
+D00007,M0001,TR000058,adopt the proposed API contract,P020,Ella Kim,2026-01-05,PRJ008,Active,1,11
+D00008,M0001,TR000095,use the standardized revenue definition,P028,Luke Perez,2026-01-05,PRJ008,Reversed,1,1
+D00009,M0002,TR000108,remove duplicate approval steps,P020,Ella Kim,2026-01-06,PRJ015,Active,1,15
+D00010,M0002,TR000122,replace the legacy data source,P039,Zoey Williams,2026-01-06,PRJ015,Pending Approval,1,10
+D00011,M0002,TR000132,adopt the proposed API contract,P044,Noah Garcia,2026-01-06,PRJ015,Pending Approval,1,11
+D00012,M0002,TR000171,prioritize the customer-impacting defects,P039,Zoey Williams,2026-01-06,PRJ015,Active,1,13
+D00013,M0002,TR000198,replace the legacy data source,P002,Benjamin Davis,2026-01-06,PRJ015,Active,1,16
+D00014,M0003,TR000223,prioritize the customer-impacting defects,P033,Wyatt Moore,2026-01-07,PRJ002,Active,1,17
+D00015,M0003,TR000225,escalate critical controls within 24 hours,P021,Lily Davis,2026-01-07,PRJ002,Active,1,9
+D00016,M0003,TR000229,escalate critical controls within 24 hours,P045,Benjamin Johnson,2026-01-07,PRJ002,Active,1,7
+D00017,M0003,TR000230,replace the legacy data source,P045,Benjamin Johnson,2026-01-07,PRJ002,Active,1,4
+D00018,M0003,TR000241,adopt the proposed API contract,P019,Scarlett Brown,2026-01-07,PRJ002,Active,1,15
+D00019,M0003,TR000303,delay the release until testing is complete,P009,Daniel Martinez,2026-01-07,PRJ002,Active,1,8
+D00020,M0003,TR000315,delay the release until testing is complete,P045,Benjamin Johnson,2026-01-07,PRJ002,Active,1,4
+D00021,M0003,TR000318,remove duplicate approval steps,P007,Layla Davis,2026-01-07,PRJ002,Active,0,3
+D00022,M0003,TR000322,remove duplicate approval steps,P009,Daniel Martinez,2026-01-07,PRJ002,Active,0,3
+D00023,M0004,TR000363,keep the existing pricing model for this quarter,P030,Sebastian Thomas,2026-01-08,PRJ009,Pending Approval,1,4
+D00024,M0004,TR000368,use the standardized revenue definition,P030,Sebastian Thomas,2026-01-08,PRJ009,Active,0,17
+D00025,M0004,TR000392,run the experiment for two additional weeks,P011,Chloe Garcia,2026-01-08,PRJ009,Active,1,12
+D00026,M0004,TR000417,adopt the proposed API contract,P014,David Wilson,2026-01-08,PRJ009,Active,1,1
+D00027,M0005,TR000451,prioritize the customer-impacting defects,P024,Mia Anderson,2026-01-10,PRJ016,Active,0,10
+D00028,M0005,TR000479,use weekly rather than monthly reporting,P024,Mia Anderson,2026-01-10,PRJ016,Pending Approval,1,2
+D00029,M0005,TR000491,replace the legacy data source,P009,Daniel Martinez,2026-01-10,PRJ016,Active,1,3
+D00030,M0005,TR000512,remove duplicate approval steps,P024,Mia Anderson,2026-01-10,PRJ016,Active,1,4
+D00031,M0005,TR000513,proceed with the phased rollout,P016,Mia Davis,2026-01-10,PRJ016,Pending Approval,1,7
+D00032,M0005,TR000515,adopt the proposed API contract,P017,Luna Garcia,2026-01-10,PRJ016,Pending Approval,1,6
+D00033,M0005,TR000518,proceed with the phased rollout,P010,Aubrey Anderson,2026-01-10,PRJ016,Active,1,5
+D00034,M0005,TR000537,use the standardized revenue definition,P009,Daniel Martinez,2026-01-10,PRJ016,Reversed,1,5
+D00035,M0006,TR000552,use weekly rather than monthly reporting,P035,Camila Perez,2026-01-11,PRJ003,Active,1,15
+D00036,M0006,TR000557,assign Finance as the approval owner,P024,Mia Anderson,2026-01-11,PRJ003,Active,1,1
+D00037,M0006,TR000575,use the standardized revenue definition,P016,Mia Davis,2026-01-11,PRJ003,Active,0,1
+D00038,M0006,TR000586,delay the release until testing is complete,P040,Sofia Wilson,2026-01-11,PRJ003,Active,1,10
+D00039,M0006,TR000601,proceed with the phased rollout,P040,Sofia Wilson,2026-01-11,PRJ003,Active,0,14
+D00040,M0006,TR000603,proceed with the phased rollout,P011,Chloe Garcia,2026-01-11,PRJ003,Active,1,2
+D00041,M0006,TR000604,remove duplicate approval steps,P011,Chloe Garcia,2026-01-11,PRJ003,Active,1,18
+D00042,M0006,TR000617,keep the existing pricing model for this quarter,P024,Mia Anderson,2026-01-11,PRJ003,Active,1,6
+D00043,M0006,TR000618,use the standardized revenue definition,P016,Mia Davis,2026-01-11,PRJ003,Active,1,5
+D00044,M0006,TR000630,keep the existing pricing model for this quarter,P035,Camila Perez,2026-01-11,PRJ003,Active,1,15
+D00045,M0006,TR000647,adopt the proposed API contract,P033,Wyatt Moore,2026-01-11,PRJ003,Active,0,7
+D00046,M0007,TR000666,proceed with the phased rollout,P030,Sebastian Thomas,2026-01-12,PRJ010,Active,0,16
+D00047,M0007,TR000682,use the standardized revenue definition,P030,Sebastian Thomas,2026-01-12,PRJ010,Active,0,10
+D00048,M0007,TR000691,remove duplicate approval steps,P040,Sofia Wilson,2026-01-12,PRJ010,Active,1,8
+D00049,M0007,TR000696,use the standardized revenue definition,P030,Sebastian Thomas,2026-01-12,PRJ010,Pending Approval,1,12
+D00050,M0007,TR000708,adopt the proposed API contract,P035,Camila Perez,2026-01-12,PRJ010,Active,1,14
+D00051,M0007,TR000724,run the experiment for two additional weeks,P040,Sofia Wilson,2026-01-12,PRJ010,Active,1,7
+D00052,M0008,TR000824,replace the legacy data source,P022,Chloe Martinez,2026-01-13,PRJ017,Active,1,3
+D00053,M0008,TR000841,assign Finance as the approval owner,P038,Owen Patel,2026-01-13,PRJ017,Active,1,17
+D00054,M0008,TR000850,adopt the proposed API contract,P002,Benjamin Davis,2026-01-13,PRJ017,Active,1,16
+D00055,M0008,TR000853,replace the legacy data source,P022,Chloe Martinez,2026-01-13,PRJ017,Active,1,16
+D00056,M0009,TR000880,remove duplicate approval steps,P002,Benjamin Davis,2026-01-15,PRJ004,Active,1,17
+D00057,M0009,TR000884,keep the existing pricing model for this quarter,P043,Ava White,2026-01-15,PRJ004,Active,1,18
+D00058,M0009,TR000885,assign Finance as the approval owner,P021,Lily Davis,2026-01-15,PRJ004,Active,1,3
+D00059,M0009,TR000961,escalate critical controls within 24 hours,P046,Ethan Kim,2026-01-15,PRJ004,Active,1,3
+D00060,M0009,TR000976,use weekly rather than monthly reporting,P043,Ava White,2026-01-15,PRJ004,Active,1,15
+D00061,M0010,TR000998,delay the release until testing is complete,P024,Mia Anderson,2026-01-16,PRJ011,Active,1,9
+D00062,M0010,TR001006,run the experiment for two additional weeks,P045,Benjamin Johnson,2026-01-16,PRJ011,Active,1,6
+D00063,M0010,TR001014,delay the release until testing is complete,P008,Henry Patel,2026-01-16,PRJ011,Active,0,13
+D00064,M0010,TR001021,remove duplicate approval steps,P045,Benjamin Johnson,2026-01-16,PRJ011,Active,1,7
+D00065,M0010,TR001023,use weekly rather than monthly reporting,P008,Henry Patel,2026-01-16,PRJ011,Active,0,8
+D00066,M0010,TR001059,remove duplicate approval steps,P011,Chloe Garcia,2026-01-16,PRJ011,Active,1,2
+D00067,M0010,TR001061,proceed with the phased rollout,P008,Henry Patel,2026-01-16,PRJ011,Active,1,4
+D00068,M0010,TR001062,keep the existing pricing model for this quarter,P015,Hannah Brown,2026-01-16,PRJ011,Pending Approval,1,11
+D00069,M0010,TR001080,escalate critical controls within 24 hours,P024,Mia Anderson,2026-01-16,PRJ011,Active,1,4
+D00070,M0011,TR001100,use the standardized revenue definition,P019,Scarlett Brown,2026-01-17,PRJ018,Active,1,6
+D00071,M0011,TR001122,assign Finance as the approval owner,P023,Luna Anderson,2026-01-17,PRJ018,Active,1,18
+D00072,M0011,TR001125,delay the release until testing is complete,P023,Luna Anderson,2026-01-17,PRJ018,Active,0,15
+D00073,M0011,TR001137,prioritize the customer-impacting defects,P015,Hannah Brown,2026-01-17,PRJ018,Active,1,13
+D00074,M0011,TR001144,adopt the proposed API contract,P004,Jack Johnson,2026-01-17,PRJ018,Active,1,10
+D00075,M0011,TR001146,prioritize the customer-impacting defects,P015,Hannah Brown,2026-01-17,PRJ018,Active,1,3
+D00076,M0011,TR001170,prioritize the customer-impacting defects,P011,Chloe Garcia,2026-01-17,PRJ018,Active,1,0
+D00077,M0011,TR001180,escalate critical controls within 24 hours,P011,Chloe Garcia,2026-01-17,PRJ018,Active,1,0
+D00078,M0011,TR001189,escalate critical controls within 24 hours,P035,Camila Perez,2026-01-17,PRJ018,Pending Approval,1,14
+D00079,M0011,TR001193,run the experiment for two additional weeks,P003,Wyatt Perez,2026-01-17,PRJ018,Active,1,0
+D00080,M0012,TR001205,assign Finance as the approval owner,P029,Luke Thompson,2026-01-18,PRJ005,Active,1,8
+D00081,M0012,TR001243,adopt the proposed API contract,P039,Zoey Williams,2026-01-18,PRJ005,Active,0,15
+D00082,M0012,TR001256,escalate critical controls within 24 hours,P039,Zoey Williams,2026-01-18,PRJ005,Active,1,3
+D00083,M0013,TR001342,use the standardized revenue definition,P008,Henry Patel,2026-01-20,PRJ012,Active,1,16
+D00084,M0013,TR001343,escalate critical controls within 24 hours,P007,Layla Davis,2026-01-20,PRJ012,Active,1,6
+D00085,M0013,TR001344,keep the existing pricing model for this quarter,P007,Layla Davis,2026-01-20,PRJ012,Active,1,10
+D00086,M0013,TR001351,assign Finance as the approval owner,P008,Henry Patel,2026-01-20,PRJ012,Active,1,11
+D00087,M0013,TR001356,prioritize the customer-impacting defects,P008,Henry Patel,2026-01-20,PRJ012,Active,0,7
+D00088,M0013,TR001362,remove duplicate approval steps,P008,Henry Patel,2026-01-20,PRJ012,Active,0,12
+D00089,M0013,TR001373,delay the release until testing is complete,P008,Henry Patel,2026-01-20,PRJ012,Active,1,6
+D00090,M0013,TR001386,keep the existing pricing model for this quarter,P013,Lily Garcia,2026-01-20,PRJ012,Active,1,15
+D00091,M0014,TR001403,use weekly rather than monthly reporting,P024,Mia Anderson,2026-01-21,PRJ019,Active,1,2
+D00092,M0014,TR001436,remove duplicate approval steps,P027,Mason Martinez,2026-01-21,PRJ019,Active,1,17
+D00093,M0014,TR001441,proceed with the phased rollout,P027,Mason Martinez,2026-01-21,PRJ019,Active,0,17
+D00094,M0014,TR001442,use the standardized revenue definition,P024,Mia Anderson,2026-01-21,PRJ019,Active,0,4
+D00095,M0014,TR001451,keep the existing pricing model for this quarter,P043,Ava White,2026-01-21,PRJ019,Active,1,12
+D00096,M0014,TR001452,remove duplicate approval steps,P016,Mia Davis,2026-01-21,PRJ019,Active,1,2
+D00097,M0014,TR001462,remove duplicate approval steps,P024,Mia Anderson,2026-01-21,PRJ019,Active,1,16
+D00098,M0014,TR001465,proceed with the phased rollout,P041,Grace Brown,2026-01-21,PRJ019,Active,0,2
+D00099,M0014,TR001482,delay the release until testing is complete,P025,Sophia Brown,2026-01-21,PRJ019,Active,1,5
+D00100,M0015,TR001536,replace the legacy data source,P011,Chloe Garcia,2026-01-22,PRJ006,Active,0,2
+D00101,M0015,TR001544,assign Finance as the approval owner,P015,Hannah Brown,2026-01-22,PRJ006,Active,1,18
+D00102,M0015,TR001566,adopt the proposed API contract,P031,Zoey Martin,2026-01-22,PRJ006,Active,1,0
+D00103,M0015,TR001589,adopt the proposed API contract,P038,Owen Patel,2026-01-22,PRJ006,Active,1,4
+D00104,M0015,TR001592,escalate critical controls within 24 hours,P015,Hannah Brown,2026-01-22,PRJ006,Reversed,1,3
+D00105,M0015,TR001597,proceed with the phased rollout,P029,Luke Thompson,2026-01-22,PRJ006,Active,1,12
+D00106,M0015,TR001612,use the standardized revenue definition,P015,Hannah Brown,2026-01-22,PRJ006,Active,1,2
+D00107,M0016,TR001639,run the experiment for two additional weeks,P014,David Wilson,2026-01-23,PRJ013,Active,1,14
+D00108,M0016,TR001642,adopt the proposed API contract,P026,Carter Martin,2026-01-23,PRJ013,Active,1,13
+D00109,M0016,TR001680,keep the existing pricing model for this quarter,P019,Scarlett Brown,2026-01-23,PRJ013,Active,1,18
+D00110,M0017,TR001757,prioritize the customer-impacting defects,P005,James Davis,2026-01-25,PRJ020,Active,0,11
+D00111,M0017,TR001768,remove duplicate approval steps,P047,Sophia Perez,2026-01-25,PRJ020,Active,0,12
+D00112,M0017,TR001823,keep the existing pricing model for this quarter,P021,Lily Davis,2026-01-25,PRJ020,Active,1,6
+D00113,M0017,TR001825,use weekly rather than monthly reporting,P042,Aubrey Williams,2026-01-25,PRJ020,Pending Approval,1,9
+D00114,M0017,TR001834,delay the release until testing is complete,P031,Zoey Martin,2026-01-25,PRJ020,Pending Approval,0,17
+D00115,M0017,TR001861,assign Finance as the approval owner,P021,Lily Davis,2026-01-25,PRJ020,Active,1,9
+D00116,M0017,TR001867,adopt the proposed API contract,P031,Zoey Martin,2026-01-25,PRJ020,Active,0,15
+D00117,M0017,TR001873,use the standardized revenue definition,P021,Lily Davis,2026-01-25,PRJ020,Active,1,17
+D00118,M0018,TR001886,delay the release until testing is complete,P010,Aubrey Anderson,2026-01-26,PRJ007,Pending Approval,1,6
+D00119,M0018,TR001892,proceed with the phased rollout,P033,Wyatt Moore,2026-01-26,PRJ007,Active,1,5
+D00120,M0018,TR001897,keep the existing pricing model for this quarter,P001,Sofia Garcia,2026-01-26,PRJ007,Active,1,12
+D00121,M0018,TR001901,run the experiment for two additional weeks,P001,Sofia Garcia,2026-01-26,PRJ007,Active,0,2
+D00122,M0018,TR001904,proceed with the phased rollout,P001,Sofia Garcia,2026-01-26,PRJ007,Active,1,4
+D00123,M0018,TR001907,remove duplicate approval steps,P010,Aubrey Anderson,2026-01-26,PRJ007,Active,0,5
+D00124,M0018,TR001925,escalate critical controls within 24 hours,P004,Jack Johnson,2026-01-26,PRJ007,Active,1,0
+D00125,M0018,TR001936,assign Finance as the approval owner,P010,Aubrey Anderson,2026-01-26,PRJ007,Active,1,12
+D00126,M0018,TR001937,delay the release until testing is complete,P020,Ella Kim,2026-01-26,PRJ007,Pending Approval,1,12
+D00127,M0018,TR001942,replace the legacy data source,P001,Sofia Garcia,2026-01-26,PRJ007,Active,1,5
+D00128,M0018,TR001944,remove duplicate approval steps,P033,Wyatt Moore,2026-01-26,PRJ007,Reversed,0,13
+D00129,M0018,TR001945,keep the existing pricing model for this quarter,P004,Jack Johnson,2026-01-26,PRJ007,Pending Approval,1,10
+D00130,M0018,TR001953,keep the existing pricing model for this quarter,P029,Luke Thompson,2026-01-26,PRJ007,Reversed,1,11
+D00131,M0018,TR001958,use weekly rather than monthly reporting,P020,Ella Kim,2026-01-26,PRJ007,Active,1,11
+D00132,M0019,TR001964,assign Finance as the approval owner,P047,Sophia Perez,2026-01-27,PRJ014,Reversed,1,6
+D00133,M0019,TR002016,assign Finance as the approval owner,P010,Aubrey Anderson,2026-01-27,PRJ014,Active,1,15
+D00134,M0019,TR002040,proceed with the phased rollout,P047,Sophia Perez,2026-01-27,PRJ014,Active,0,16
+D00135,M0019,TR002043,prioritize the customer-impacting defects,P018,Owen Thomas,2026-01-27,PRJ014,Pending Approval,1,14
+D00136,M0020,TR002056,run the experiment for two additional weeks,P046,Ethan Kim,2026-01-28,PRJ001,Active,1,11
+D00137,M0020,TR002058,delay the release until testing is complete,P009,Daniel Martinez,2026-01-28,PRJ001,Active,0,3
+D00138,M0020,TR002095,use the standardized revenue definition,P038,Owen Patel,2026-01-28,PRJ001,Active,1,10
+D00139,M0020,TR002107,assign Finance as the approval owner,P038,Owen Patel,2026-01-28,PRJ001,Active,1,8
+D00140,M0020,TR002131,run the experiment for two additional weeks,P047,Sophia Perez,2026-01-28,PRJ001,Pending Approval,1,1
+D00141,M0020,TR002133,run the experiment for two additional weeks,P009,Daniel Martinez,2026-01-28,PRJ001,Pending Approval,1,7
+D00142,M0021,TR002165,assign Finance as the approval owner,P018,Owen Thomas,2026-01-30,PRJ008,Active,1,6
+D00143,M0021,TR002211,run the experiment for two additional weeks,P047,Sophia Perez,2026-01-30,PRJ008,Active,1,5
+D00144,M0021,TR002220,adopt the proposed API contract,P009,Daniel Martinez,2026-01-30,PRJ008,Active,1,3
+D00145,M0022,TR002249,prioritize the customer-impacting defects,P026,Carter Martin,2026-01-31,PRJ015,Active,1,2
+D00146,M0022,TR002264,replace the legacy data source,P020,Ella Kim,2026-01-31,PRJ015,Active,1,12
+D00147,M0022,TR002306,prioritize the customer-impacting defects,P040,Sofia Wilson,2026-01-31,PRJ015,Active,1,10
+D00148,M0022,TR002316,use weekly rather than monthly reporting,P020,Ella Kim,2026-01-31,PRJ015,Active,1,16
+D00149,M0023,TR002347,assign Finance as the approval owner,P010,Aubrey Anderson,2026-02-01,PRJ002,Pending Approval,1,16
+D00150,M0023,TR002350,assign Finance as the approval owner,P021,Lily Davis,2026-02-01,PRJ002,Active,1,14
+D00151,M0023,TR002366,assign Finance as the approval owner,P040,Sofia Wilson,2026-02-01,PRJ002,Active,1,2
+D00152,M0023,TR002382,delay the release until testing is complete,P040,Sofia Wilson,2026-02-01,PRJ002,Pending Approval,1,8
+D00153,M0023,TR002408,adopt the proposed API contract,P049,Camila Lee,2026-02-01,PRJ002,Active,1,5
+D00154,M0023,TR002425,escalate critical controls within 24 hours,P010,Aubrey Anderson,2026-02-01,PRJ002,Pending Approval,1,2
+D00155,M0023,TR002427,run the experiment for two additional weeks,P027,Mason Martinez,2026-02-01,PRJ002,Active,1,13
+D00156,M0024,TR002468,use weekly rather than monthly reporting,P006,David Brown,2026-02-02,PRJ009,Pending Approval,1,4
+D00157,M0024,TR002491,run the experiment for two additional weeks,P039,Zoey Williams,2026-02-02,PRJ009,Reversed,1,18
+D00158,M0024,TR002508,run the experiment for two additional weeks,P031,Zoey Martin,2026-02-02,PRJ009,Active,1,18
+D00159,M0024,TR002518,escalate critical controls within 24 hours,P025,Sophia Brown,2026-02-02,PRJ009,Active,1,15
+D00160,M0024,TR002534,adopt the proposed API contract,P031,Zoey Martin,2026-02-02,PRJ009,Active,1,5
+D00161,M0024,TR002544,adopt the proposed API contract,P008,Henry Patel,2026-02-02,PRJ009,Active,1,5
+D00162,M0024,TR002557,delay the release until testing is complete,P031,Zoey Martin,2026-02-02,PRJ009,Active,1,6
+D00163,M0025,TR002580,remove duplicate approval steps,P006,David Brown,2026-02-04,PRJ016,Active,1,8
+D00164,M0025,TR002591,replace the legacy data source,P026,Carter Martin,2026-02-04,PRJ016,Reversed,0,12
+D00165,M0025,TR002598,remove duplicate approval steps,P003,Wyatt Perez,2026-02-04,PRJ016,Active,1,16
+D00166,M0025,TR002599,delay the release until testing is complete,P035,Camila Perez,2026-02-04,PRJ016,Active,0,0
+D00167,M0025,TR002638,adopt the proposed API contract,P035,Camila Perez,2026-02-04,PRJ016,Pending Approval,1,8
+D00168,M0025,TR002652,use weekly rather than monthly reporting,P006,David Brown,2026-02-04,PRJ016,Active,0,18
+D00169,M0025,TR002654,proceed with the phased rollout,P035,Camila Perez,2026-02-04,PRJ016,Active,1,3
+D00170,M0026,TR002670,delay the release until testing is complete,P024,Mia Anderson,2026-02-05,PRJ003,Active,1,14
+D00171,M0026,TR002675,replace the legacy data source,P042,Aubrey Williams,2026-02-05,PRJ003,Active,1,12
+D00172,M0026,TR002685,remove duplicate approval steps,P016,Mia Davis,2026-02-05,PRJ003,Active,1,2
+D00173,M0026,TR002704,adopt the proposed API contract,P042,Aubrey Williams,2026-02-05,PRJ003,Active,1,16
+D00174,M0026,TR002733,proceed with the phased rollout,P032,Lucas Chen,2026-02-05,PRJ003,Active,1,17
+D00175,M0026,TR002735,delay the release until testing is complete,P016,Mia Davis,2026-02-05,PRJ003,Active,1,4
+D00176,M0026,TR002736,delay the release until testing is complete,P024,Mia Anderson,2026-02-05,PRJ003,Pending Approval,1,2
+D00177,M0027,TR002771,use the standardized revenue definition,P003,Wyatt Perez,2026-02-06,PRJ010,Active,1,17
+D00178,M0027,TR002794,proceed with the phased rollout,P035,Camila Perez,2026-02-06,PRJ010,Reversed,1,6
+D00179,M0027,TR002802,keep the existing pricing model for this quarter,P018,Owen Thomas,2026-02-06,PRJ010,Reversed,1,12
+D00180,M0027,TR002841,use weekly rather than monthly reporting,P003,Wyatt Perez,2026-02-06,PRJ010,Active,0,11
+D00181,M0028,TR002863,delay the release until testing is complete,P016,Mia Davis,2026-02-07,PRJ017,Active,1,15
+D00182,M0028,TR002871,proceed with the phased rollout,P001,Sofia Garcia,2026-02-07,PRJ017,Active,1,5
+D00183,M0028,TR002882,prioritize the customer-impacting defects,P011,Chloe Garcia,2026-02-07,PRJ017,Active,1,9
+D00184,M0028,TR002886,run the experiment for two additional weeks,P011,Chloe Garcia,2026-02-07,PRJ017,Active,0,8
+D00185,M0028,TR002909,escalate critical controls within 24 hours,P031,Zoey Martin,2026-02-07,PRJ017,Active,1,18
+D00186,M0029,TR002960,keep the existing pricing model for this quarter,P023,Luna Anderson,2026-02-09,PRJ004,Active,0,1
+D00187,M0029,TR002964,delay the release until testing is complete,P013,Lily Garcia,2026-02-09,PRJ004,Reversed,1,5
+D00188,M0029,TR002981,adopt the proposed API contract,P013,Lily Garcia,2026-02-09,PRJ004,Active,1,1
+D00189,M0029,TR002983,proceed with the phased rollout,P023,Luna Anderson,2026-02-09,PRJ004,Pending Approval,1,16
+D00190,M0029,TR003023,prioritize the customer-impacting defects,P028,Luke Perez,2026-02-09,PRJ004,Active,1,4
+D00191,M0029,TR003028,proceed with the phased rollout,P008,Henry Patel,2026-02-09,PRJ004,Active,1,3
+D00192,M0029,TR003037,use weekly rather than monthly reporting,P017,Luna Garcia,2026-02-09,PRJ004,Active,1,18
+D00193,M0030,TR003065,prioritize the customer-impacting defects,P016,Mia Davis,2026-02-10,PRJ011,Active,1,14
+D00194,M0030,TR003081,replace the legacy data source,P016,Mia Davis,2026-02-10,PRJ011,Active,1,2
+D00195,M0030,TR003095,delay the release until testing is complete,P048,Avery Martin,2026-02-10,PRJ011,Active,1,3
+D00196,M0030,TR003096,run the experiment for two additional weeks,P031,Zoey Martin,2026-02-10,PRJ011,Active,1,4
+D00197,M0030,TR003118,delay the release until testing is complete,P022,Chloe Martinez,2026-02-10,PRJ011,Reversed,1,9
+D00198,M0030,TR003125,keep the existing pricing model for this quarter,P048,Avery Martin,2026-02-10,PRJ011,Active,0,4
+D00199,M0030,TR003128,escalate critical controls within 24 hours,P016,Mia Davis,2026-02-10,PRJ011,Pending Approval,1,17
+D00200,M0031,TR003171,use the standardized revenue definition,P029,Luke Thompson,2026-02-11,PRJ018,Active,1,0
+D00201,M0031,TR003179,remove duplicate approval steps,P035,Camila Perez,2026-02-11,PRJ018,Active,1,11
+D00202,M0031,TR003182,assign Finance as the approval owner,P011,Chloe Garcia,2026-02-11,PRJ018,Active,1,12
+D00203,M0031,TR003196,assign Finance as the approval owner,P029,Luke Thompson,2026-02-11,PRJ018,Active,1,3
+D00204,M0031,TR003202,use weekly rather than monthly reporting,P042,Aubrey Williams,2026-02-11,PRJ018,Active,1,14
+D00205,M0031,TR003212,replace the legacy data source,P042,Aubrey Williams,2026-02-11,PRJ018,Active,1,14
+D00206,M0031,TR003216,keep the existing pricing model for this quarter,P011,Chloe Garcia,2026-02-11,PRJ018,Active,1,7
+D00207,M0031,TR003226,use weekly rather than monthly reporting,P006,David Brown,2026-02-11,PRJ018,Active,1,4
+D00208,M0031,TR003235,use the standardized revenue definition,P042,Aubrey Williams,2026-02-11,PRJ018,Active,1,0
+D00209,M0031,TR003254,adopt the proposed API contract,P011,Chloe Garcia,2026-02-11,PRJ018,Active,0,5
+D00210,M0032,TR003265,use weekly rather than monthly reporting,P038,Owen Patel,2026-02-12,PRJ005,Active,1,6
+D00211,M0032,TR003307,remove duplicate approval steps,P006,David Brown,2026-02-12,PRJ005,Active,1,18
+D00212,M0032,TR003313,use the standardized revenue definition,P043,Ava White,2026-02-12,PRJ005,Active,1,2
+D00213,M0032,TR003326,run the experiment for two additional weeks,P002,Benjamin Davis,2026-02-12,PRJ005,Active,0,3
+D00214,M0032,TR003337,use the standardized revenue definition,P040,Sofia Wilson,2026-02-12,PRJ005,Active,1,2
+D00215,M0032,TR003341,prioritize the customer-impacting defects,P001,Sofia Garcia,2026-02-12,PRJ005,Active,1,14
+D00216,M0032,TR003358,replace the legacy data source,P040,Sofia Wilson,2026-02-12,PRJ005,Active,1,9
+D00217,M0032,TR003362,use weekly rather than monthly reporting,P040,Sofia Wilson,2026-02-12,PRJ005,Active,1,16
+D00218,M0032,TR003364,keep the existing pricing model for this quarter,P042,Aubrey Williams,2026-02-12,PRJ005,Active,1,2
+D00219,M0032,TR003373,escalate critical controls within 24 hours,P043,Ava White,2026-02-12,PRJ005,Active,1,0
+D00220,M0033,TR003421,adopt the proposed API contract,P033,Wyatt Moore,2026-02-14,PRJ012,Active,1,15
+D00221,M0033,TR003423,replace the legacy data source,P021,Lily Davis,2026-02-14,PRJ012,Active,1,15
+D00222,M0033,TR003427,escalate critical controls within 24 hours,P007,Layla Davis,2026-02-14,PRJ012,Active,1,17
+D00223,M0033,TR003437,escalate critical controls within 24 hours,P021,Lily Davis,2026-02-14,PRJ012,Pending Approval,1,13
+D00224,M0033,TR003439,delay the release until testing is complete,P037,Lucas Wilson,2026-02-14,PRJ012,Active,0,4
+D00225,M0033,TR003453,adopt the proposed API contract,P007,Layla Davis,2026-02-14,PRJ012,Active,0,1
+D00226,M0033,TR003457,run the experiment for two additional weeks,P033,Wyatt Moore,2026-02-14,PRJ012,Active,1,13
+D00227,M0033,TR003459,remove duplicate approval steps,P021,Lily Davis,2026-02-14,PRJ012,Pending Approval,1,9
+D00228,M0033,TR003466,replace the legacy data source,P007,Layla Davis,2026-02-14,PRJ012,Active,1,9
+D00229,M0033,TR003481,keep the existing pricing model for this quarter,P037,Lucas Wilson,2026-02-14,PRJ012,Active,1,0
+D00230,M0033,TR003487,remove duplicate approval steps,P037,Lucas Wilson,2026-02-14,PRJ012,Active,1,5
+D00231,M0034,TR003489,prioritize the customer-impacting defects,P040,Sofia Wilson,2026-02-15,PRJ019,Active,1,12
+D00232,M0034,TR003506,delay the release until testing is complete,P048,Avery Martin,2026-02-15,PRJ019,Reversed,1,9
+D00233,M0034,TR003510,escalate critical controls within 24 hours,P045,Benjamin Johnson,2026-02-15,PRJ019,Active,0,6
+D00234,M0034,TR003529,replace the legacy data source,P048,Avery Martin,2026-02-15,PRJ019,Pending Approval,1,13
+D00235,M0034,TR003567,use the standardized revenue definition,P048,Avery Martin,2026-02-15,PRJ019,Reversed,1,12
+D00236,M0034,TR003582,prioritize the customer-impacting defects,P048,Avery Martin,2026-02-15,PRJ019,Pending Approval,1,5
+D00237,M0034,TR003589,keep the existing pricing model for this quarter,P040,Sofia Wilson,2026-02-15,PRJ019,Active,1,11
+D00238,M0034,TR003597,run the experiment for two additional weeks,P034,Chloe White,2026-02-15,PRJ019,Active,0,0
+D00239,M0034,TR003600,use the standardized revenue definition,P040,Sofia Wilson,2026-02-15,PRJ019,Active,0,4
+D00240,M0035,TR003630,replace the legacy data source,P007,Layla Davis,2026-02-16,PRJ006,Active,1,18
+D00241,M0035,TR003645,keep the existing pricing model for this quarter,P007,Layla Davis,2026-02-16,PRJ006,Active,0,8
+D00242,M0035,TR003680,adopt the proposed API contract,P003,Wyatt Perez,2026-02-16,PRJ006,Active,1,1
+D00243,M0035,TR003706,escalate critical controls within 24 hours,P023,Luna Anderson,2026-02-16,PRJ006,Active,1,9
+D00244,M0035,TR003708,assign Finance as the approval owner,P023,Luna Anderson,2026-02-16,PRJ006,Pending Approval,1,3
+D00245,M0035,TR003709,prioritize the customer-impacting defects,P014,David Wilson,2026-02-16,PRJ006,Active,1,14
+D00246,M0036,TR003730,use the standardized revenue definition,P031,Zoey Martin,2026-02-17,PRJ013,Active,1,4
+D00247,M0036,TR003742,use the standardized revenue definition,P034,Chloe White,2026-02-17,PRJ013,Active,1,11
+D00248,M0036,TR003743,adopt the proposed API contract,P034,Chloe White,2026-02-17,PRJ013,Active,1,11
+D00249,M0036,TR003771,proceed with the phased rollout,P013,Lily Garcia,2026-02-17,PRJ013,Active,1,13
+D00250,M0037,TR003833,prioritize the customer-impacting defects,P037,Lucas Wilson,2026-02-19,PRJ020,Active,1,6
+D00251,M0037,TR003840,adopt the proposed API contract,P039,Zoey Williams,2026-02-19,PRJ020,Pending Approval,1,4
+D00252,M0037,TR003841,keep the existing pricing model for this quarter,P013,Lily Garcia,2026-02-19,PRJ020,Active,1,17
+D00253,M0037,TR003854,prioritize the customer-impacting defects,P039,Zoey Williams,2026-02-19,PRJ020,Active,0,2
+D00254,M0037,TR003889,use weekly rather than monthly reporting,P045,Benjamin Johnson,2026-02-19,PRJ020,Active,1,9
+D00255,M0037,TR003907,prioritize the customer-impacting defects,P039,Zoey Williams,2026-02-19,PRJ020,Active,1,1
+D00256,M0037,TR003910,prioritize the customer-impacting defects,P013,Lily Garcia,2026-02-19,PRJ020,Active,1,5
+D00257,M0038,TR003929,proceed with the phased rollout,P002,Benjamin Davis,2026-02-20,PRJ007,Active,1,16
+D00258,M0038,TR003949,adopt the proposed API contract,P011,Chloe Garcia,2026-02-20,PRJ007,Active,1,7
+D00259,M0038,TR003953,use the standardized revenue definition,P012,Grace Martinez,2026-02-20,PRJ007,Active,1,9
+D00260,M0038,TR003968,use weekly rather than monthly reporting,P036,Aubrey Martinez,2026-02-20,PRJ007,Active,1,16
+D00261,M0038,TR003982,keep the existing pricing model for this quarter,P012,Grace Martinez,2026-02-20,PRJ007,Active,1,7
+D00262,M0038,TR003988,delay the release until testing is complete,P002,Benjamin Davis,2026-02-20,PRJ007,Active,1,17
+D00263,M0038,TR003989,run the experiment for two additional weeks,P036,Aubrey Martinez,2026-02-20,PRJ007,Pending Approval,1,5
+D00264,M0038,TR003990,delay the release until testing is complete,P004,Jack Johnson,2026-02-20,PRJ007,Active,1,8
+D00265,M0038,TR003991,keep the existing pricing model for this quarter,P011,Chloe Garcia,2026-02-20,PRJ007,Active,1,10
+D00266,M0038,TR004015,assign Finance as the approval owner,P013,Lily Garcia,2026-02-20,PRJ007,Active,1,4
+D00267,M0039,TR004040,use the standardized revenue definition,P005,James Davis,2026-02-21,PRJ014,Reversed,1,17
+D00268,M0039,TR004059,keep the existing pricing model for this quarter,P005,James Davis,2026-02-21,PRJ014,Active,1,11
+D00269,M0039,TR004093,use the standardized revenue definition,P047,Sophia Perez,2026-02-21,PRJ014,Active,1,2
+D00270,M0039,TR004103,adopt the proposed API contract,P047,Sophia Perez,2026-02-21,PRJ014,Active,1,9
+D00271,M0039,TR004108,prioritize the customer-impacting defects,P005,James Davis,2026-02-21,PRJ014,Active,1,12
+D00272,M0040,TR004140,remove duplicate approval steps,P032,Lucas Chen,2026-02-22,PRJ001,Active,1,13
+D00273,M0040,TR004147,prioritize the customer-impacting defects,P006,David Brown,2026-02-22,PRJ001,Active,1,16
+D00274,M0040,TR004181,assign Finance as the approval owner,P032,Lucas Chen,2026-02-22,PRJ001,Active,0,18
+D00275,M0040,TR004199,replace the legacy data source,P032,Lucas Chen,2026-02-22,PRJ001,Pending Approval,1,3
+D00276,M0040,TR004218,escalate critical controls within 24 hours,P010,Aubrey Anderson,2026-02-22,PRJ001,Active,1,17
+D00277,M0040,TR004237,keep the existing pricing model for this quarter,P038,Owen Patel,2026-02-22,PRJ001,Active,1,15
+D00278,M0041,TR004244,run the experiment for two additional weeks,P041,Grace Brown,2026-02-24,PRJ008,Active,1,13
+D00279,M0041,TR004263,adopt the proposed API contract,P012,Grace Martinez,2026-02-24,PRJ008,Active,1,16
+D00280,M0041,TR004283,adopt the proposed API contract,P048,Avery Martin,2026-02-24,PRJ008,Reversed,1,18
+D00281,M0041,TR004285,delay the release until testing is complete,P028,Luke Perez,2026-02-24,PRJ008,Reversed,0,14
+D00282,M0041,TR004295,remove duplicate approval steps,P013,Lily Garcia,2026-02-24,PRJ008,Reversed,1,18
+D00283,M0041,TR004312,remove duplicate approval steps,P041,Grace Brown,2026-02-24,PRJ008,Active,1,15
+D00284,M0041,TR004328,proceed with the phased rollout,P028,Luke Perez,2026-02-24,PRJ008,Active,0,1
+D00285,M0042,TR004341,keep the existing pricing model for this quarter,P044,Noah Garcia,2026-02-25,PRJ015,Active,1,16
+D00286,M0042,TR004379,assign Finance as the approval owner,P034,Chloe White,2026-02-25,PRJ015,Active,1,9
+D00287,M0042,TR004382,replace the legacy data source,P050,Lily Brown,2026-02-25,PRJ015,Active,1,5
+D00288,M0042,TR004389,adopt the proposed API contract,P050,Lily Brown,2026-02-25,PRJ015,Active,0,12
+D00289,M0042,TR004412,adopt the proposed API contract,P030,Sebastian Thomas,2026-02-25,PRJ015,Active,1,14
+D00290,M0042,TR004422,keep the existing pricing model for this quarter,P050,Lily Brown,2026-02-25,PRJ015,Active,0,1
+D00291,M0042,TR004426,escalate critical controls within 24 hours,P050,Lily Brown,2026-02-25,PRJ015,Reversed,0,7
+D00292,M0043,TR004443,remove duplicate approval steps,P027,Mason Martinez,2026-02-26,PRJ002,Reversed,1,17
+D00293,M0043,TR004469,assign Finance as the approval owner,P034,Chloe White,2026-02-26,PRJ002,Active,1,1
+D00294,M0043,TR004482,delay the release until testing is complete,P043,Ava White,2026-02-26,PRJ002,Active,1,13
+D00295,M0043,TR004483,use weekly rather than monthly reporting,P043,Ava White,2026-02-26,PRJ002,Active,1,6
+D00296,M0043,TR004494,replace the legacy data source,P004,Jack Johnson,2026-02-26,PRJ002,Pending Approval,1,10
+D00297,M0044,TR004575,use the standardized revenue definition,P022,Chloe Martinez,2026-02-27,PRJ009,Active,1,17
+D00298,M0044,TR004587,proceed with the phased rollout,P022,Chloe Martinez,2026-02-27,PRJ009,Active,1,8
+D00299,M0044,TR004592,use weekly rather than monthly reporting,P036,Aubrey Martinez,2026-02-27,PRJ009,Active,1,11
+D00300,M0045,TR004607,run the experiment for two additional weeks,P024,Mia Anderson,2026-03-01,PRJ016,Pending Approval,1,14
+D00301,M0045,TR004613,escalate critical controls within 24 hours,P040,Sofia Wilson,2026-03-01,PRJ016,Active,1,7
+D00302,M0045,TR004639,remove duplicate approval steps,P009,Daniel Martinez,2026-03-01,PRJ016,Active,1,13
+D00303,M0045,TR004640,use weekly rather than monthly reporting,P008,Henry Patel,2026-03-01,PRJ016,Active,1,1
+D00304,M0045,TR004659,assign Finance as the approval owner,P001,Sofia Garcia,2026-03-01,PRJ016,Active,1,7
+D00305,M0045,TR004663,assign Finance as the approval owner,P024,Mia Anderson,2026-03-01,PRJ016,Active,1,14
+D00306,M0045,TR004680,remove duplicate approval steps,P001,Sofia Garcia,2026-03-01,PRJ016,Pending Approval,1,13
+D00307,M0045,TR004697,use weekly rather than monthly reporting,P009,Daniel Martinez,2026-03-01,PRJ016,Active,1,11
+D00308,M0046,TR004702,use the standardized revenue definition,P031,Zoey Martin,2026-03-02,PRJ003,Active,0,8
+D00309,M0046,TR004722,prioritize the customer-impacting defects,P029,Luke Thompson,2026-03-02,PRJ003,Active,1,0
+D00310,M0046,TR004731,keep the existing pricing model for this quarter,P029,Luke Thompson,2026-03-02,PRJ003,Active,1,11
+D00311,M0046,TR004743,use weekly rather than monthly reporting,P019,Scarlett Brown,2026-03-02,PRJ003,Active,1,8
+D00312,M0046,TR004803,use the standardized revenue definition,P024,Mia Anderson,2026-03-02,PRJ003,Active,0,14
+D00313,M0047,TR004832,run the experiment for two additional weeks,P045,Benjamin Johnson,2026-03-03,PRJ010,Active,1,13
+D00314,M0047,TR004841,adopt the proposed API contract,P045,Benjamin Johnson,2026-03-03,PRJ010,Active,1,3
+D00315,M0047,TR004855,keep the existing pricing model for this quarter,P045,Benjamin Johnson,2026-03-03,PRJ010,Active,0,7
+D00316,M0047,TR004858,prioritize the customer-impacting defects,P002,Benjamin Davis,2026-03-03,PRJ010,Active,1,16
+D00317,M0047,TR004859,adopt the proposed API contract,P043,Ava White,2026-03-03,PRJ010,Active,1,12
+D00318,M0047,TR004861,run the experiment for two additional weeks,P003,Wyatt Perez,2026-03-03,PRJ010,Active,1,8
+D00319,M0047,TR004863,escalate critical controls within 24 hours,P016,Mia Davis,2026-03-03,PRJ010,Active,1,8
+D00320,M0047,TR004865,keep the existing pricing model for this quarter,P002,Benjamin Davis,2026-03-03,PRJ010,Active,1,17
+D00321,M0047,TR004880,replace the legacy data source,P048,Avery Martin,2026-03-03,PRJ010,Active,1,5
+D00322,M0047,TR004887,escalate critical controls within 24 hours,P048,Avery Martin,2026-03-03,PRJ010,Active,1,6
+D00323,M0047,TR004895,run the experiment for two additional weeks,P016,Mia Davis,2026-03-03,PRJ010,Active,1,16
+D00324,M0048,TR004942,assign Finance as the approval owner,P013,Lily Garcia,2026-03-04,PRJ017,Active,1,5
+D00325,M0048,TR004963,use the standardized revenue definition,P013,Lily Garcia,2026-03-04,PRJ017,Active,1,8
+D00326,M0048,TR004971,delay the release until testing is complete,P013,Lily Garcia,2026-03-04,PRJ017,Reversed,1,12
+D00327,M0048,TR004973,use the standardized revenue definition,P014,David Wilson,2026-03-04,PRJ017,Active,1,10
+D00328,M0048,TR004984,replace the legacy data source,P014,David Wilson,2026-03-04,PRJ017,Active,1,15
+D00329,M0048,TR004991,run the experiment for two additional weeks,P014,David Wilson,2026-03-04,PRJ017,Active,1,7
+D00330,M0048,TR004992,replace the legacy data source,P038,Owen Patel,2026-03-04,PRJ017,Active,1,6
+D00331,M0049,TR005017,delay the release until testing is complete,P029,Luke Thompson,2026-03-06,PRJ004,Pending Approval,0,6
+D00332,M0049,TR005033,replace the legacy data source,P023,Luna Anderson,2026-03-06,PRJ004,Active,1,5
+D00333,M0049,TR005037,assign Finance as the approval owner,P023,Luna Anderson,2026-03-06,PRJ004,Active,1,2
+D00334,M0049,TR005056,run the experiment for two additional weeks,P029,Luke Thompson,2026-03-06,PRJ004,Active,1,10
+D00335,M0049,TR005062,run the experiment for two additional weeks,P023,Luna Anderson,2026-03-06,PRJ004,Active,1,4
+D00336,M0049,TR005078,keep the existing pricing model for this quarter,P018,Owen Thomas,2026-03-06,PRJ004,Active,0,8
+D00337,M0049,TR005086,keep the existing pricing model for this quarter,P044,Noah Garcia,2026-03-06,PRJ004,Active,1,5
+D00338,M0049,TR005103,use weekly rather than monthly reporting,P044,Noah Garcia,2026-03-06,PRJ004,Active,1,14
+D00339,M0050,TR005127,escalate critical controls within 24 hours,P016,Mia Davis,2026-03-07,PRJ011,Active,1,8
+D00340,M0050,TR005128,use the standardized revenue definition,P015,Hannah Brown,2026-03-07,PRJ011,Active,1,15
+D00341,M0050,TR005139,replace the legacy data source,P005,James Davis,2026-03-07,PRJ011,Active,1,1
+D00342,M0051,TR005242,escalate critical controls within 24 hours,P025,Sophia Brown,2026-03-08,PRJ018,Active,1,13
+D00343,M0051,TR005256,assign Finance as the approval owner,P047,Sophia Perez,2026-03-08,PRJ018,Active,1,17
+D00344,M0051,TR005260,keep the existing pricing model for this quarter,P025,Sophia Brown,2026-03-08,PRJ018,Active,1,4
+D00345,M0051,TR005289,adopt the proposed API contract,P011,Chloe Garcia,2026-03-08,PRJ018,Active,0,3
+D00346,M0051,TR005323,keep the existing pricing model for this quarter,P047,Sophia Perez,2026-03-08,PRJ018,Active,1,16
+D00347,M0052,TR005342,assign Finance as the approval owner,P019,Scarlett Brown,2026-03-09,PRJ005,Reversed,0,3
+D00348,M0052,TR005359,keep the existing pricing model for this quarter,P033,Wyatt Moore,2026-03-09,PRJ005,Active,1,1
+D00349,M0052,TR005374,adopt the proposed API contract,P050,Lily Brown,2026-03-09,PRJ005,Active,1,4
+D00350,M0052,TR005379,adopt the proposed API contract,P050,Lily Brown,2026-03-09,PRJ005,Reversed,1,3
+D00351,M0052,TR005382,keep the existing pricing model for this quarter,P015,Hannah Brown,2026-03-09,PRJ005,Reversed,1,10
+D00352,M0052,TR005423,run the experiment for two additional weeks,P015,Hannah Brown,2026-03-09,PRJ005,Active,1,15
+D00353,M0053,TR005438,escalate critical controls within 24 hours,P008,Henry Patel,2026-03-11,PRJ012,Active,1,16
+D00354,M0053,TR005443,escalate critical controls within 24 hours,P046,Ethan Kim,2026-03-11,PRJ012,Active,1,18
+D00355,M0053,TR005444,proceed with the phased rollout,P005,James Davis,2026-03-11,PRJ012,Active,1,0
+D00356,M0053,TR005476,keep the existing pricing model for this quarter,P008,Henry Patel,2026-03-11,PRJ012,Active,0,18
+D00357,M0053,TR005517,proceed with the phased rollout,P005,James Davis,2026-03-11,PRJ012,Active,1,7
+D00358,M0054,TR005539,escalate critical controls within 24 hours,P018,Owen Thomas,2026-03-12,PRJ019,Active,0,15
+D00359,M0054,TR005560,use weekly rather than monthly reporting,P018,Owen Thomas,2026-03-12,PRJ019,Active,0,13
+D00360,M0054,TR005562,proceed with the phased rollout,P032,Lucas Chen,2026-03-12,PRJ019,Active,1,7
+D00361,M0054,TR005575,use weekly rather than monthly reporting,P034,Chloe White,2026-03-12,PRJ019,Active,0,1
+D00362,M0054,TR005588,replace the legacy data source,P032,Lucas Chen,2026-03-12,PRJ019,Reversed,1,12
+D00363,M0054,TR005593,keep the existing pricing model for this quarter,P016,Mia Davis,2026-03-12,PRJ019,Active,1,0
+D00364,M0054,TR005596,assign Finance as the approval owner,P032,Lucas Chen,2026-03-12,PRJ019,Pending Approval,1,16
+D00365,M0054,TR005605,escalate critical controls within 24 hours,P008,Henry Patel,2026-03-12,PRJ019,Active,1,18
+D00366,M0054,TR005613,use weekly rather than monthly reporting,P018,Owen Thomas,2026-03-12,PRJ019,Active,1,6
+D00367,M0054,TR005615,use weekly rather than monthly reporting,P018,Owen Thomas,2026-03-12,PRJ019,Active,1,3
+D00368,M0054,TR005623,use weekly rather than monthly reporting,P008,Henry Patel,2026-03-12,PRJ019,Reversed,1,5
+D00369,M0054,TR005638,assign Finance as the approval owner,P024,Mia Anderson,2026-03-12,PRJ019,Active,1,10
+D00370,M0055,TR005716,remove duplicate approval steps,P038,Owen Patel,2026-03-13,PRJ006,Active,1,16
+D00371,M0055,TR005733,escalate critical controls within 24 hours,P018,Owen Thomas,2026-03-13,PRJ006,Active,1,7
+D00372,M0056,TR005761,proceed with the phased rollout,P002,Benjamin Davis,2026-03-14,PRJ013,Pending Approval,1,16
+D00373,M0056,TR005766,escalate critical controls within 24 hours,P015,Hannah Brown,2026-03-14,PRJ013,Active,1,11
+D00374,M0056,TR005778,adopt the proposed API contract,P043,Ava White,2026-03-14,PRJ013,Pending Approval,1,15
+D00375,M0056,TR005810,assign Finance as the approval owner,P032,Lucas Chen,2026-03-14,PRJ013,Reversed,1,10
+D00376,M0056,TR005828,replace the legacy data source,P002,Benjamin Davis,2026-03-14,PRJ013,Active,1,8
+D00377,M0057,TR005872,prioritize the customer-impacting defects,P046,Ethan Kim,2026-03-16,PRJ020,Active,1,10
+D00378,M0057,TR005879,proceed with the phased rollout,P037,Lucas Wilson,2026-03-16,PRJ020,Active,1,3
+D00379,M0057,TR005905,use weekly rather than monthly reporting,P024,Mia Anderson,2026-03-16,PRJ020,Active,1,7
+D00380,M0057,TR005915,assign Finance as the approval owner,P046,Ethan Kim,2026-03-16,PRJ020,Active,1,15
+D00381,M0057,TR005935,use weekly rather than monthly reporting,P015,Hannah Brown,2026-03-16,PRJ020,Active,1,7
+D00382,M0058,TR005973,prioritize the customer-impacting defects,P033,Wyatt Moore,2026-03-17,PRJ007,Active,1,15
+D00383,M0058,TR005999,remove duplicate approval steps,P033,Wyatt Moore,2026-03-17,PRJ007,Pending Approval,0,7
+D00384,M0058,TR006010,adopt the proposed API contract,P012,Grace Martinez,2026-03-17,PRJ007,Pending Approval,0,13
+D00385,M0058,TR006020,replace the legacy data source,P020,Ella Kim,2026-03-17,PRJ007,Active,1,9
+D00386,M0058,TR006024,assign Finance as the approval owner,P032,Lucas Chen,2026-03-17,PRJ007,Active,1,10
+D00387,M0058,TR006029,run the experiment for two additional weeks,P016,Mia Davis,2026-03-17,PRJ007,Active,1,17
+D00388,M0058,TR006032,prioritize the customer-impacting defects,P020,Ella Kim,2026-03-17,PRJ007,Active,0,16
+D00389,M0058,TR006039,run the experiment for two additional weeks,P032,Lucas Chen,2026-03-17,PRJ007,Pending Approval,1,14
+D00390,M0059,TR006079,run the experiment for two additional weeks,P007,Layla Davis,2026-03-18,PRJ014,Active,1,12
+D00391,M0059,TR006087,escalate critical controls within 24 hours,P007,Layla Davis,2026-03-18,PRJ014,Active,1,12
+D00392,M0059,TR006091,adopt the proposed API contract,P007,Layla Davis,2026-03-18,PRJ014,Reversed,1,11
+D00393,M0059,TR006125,delay the release until testing is complete,P047,Sophia Perez,2026-03-18,PRJ014,Active,1,10
+D00394,M0059,TR006140,proceed with the phased rollout,P031,Zoey Martin,2026-03-18,PRJ014,Active,1,4
+D00395,M0059,TR006152,replace the legacy data source,P019,Scarlett Brown,2026-03-18,PRJ014,Active,1,6
+D00396,M0059,TR006158,keep the existing pricing model for this quarter,P002,Benjamin Davis,2026-03-18,PRJ014,Active,1,1
+D00397,M0059,TR006161,replace the legacy data source,P002,Benjamin Davis,2026-03-18,PRJ014,Active,1,7
+D00398,M0059,TR006177,adopt the proposed API contract,P024,Mia Anderson,2026-03-18,PRJ014,Reversed,0,9
+D00399,M0059,TR006185,prioritize the customer-impacting defects,P026,Carter Martin,2026-03-18,PRJ014,Pending Approval,1,17
+D00400,M0060,TR006194,replace the legacy data source,P027,Mason Martinez,2026-03-19,PRJ001,Active,1,6
+D00401,M0060,TR006195,prioritize the customer-impacting defects,P046,Ethan Kim,2026-03-19,PRJ001,Active,1,17
+D00402,M0060,TR006196,run the experiment for two additional weeks,P032,Lucas Chen,2026-03-19,PRJ001,Active,1,1
+D00403,M0060,TR006207,assign Finance as the approval owner,P032,Lucas Chen,2026-03-19,PRJ001,Active,1,8
+D00404,M0060,TR006208,proceed with the phased rollout,P046,Ethan Kim,2026-03-19,PRJ001,Active,1,18
+D00405,M0060,TR006227,proceed with the phased rollout,P014,David Wilson,2026-03-19,PRJ001,Active,1,15
+D00406,M0060,TR006234,use the standardized revenue definition,P007,Layla Davis,2026-03-19,PRJ001,Active,1,17
+D00407,M0060,TR006236,run the experiment for two additional weeks,P032,Lucas Chen,2026-03-19,PRJ001,Active,1,14
+D00408,M0060,TR006248,assign Finance as the approval owner,P007,Layla Davis,2026-03-19,PRJ001,Active,1,1
+D00409,M0060,TR006272,assign Finance as the approval owner,P027,Mason Martinez,2026-03-19,PRJ001,Active,1,14
+D00410,M0060,TR006286,delay the release until testing is complete,P032,Lucas Chen,2026-03-19,PRJ001,Active,0,0
+D00411,M0060,TR006307,replace the legacy data source,P032,Lucas Chen,2026-03-19,PRJ001,Active,0,12
+D00412,M0060,TR006312,remove duplicate approval steps,P004,Jack Johnson,2026-03-19,PRJ001,Active,1,12
+D00413,M0061,TR006318,remove duplicate approval steps,P037,Lucas Wilson,2026-03-21,PRJ008,Active,1,17
+D00414,M0061,TR006344,delay the release until testing is complete,P023,Luna Anderson,2026-03-21,PRJ008,Active,1,9
+D00415,M0061,TR006379,delay the release until testing is complete,P001,Sofia Garcia,2026-03-21,PRJ008,Active,1,4
+D00416,M0061,TR006394,escalate critical controls within 24 hours,P046,Ethan Kim,2026-03-21,PRJ008,Active,1,4
+D00417,M0061,TR006401,adopt the proposed API contract,P037,Lucas Wilson,2026-03-21,PRJ008,Active,1,1
+D00418,M0062,TR006413,escalate critical controls within 24 hours,P024,Mia Anderson,2026-03-22,PRJ015,Active,1,17
+D00419,M0062,TR006486,run the experiment for two additional weeks,P001,Sofia Garcia,2026-03-22,PRJ015,Active,1,3
+D00420,M0062,TR006497,assign Finance as the approval owner,P001,Sofia Garcia,2026-03-22,PRJ015,Active,0,2
+D00421,M0062,TR006502,assign Finance as the approval owner,P018,Owen Thomas,2026-03-22,PRJ015,Active,0,13
+D00422,M0063,TR006527,proceed with the phased rollout,P035,Camila Perez,2026-03-23,PRJ002,Pending Approval,1,8
+D00423,M0063,TR006534,keep the existing pricing model for this quarter,P019,Scarlett Brown,2026-03-23,PRJ002,Active,1,5
+D00424,M0063,TR006538,delay the release until testing is complete,P018,Owen Thomas,2026-03-23,PRJ002,Pending Approval,1,10
+D00425,M0063,TR006543,prioritize the customer-impacting defects,P044,Noah Garcia,2026-03-23,PRJ002,Active,1,12
+D00426,M0063,TR006559,proceed with the phased rollout,P019,Scarlett Brown,2026-03-23,PRJ002,Reversed,1,15
+D00427,M0063,TR006560,assign Finance as the approval owner,P044,Noah Garcia,2026-03-23,PRJ002,Active,1,16
+D00428,M0063,TR006573,replace the legacy data source,P047,Sophia Perez,2026-03-23,PRJ002,Active,0,8
+D00429,M0063,TR006602,keep the existing pricing model for this quarter,P035,Camila Perez,2026-03-23,PRJ002,Active,1,2
+D00430,M0063,TR006605,run the experiment for two additional weeks,P018,Owen Thomas,2026-03-23,PRJ002,Active,1,1
+D00431,M0063,TR006639,keep the existing pricing model for this quarter,P044,Noah Garcia,2026-03-23,PRJ002,Active,1,3
+D00432,M0064,TR006667,delay the release until testing is complete,P024,Mia Anderson,2026-03-24,PRJ009,Active,0,5
+D00433,M0064,TR006673,escalate critical controls within 24 hours,P022,Chloe Martinez,2026-03-24,PRJ009,Pending Approval,1,2
+D00434,M0064,TR006683,run the experiment for two additional weeks,P022,Chloe Martinez,2026-03-24,PRJ009,Active,1,15
+D00435,M0064,TR006696,run the experiment for two additional weeks,P024,Mia Anderson,2026-03-24,PRJ009,Reversed,1,6
+D00436,M0064,TR006734,delay the release until testing is complete,P047,Sophia Perez,2026-03-24,PRJ009,Active,1,12
+D00437,M0065,TR006779,escalate critical controls within 24 hours,P011,Chloe Garcia,2026-03-26,PRJ016,Active,1,10
+D00438,M0065,TR006791,use weekly rather than monthly reporting,P001,Sofia Garcia,2026-03-26,PRJ016,Active,1,12
+D00439,M0065,TR006822,remove duplicate approval steps,P042,Aubrey Williams,2026-03-26,PRJ016,Active,1,7
+D00440,M0065,TR006825,delay the release until testing is complete,P041,Grace Brown,2026-03-26,PRJ016,Active,1,11
+D00441,M0066,TR006853,escalate critical controls within 24 hours,P016,Mia Davis,2026-03-27,PRJ003,Active,0,6
+D00442,M0066,TR006876,proceed with the phased rollout,P036,Aubrey Martinez,2026-03-27,PRJ003,Active,1,17
+D00443,M0066,TR006879,escalate critical controls within 24 hours,P017,Luna Garcia,2026-03-27,PRJ003,Active,0,16
+D00444,M0066,TR006901,remove duplicate approval steps,P008,Henry Patel,2026-03-27,PRJ003,Active,1,13
+D00445,M0066,TR006915,escalate critical controls within 24 hours,P040,Sofia Wilson,2026-03-27,PRJ003,Active,1,6
+D00446,M0066,TR006916,prioritize the customer-impacting defects,P040,Sofia Wilson,2026-03-27,PRJ003,Active,1,8
+D00447,M0066,TR006921,escalate critical controls within 24 hours,P027,Mason Martinez,2026-03-27,PRJ003,Pending Approval,0,16
+D00448,M0066,TR006926,run the experiment for two additional weeks,P036,Aubrey Martinez,2026-03-27,PRJ003,Pending Approval,1,1
+D00449,M0066,TR006938,use weekly rather than monthly reporting,P027,Mason Martinez,2026-03-27,PRJ003,Active,1,9
+D00450,M0067,TR006939,run the experiment for two additional weeks,P010,Aubrey Anderson,2026-03-28,PRJ010,Reversed,1,6
+D00451,M0067,TR006942,remove duplicate approval steps,P019,Scarlett Brown,2026-03-28,PRJ010,Active,1,4
+D00452,M0067,TR006961,adopt the proposed API contract,P010,Aubrey Anderson,2026-03-28,PRJ010,Reversed,1,7
+D00453,M0067,TR006965,delay the release until testing is complete,P035,Camila Perez,2026-03-28,PRJ010,Active,1,9
+D00454,M0067,TR007001,use weekly rather than monthly reporting,P019,Scarlett Brown,2026-03-28,PRJ010,Active,1,4
+D00455,M0067,TR007008,proceed with the phased rollout,P019,Scarlett Brown,2026-03-28,PRJ010,Reversed,1,6
+D00456,M0067,TR007044,use the standardized revenue definition,P010,Aubrey Anderson,2026-03-28,PRJ010,Active,1,16
+D00457,M0067,TR007045,use weekly rather than monthly reporting,P019,Scarlett Brown,2026-03-28,PRJ010,Active,0,4
+D00458,M0068,TR007056,run the experiment for two additional weeks,P010,Aubrey Anderson,2026-03-29,PRJ017,Active,1,4
+D00459,M0068,TR007077,run the experiment for two additional weeks,P010,Aubrey Anderson,2026-03-29,PRJ017,Pending Approval,0,10
+D00460,M0068,TR007091,run the experiment for two additional weeks,P033,Wyatt Moore,2026-03-29,PRJ017,Active,1,2
+D00461,M0068,TR007102,adopt the proposed API contract,P010,Aubrey Anderson,2026-03-29,PRJ017,Active,1,13
+D00462,M0068,TR007104,prioritize the customer-impacting defects,P006,David Brown,2026-03-29,PRJ017,Active,1,17
+D00463,M0068,TR007135,replace the legacy data source,P006,David Brown,2026-03-29,PRJ017,Active,1,8
+D00464,M0068,TR007141,adopt the proposed API contract,P002,Benjamin Davis,2026-03-29,PRJ017,Active,0,7
+D00465,M0069,TR007191,adopt the proposed API contract,P003,Wyatt Perez,2026-03-31,PRJ004,Active,0,7
+D00466,M0069,TR007198,run the experiment for two additional weeks,P003,Wyatt Perez,2026-03-31,PRJ004,Pending Approval,1,10
+D00467,M0069,TR007206,run the experiment for two additional weeks,P003,Wyatt Perez,2026-03-31,PRJ004,Active,1,11
+D00468,M0069,TR007224,run the experiment for two additional weeks,P003,Wyatt Perez,2026-03-31,PRJ004,Active,1,1
+D00469,M0069,TR007246,proceed with the phased rollout,P012,Grace Martinez,2026-03-31,PRJ004,Active,1,15
+D00470,M0069,TR007257,use the standardized revenue definition,P039,Zoey Williams,2026-03-31,PRJ004,Active,1,11
+D00471,M0069,TR007259,assign Finance as the approval owner,P039,Zoey Williams,2026-03-31,PRJ004,Active,0,2
+D00472,M0070,TR007280,delay the release until testing is complete,P016,Mia Davis,2026-04-01,PRJ011,Active,1,11
+D00473,M0070,TR007323,prioritize the customer-impacting defects,P016,Mia Davis,2026-04-01,PRJ011,Pending Approval,1,7
+D00474,M0070,TR007333,use weekly rather than monthly reporting,P021,Lily Davis,2026-04-01,PRJ011,Active,1,4
+D00475,M0070,TR007341,proceed with the phased rollout,P021,Lily Davis,2026-04-01,PRJ011,Active,1,12
+D00476,M0070,TR007343,assign Finance as the approval owner,P038,Owen Patel,2026-04-01,PRJ011,Active,0,8
+D00477,M0070,TR007346,prioritize the customer-impacting defects,P003,Wyatt Perez,2026-04-01,PRJ011,Active,1,9
+D00478,M0070,TR007356,proceed with the phased rollout,P049,Camila Lee,2026-04-01,PRJ011,Active,1,15
+D00479,M0070,TR007366,assign Finance as the approval owner,P026,Carter Martin,2026-04-01,PRJ011,Pending Approval,1,5
+D00480,M0071,TR007419,use the standardized revenue definition,P011,Chloe Garcia,2026-04-02,PRJ018,Active,1,7
+D00481,M0071,TR007421,delay the release until testing is complete,P035,Camila Perez,2026-04-02,PRJ018,Reversed,1,12
+D00482,M0071,TR007443,use weekly rather than monthly reporting,P004,Jack Johnson,2026-04-02,PRJ018,Pending Approval,1,5
+D00483,M0071,TR007472,delay the release until testing is complete,P045,Benjamin Johnson,2026-04-02,PRJ018,Active,1,11
+D00484,M0072,TR007491,delay the release until testing is complete,P037,Lucas Wilson,2026-04-03,PRJ005,Active,1,8
+D00485,M0072,TR007517,run the experiment for two additional weeks,P035,Camila Perez,2026-04-03,PRJ005,Reversed,1,7
+D00486,M0072,TR007525,run the experiment for two additional weeks,P010,Aubrey Anderson,2026-04-03,PRJ005,Active,1,8
+D00487,M0072,TR007556,adopt the proposed API contract,P039,Zoey Williams,2026-04-03,PRJ005,Pending Approval,0,1
+D00488,M0072,TR007567,use weekly rather than monthly reporting,P041,Grace Brown,2026-04-03,PRJ005,Active,1,17
+D00489,M0072,TR007579,proceed with the phased rollout,P037,Lucas Wilson,2026-04-03,PRJ005,Pending Approval,1,2
+D00490,M0072,TR007585,replace the legacy data source,P035,Camila Perez,2026-04-03,PRJ005,Active,1,8
+D00491,M0072,TR007593,use weekly rather than monthly reporting,P035,Camila Perez,2026-04-03,PRJ005,Reversed,0,15
+D00492,M0073,TR007611,use weekly rather than monthly reporting,P026,Carter Martin,2026-04-05,PRJ012,Active,1,14
+D00493,M0073,TR007628,prioritize the customer-impacting defects,P020,Ella Kim,2026-04-05,PRJ012,Pending Approval,1,4
+D00494,M0073,TR007634,use weekly rather than monthly reporting,P024,Mia Anderson,2026-04-05,PRJ012,Active,0,5
+D00495,M0073,TR007640,keep the existing pricing model for this quarter,P037,Lucas Wilson,2026-04-05,PRJ012,Pending Approval,1,14
+D00496,M0073,TR007644,adopt the proposed API contract,P013,Lily Garcia,2026-04-05,PRJ012,Pending Approval,1,10
+D00497,M0073,TR007646,assign Finance as the approval owner,P037,Lucas Wilson,2026-04-05,PRJ012,Active,1,18
+D00498,M0073,TR007651,use weekly rather than monthly reporting,P013,Lily Garcia,2026-04-05,PRJ012,Active,0,2
+D00499,M0073,TR007664,run the experiment for two additional weeks,P050,Lily Brown,2026-04-05,PRJ012,Active,1,2
+D00500,M0073,TR007697,assign Finance as the approval owner,P024,Mia Anderson,2026-04-05,PRJ012,Active,0,2
+D00501,M0074,TR007712,escalate critical controls within 24 hours,P040,Sofia Wilson,2026-04-06,PRJ019,Pending Approval,1,4
+D00502,M0074,TR007717,use weekly rather than monthly reporting,P020,Ella Kim,2026-04-06,PRJ019,Active,1,10
+D00503,M0074,TR007720,proceed with the phased rollout,P016,Mia Davis,2026-04-06,PRJ019,Active,0,10
+D00504,M0074,TR007723,assign Finance as the approval owner,P040,Sofia Wilson,2026-04-06,PRJ019,Active,1,0
+D00505,M0074,TR007735,prioritize the customer-impacting defects,P029,Luke Thompson,2026-04-06,PRJ019,Active,0,1
+D00506,M0074,TR007770,keep the existing pricing model for this quarter,P050,Lily Brown,2026-04-06,PRJ019,Active,0,5
+D00507,M0074,TR007775,replace the legacy data source,P016,Mia Davis,2026-04-06,PRJ019,Active,1,13
+D00508,M0074,TR007795,escalate critical controls within 24 hours,P040,Sofia Wilson,2026-04-06,PRJ019,Active,1,1
+D00509,M0075,TR007818,escalate critical controls within 24 hours,P039,Zoey Williams,2026-04-07,PRJ006,Active,1,0
+D00510,M0075,TR007829,use weekly rather than monthly reporting,P039,Zoey Williams,2026-04-07,PRJ006,Active,0,15
+D00511,M0075,TR007830,keep the existing pricing model for this quarter,P023,Luna Anderson,2026-04-07,PRJ006,Pending Approval,1,11
+D00512,M0075,TR007855,prioritize the customer-impacting defects,P046,Ethan Kim,2026-04-07,PRJ006,Pending Approval,1,16
+D00513,M0075,TR007869,use the standardized revenue definition,P023,Luna Anderson,2026-04-07,PRJ006,Reversed,1,17
+D00514,M0075,TR007874,run the experiment for two additional weeks,P021,Lily Davis,2026-04-07,PRJ006,Active,1,9
+D00515,M0075,TR007878,proceed with the phased rollout,P013,Lily Garcia,2026-04-07,PRJ006,Active,0,16
+D00516,M0076,TR007908,use weekly rather than monthly reporting,P034,Chloe White,2026-04-08,PRJ013,Active,1,7
+D00517,M0076,TR007923,prioritize the customer-impacting defects,P050,Lily Brown,2026-04-08,PRJ013,Active,1,14
+D00518,M0076,TR007930,assign Finance as the approval owner,P034,Chloe White,2026-04-08,PRJ013,Active,1,10
+D00519,M0076,TR007939,run the experiment for two additional weeks,P038,Owen Patel,2026-04-08,PRJ013,Active,1,17
+D00520,M0076,TR007988,adopt the proposed API contract,P038,Owen Patel,2026-04-08,PRJ013,Active,1,8
+D00521,M0076,TR008009,assign Finance as the approval owner,P034,Chloe White,2026-04-08,PRJ013,Active,0,2
+D00522,M0076,TR008011,keep the existing pricing model for this quarter,P038,Owen Patel,2026-04-08,PRJ013,Active,1,4
+D00523,M0076,TR008016,assign Finance as the approval owner,P050,Lily Brown,2026-04-08,PRJ013,Active,1,9
+D00524,M0077,TR008032,replace the legacy data source,P017,Luna Garcia,2026-04-10,PRJ020,Active,1,1
+D00525,M0077,TR008033,remove duplicate approval steps,P005,James Davis,2026-04-10,PRJ020,Pending Approval,1,10
+D00526,M0077,TR008038,run the experiment for two additional weeks,P017,Luna Garcia,2026-04-10,PRJ020,Active,1,4
+D00527,M0077,TR008064,proceed with the phased rollout,P017,Luna Garcia,2026-04-10,PRJ020,Active,0,12
+D00528,M0077,TR008073,delay the release until testing is complete,P039,Zoey Williams,2026-04-10,PRJ020,Active,1,10
+D00529,M0077,TR008074,use weekly rather than monthly reporting,P005,James Davis,2026-04-10,PRJ020,Active,1,1
+D00530,M0077,TR008086,run the experiment for two additional weeks,P039,Zoey Williams,2026-04-10,PRJ020,Active,1,11
+D00531,M0077,TR008093,assign Finance as the approval owner,P039,Zoey Williams,2026-04-10,PRJ020,Reversed,0,1
+D00532,M0078,TR008105,proceed with the phased rollout,P020,Ella Kim,2026-04-11,PRJ007,Active,0,15
+D00533,M0078,TR008107,replace the legacy data source,P023,Luna Anderson,2026-04-11,PRJ007,Pending Approval,1,9
+D00534,M0078,TR008111,adopt the proposed API contract,P036,Aubrey Martinez,2026-04-11,PRJ007,Active,1,12
+D00535,M0078,TR008124,use the standardized revenue definition,P020,Ella Kim,2026-04-11,PRJ007,Active,0,11
+D00536,M0078,TR008140,proceed with the phased rollout,P012,Grace Martinez,2026-04-11,PRJ007,Active,1,10
+D00537,M0078,TR008155,replace the legacy data source,P043,Ava White,2026-04-11,PRJ007,Pending Approval,0,9
+D00538,M0078,TR008157,use weekly rather than monthly reporting,P023,Luna Anderson,2026-04-11,PRJ007,Active,1,9
+D00539,M0078,TR008160,use the standardized revenue definition,P004,Jack Johnson,2026-04-11,PRJ007,Reversed,1,11
+D00540,M0078,TR008162,use weekly rather than monthly reporting,P023,Luna Anderson,2026-04-11,PRJ007,Active,1,9
+D00541,M0078,TR008176,replace the legacy data source,P023,Luna Anderson,2026-04-11,PRJ007,Active,0,8
+D00542,M0078,TR008179,delay the release until testing is complete,P002,Benjamin Davis,2026-04-11,PRJ007,Active,0,8
+D00543,M0079,TR008200,delay the release until testing is complete,P038,Owen Patel,2026-04-12,PRJ014,Active,0,5
+D00544,M0079,TR008201,keep the existing pricing model for this quarter,P047,Sophia Perez,2026-04-12,PRJ014,Pending Approval,1,13
+D00545,M0079,TR008211,proceed with the phased rollout,P015,Hannah Brown,2026-04-12,PRJ014,Active,1,14
+D00546,M0079,TR008220,adopt the proposed API contract,P015,Hannah Brown,2026-04-12,PRJ014,Active,1,2
+D00547,M0079,TR008221,remove duplicate approval steps,P049,Camila Lee,2026-04-12,PRJ014,Active,1,17
+D00548,M0079,TR008229,adopt the proposed API contract,P047,Sophia Perez,2026-04-12,PRJ014,Active,1,12
+D00549,M0079,TR008243,use the standardized revenue definition,P027,Mason Martinez,2026-04-12,PRJ014,Active,1,2
+D00550,M0079,TR008245,replace the legacy data source,P015,Hannah Brown,2026-04-12,PRJ014,Active,1,9
+D00551,M0079,TR008269,remove duplicate approval steps,P038,Owen Patel,2026-04-12,PRJ014,Active,0,15
+D00552,M0079,TR008274,replace the legacy data source,P049,Camila Lee,2026-04-12,PRJ014,Pending Approval,1,6
+D00553,M0079,TR008279,run the experiment for two additional weeks,P048,Avery Martin,2026-04-12,PRJ014,Active,0,4
+D00554,M0080,TR008290,delay the release until testing is complete,P037,Lucas Wilson,2026-04-13,PRJ001,Active,1,15
+D00555,M0080,TR008291,replace the legacy data source,P030,Sebastian Thomas,2026-04-13,PRJ001,Reversed,0,14
+D00556,M0080,TR008312,use weekly rather than monthly reporting,P037,Lucas Wilson,2026-04-13,PRJ001,Pending Approval,1,16
+D00557,M0080,TR008317,proceed with the phased rollout,P046,Ethan Kim,2026-04-13,PRJ001,Active,1,11
+D00558,M0080,TR008348,use the standardized revenue definition,P033,Wyatt Moore,2026-04-13,PRJ001,Active,1,15
+D00559,M0080,TR008360,proceed with the phased rollout,P014,David Wilson,2026-04-13,PRJ001,Active,0,10
+D00560,M0080,TR008372,prioritize the customer-impacting defects,P037,Lucas Wilson,2026-04-13,PRJ001,Active,0,6
+D00561,M0080,TR008395,adopt the proposed API contract,P033,Wyatt Moore,2026-04-13,PRJ001,Active,1,2
+D00562,M0080,TR008403,proceed with the phased rollout,P046,Ethan Kim,2026-04-13,PRJ001,Active,1,6
+D00563,M0081,TR008426,delay the release until testing is complete,P025,Sophia Brown,2026-04-15,PRJ008,Active,1,11
+D00564,M0081,TR008482,remove duplicate approval steps,P009,Daniel Martinez,2026-04-15,PRJ008,Active,1,4
+D00565,M0081,TR008485,replace the legacy data source,P010,Aubrey Anderson,2026-04-15,PRJ008,Active,1,14
+D00566,M0081,TR008503,replace the legacy data source,P025,Sophia Brown,2026-04-15,PRJ008,Pending Approval,1,14
+D00567,M0082,TR008585,keep the existing pricing model for this quarter,P019,Scarlett Brown,2026-04-16,PRJ015,Active,1,18
+D00568,M0082,TR008600,keep the existing pricing model for this quarter,P023,Luna Anderson,2026-04-16,PRJ015,Active,0,2
+D00569,M0082,TR008603,proceed with the phased rollout,P007,Layla Davis,2026-04-16,PRJ015,Pending Approval,1,0
+D00570,M0082,TR008622,assign Finance as the approval owner,P007,Layla Davis,2026-04-16,PRJ015,Active,1,3
+D00571,M0082,TR008637,proceed with the phased rollout,P044,Noah Garcia,2026-04-16,PRJ015,Active,0,10
+D00572,M0083,TR008653,replace the legacy data source,P005,James Davis,2026-04-17,PRJ002,Active,0,5
+D00573,M0083,TR008675,escalate critical controls within 24 hours,P011,Chloe Garcia,2026-04-17,PRJ002,Active,1,9
+D00574,M0083,TR008680,escalate critical controls within 24 hours,P003,Wyatt Perez,2026-04-17,PRJ002,Active,0,1
+D00575,M0083,TR008698,escalate critical controls within 24 hours,P003,Wyatt Perez,2026-04-17,PRJ002,Active,1,8
+D00576,M0083,TR008714,delay the release until testing is complete,P040,Sofia Wilson,2026-04-17,PRJ002,Active,0,9
+D00577,M0083,TR008726,delay the release until testing is complete,P011,Chloe Garcia,2026-04-17,PRJ002,Active,1,6
+D00578,M0083,TR008732,remove duplicate approval steps,P032,Lucas Chen,2026-04-17,PRJ002,Active,1,6
+D00579,M0083,TR008742,escalate critical controls within 24 hours,P032,Lucas Chen,2026-04-17,PRJ002,Active,0,14
+D00580,M0084,TR008748,replace the legacy data source,P045,Benjamin Johnson,2026-04-18,PRJ009,Active,1,11
+D00581,M0084,TR008767,keep the existing pricing model for this quarter,P038,Owen Patel,2026-04-18,PRJ009,Reversed,1,14
+D00582,M0084,TR008773,replace the legacy data source,P032,Lucas Chen,2026-04-18,PRJ009,Active,1,18
+D00583,M0084,TR008801,assign Finance as the approval owner,P046,Ethan Kim,2026-04-18,PRJ009,Pending Approval,1,4
+D00584,M0084,TR008808,prioritize the customer-impacting defects,P046,Ethan Kim,2026-04-18,PRJ009,Active,1,16
+D00585,M0084,TR008816,remove duplicate approval steps,P049,Camila Lee,2026-04-18,PRJ009,Active,1,15
+D00586,M0084,TR008818,use the standardized revenue definition,P032,Lucas Chen,2026-04-18,PRJ009,Active,1,2
+D00587,M0084,TR008824,keep the existing pricing model for this quarter,P049,Camila Lee,2026-04-18,PRJ009,Active,1,3
+D00588,M0084,TR008831,prioritize the customer-impacting defects,P045,Benjamin Johnson,2026-04-18,PRJ009,Active,1,1
+D00589,M0084,TR008840,keep the existing pricing model for this quarter,P032,Lucas Chen,2026-04-18,PRJ009,Active,1,11
+D00590,M0085,TR008845,assign Finance as the approval owner,P049,Camila Lee,2026-04-20,PRJ016,Active,1,1
+D00591,M0085,TR008857,assign Finance as the approval owner,P040,Sofia Wilson,2026-04-20,PRJ016,Active,1,9
+D00592,M0085,TR008864,run the experiment for two additional weeks,P041,Grace Brown,2026-04-20,PRJ016,Active,1,17
+D00593,M0085,TR008887,replace the legacy data source,P049,Camila Lee,2026-04-20,PRJ016,Active,0,12
+D00594,M0085,TR008909,use the standardized revenue definition,P049,Camila Lee,2026-04-20,PRJ016,Active,1,8
+D00595,M0085,TR008911,proceed with the phased rollout,P029,Luke Thompson,2026-04-20,PRJ016,Active,1,1
+D00596,M0085,TR008913,assign Finance as the approval owner,P046,Ethan Kim,2026-04-20,PRJ016,Active,1,11
+D00597,M0085,TR008918,remove duplicate approval steps,P040,Sofia Wilson,2026-04-20,PRJ016,Active,0,15
+D00598,M0085,TR008921,run the experiment for two additional weeks,P041,Grace Brown,2026-04-20,PRJ016,Pending Approval,1,2
+D00599,M0085,TR008923,replace the legacy data source,P041,Grace Brown,2026-04-20,PRJ016,Active,1,6
+D00600,M0086,TR008958,delay the release until testing is complete,P012,Grace Martinez,2026-04-21,PRJ003,Pending Approval,1,9
+D00601,M0086,TR008959,use weekly rather than monthly reporting,P040,Sofia Wilson,2026-04-21,PRJ003,Active,1,8
+D00602,M0086,TR008966,prioritize the customer-impacting defects,P008,Henry Patel,2026-04-21,PRJ003,Pending Approval,1,18
+D00603,M0086,TR008983,run the experiment for two additional weeks,P013,Lily Garcia,2026-04-21,PRJ003,Active,1,1
+D00604,M0086,TR009015,adopt the proposed API contract,P012,Grace Martinez,2026-04-21,PRJ003,Active,1,2
+D00605,M0086,TR009032,prioritize the customer-impacting defects,P008,Henry Patel,2026-04-21,PRJ003,Pending Approval,1,9
+D00606,M0086,TR009033,assign Finance as the approval owner,P040,Sofia Wilson,2026-04-21,PRJ003,Active,1,12
+D00607,M0087,TR009044,use the standardized revenue definition,P011,Chloe Garcia,2026-04-22,PRJ010,Reversed,1,10
+D00608,M0087,TR009053,keep the existing pricing model for this quarter,P048,Avery Martin,2026-04-22,PRJ010,Active,0,11
+D00609,M0087,TR009056,replace the legacy data source,P035,Camila Perez,2026-04-22,PRJ010,Active,1,9
+D00610,M0087,TR009062,replace the legacy data source,P035,Camila Perez,2026-04-22,PRJ010,Active,1,14
+D00611,M0087,TR009101,keep the existing pricing model for this quarter,P009,Daniel Martinez,2026-04-22,PRJ010,Active,0,12
+D00612,M0087,TR009109,escalate critical controls within 24 hours,P035,Camila Perez,2026-04-22,PRJ010,Active,1,4
+D00613,M0087,TR009123,prioritize the customer-impacting defects,P011,Chloe Garcia,2026-04-22,PRJ010,Active,1,5
+D00614,M0087,TR009126,use weekly rather than monthly reporting,P035,Camila Perez,2026-04-22,PRJ010,Active,1,3
+D00615,M0087,TR009138,use the standardized revenue definition,P048,Avery Martin,2026-04-22,PRJ010,Active,1,3
+D00616,M0087,TR009139,replace the legacy data source,P011,Chloe Garcia,2026-04-22,PRJ010,Active,0,7
+D00617,M0087,TR009147,delay the release until testing is complete,P048,Avery Martin,2026-04-22,PRJ010,Active,1,8
+D00618,M0088,TR009173,escalate critical controls within 24 hours,P021,Lily Davis,2026-04-23,PRJ017,Active,1,17
+D00619,M0088,TR009182,delay the release until testing is complete,P042,Aubrey Williams,2026-04-23,PRJ017,Active,1,16
+D00620,M0088,TR009183,assign Finance as the approval owner,P043,Ava White,2026-04-23,PRJ017,Active,0,0
+D00621,M0088,TR009218,prioritize the customer-impacting defects,P043,Ava White,2026-04-23,PRJ017,Active,1,3
+D00622,M0088,TR009239,assign Finance as the approval owner,P044,Noah Garcia,2026-04-23,PRJ017,Active,1,6
+D00623,M0088,TR009245,replace the legacy data source,P006,David Brown,2026-04-23,PRJ017,Active,1,7
+D00624,M0088,TR009247,use weekly rather than monthly reporting,P021,Lily Davis,2026-04-23,PRJ017,Pending Approval,1,0
+D00625,M0089,TR009286,delay the release until testing is complete,P021,Lily Davis,2026-04-25,PRJ004,Active,1,6
+D00626,M0089,TR009294,delay the release until testing is complete,P024,Mia Anderson,2026-04-25,PRJ004,Active,1,3
+D00627,M0089,TR009331,prioritize the customer-impacting defects,P024,Mia Anderson,2026-04-25,PRJ004,Active,1,5
+D00628,M0089,TR009334,use the standardized revenue definition,P043,Ava White,2026-04-25,PRJ004,Active,1,8
+D00629,M0089,TR009339,run the experiment for two additional weeks,P035,Camila Perez,2026-04-25,PRJ004,Active,1,15
+D00630,M0090,TR009345,delay the release until testing is complete,P025,Sophia Brown,2026-04-26,PRJ011,Active,1,12
+D00631,M0090,TR009414,prioritize the customer-impacting defects,P025,Sophia Brown,2026-04-26,PRJ011,Reversed,1,7
+D00632,M0090,TR009424,remove duplicate approval steps,P026,Carter Martin,2026-04-26,PRJ011,Active,0,17
+D00633,M0090,TR009426,proceed with the phased rollout,P025,Sophia Brown,2026-04-26,PRJ011,Active,1,9
+D00634,M0090,TR009431,use the standardized revenue definition,P008,Henry Patel,2026-04-26,PRJ011,Active,0,14
+D00635,M0091,TR009450,proceed with the phased rollout,P001,Sofia Garcia,2026-04-27,PRJ018,Reversed,1,15
+D00636,M0091,TR009454,remove duplicate approval steps,P031,Zoey Martin,2026-04-27,PRJ018,Active,1,0
+D00637,M0091,TR009464,keep the existing pricing model for this quarter,P027,Mason Martinez,2026-04-27,PRJ018,Active,1,2
+D00638,M0091,TR009469,run the experiment for two additional weeks,P009,Daniel Martinez,2026-04-27,PRJ018,Active,1,17
+D00639,M0091,TR009485,escalate critical controls within 24 hours,P019,Scarlett Brown,2026-04-27,PRJ018,Active,1,1
+D00640,M0091,TR009496,proceed with the phased rollout,P001,Sofia Garcia,2026-04-27,PRJ018,Reversed,1,0
+D00641,M0091,TR009500,adopt the proposed API contract,P027,Mason Martinez,2026-04-27,PRJ018,Pending Approval,1,7
+D00642,M0091,TR009514,keep the existing pricing model for this quarter,P001,Sofia Garcia,2026-04-27,PRJ018,Active,1,12
+D00643,M0091,TR009517,remove duplicate approval steps,P019,Scarlett Brown,2026-04-27,PRJ018,Active,0,12
+D00644,M0091,TR009539,replace the legacy data source,P009,Daniel Martinez,2026-04-27,PRJ018,Pending Approval,1,12
+D00645,M0091,TR009564,escalate critical controls within 24 hours,P009,Daniel Martinez,2026-04-27,PRJ018,Active,1,16
+D00646,M0092,TR009574,escalate critical controls within 24 hours,P010,Aubrey Anderson,2026-04-28,PRJ005,Pending Approval,0,10
+D00647,M0092,TR009578,keep the existing pricing model for this quarter,P044,Noah Garcia,2026-04-28,PRJ005,Active,1,11
+D00648,M0092,TR009603,replace the legacy data source,P049,Camila Lee,2026-04-28,PRJ005,Active,1,14
+D00649,M0092,TR009617,use weekly rather than monthly reporting,P010,Aubrey Anderson,2026-04-28,PRJ005,Active,1,18
+D00650,M0092,TR009650,use the standardized revenue definition,P024,Mia Anderson,2026-04-28,PRJ005,Active,1,18
+D00651,M0093,TR009686,adopt the proposed API contract,P013,Lily Garcia,2026-04-30,PRJ012,Reversed,1,18
+D00652,M0093,TR009690,prioritize the customer-impacting defects,P026,Carter Martin,2026-04-30,PRJ012,Active,1,7
+D00653,M0093,TR009691,assign Finance as the approval owner,P003,Wyatt Perez,2026-04-30,PRJ012,Active,0,1
+D00654,M0093,TR009692,use the standardized revenue definition,P023,Luna Anderson,2026-04-30,PRJ012,Active,1,10
+D00655,M0093,TR009693,replace the legacy data source,P026,Carter Martin,2026-04-30,PRJ012,Pending Approval,0,6
+D00656,M0093,TR009695,run the experiment for two additional weeks,P026,Carter Martin,2026-04-30,PRJ012,Active,1,10
+D00657,M0093,TR009715,adopt the proposed API contract,P013,Lily Garcia,2026-04-30,PRJ012,Active,0,14
+D00658,M0093,TR009722,remove duplicate approval steps,P023,Luna Anderson,2026-04-30,PRJ012,Active,1,2
+D00659,M0093,TR009757,remove duplicate approval steps,P003,Wyatt Perez,2026-04-30,PRJ012,Active,1,0
+D00660,M0093,TR009763,replace the legacy data source,P009,Daniel Martinez,2026-04-30,PRJ012,Active,1,11
+D00661,M0093,TR009783,delay the release until testing is complete,P026,Carter Martin,2026-04-30,PRJ012,Pending Approval,0,12
+D00662,M0093,TR009790,delay the release until testing is complete,P013,Lily Garcia,2026-04-30,PRJ012,Active,1,10
+D00663,M0094,TR009808,remove duplicate approval steps,P049,Camila Lee,2026-05-01,PRJ019,Active,0,6
+D00664,M0094,TR009814,replace the legacy data source,P024,Mia Anderson,2026-05-01,PRJ019,Active,1,5
+D00665,M0094,TR009815,use the standardized revenue definition,P020,Ella Kim,2026-05-01,PRJ019,Active,0,14
+D00666,M0094,TR009829,proceed with the phased rollout,P004,Jack Johnson,2026-05-01,PRJ019,Active,1,0
+D00667,M0094,TR009873,adopt the proposed API contract,P004,Jack Johnson,2026-05-01,PRJ019,Active,1,17
+D00668,M0094,TR009883,run the experiment for two additional weeks,P014,David Wilson,2026-05-01,PRJ019,Active,1,17
+D00669,M0094,TR009913,remove duplicate approval steps,P020,Ella Kim,2026-05-01,PRJ019,Active,1,10
+D00670,M0094,TR009917,keep the existing pricing model for this quarter,P004,Jack Johnson,2026-05-01,PRJ019,Active,1,5
+D00671,M0095,TR009931,escalate critical controls within 24 hours,P049,Camila Lee,2026-05-02,PRJ006,Active,1,16
+D00672,M0095,TR009933,escalate critical controls within 24 hours,P049,Camila Lee,2026-05-02,PRJ006,Active,0,0
+D00673,M0095,TR009936,keep the existing pricing model for this quarter,P004,Jack Johnson,2026-05-02,PRJ006,Active,0,16
+D00674,M0095,TR009944,delay the release until testing is complete,P034,Chloe White,2026-05-02,PRJ006,Pending Approval,1,6
+D00675,M0095,TR009947,delay the release until testing is complete,P041,Grace Brown,2026-05-02,PRJ006,Active,1,3
+D00676,M0095,TR009953,remove duplicate approval steps,P034,Chloe White,2026-05-02,PRJ006,Active,1,3
+D00677,M0095,TR009972,delay the release until testing is complete,P019,Scarlett Brown,2026-05-02,PRJ006,Active,1,13
+D00678,M0095,TR009973,prioritize the customer-impacting defects,P041,Grace Brown,2026-05-02,PRJ006,Active,1,18
+D00679,M0095,TR009974,replace the legacy data source,P004,Jack Johnson,2026-05-02,PRJ006,Pending Approval,1,9
+D00680,M0095,TR009999,keep the existing pricing model for this quarter,P015,Hannah Brown,2026-05-02,PRJ006,Active,1,0
+D00681,M0095,TR010010,escalate critical controls within 24 hours,P015,Hannah Brown,2026-05-02,PRJ006,Active,0,17
+D00682,M0096,TR010027,run the experiment for two additional weeks,P002,Benjamin Davis,2026-05-03,PRJ013,Active,1,13
+D00683,M0096,TR010039,prioritize the customer-impacting defects,P041,Grace Brown,2026-05-03,PRJ013,Active,1,5
+D00684,M0096,TR010042,assign Finance as the approval owner,P039,Zoey Williams,2026-05-03,PRJ013,Pending Approval,1,4
+D00685,M0096,TR010045,prioritize the customer-impacting defects,P050,Lily Brown,2026-05-03,PRJ013,Active,1,12
+D00686,M0096,TR010052,escalate critical controls within 24 hours,P002,Benjamin Davis,2026-05-03,PRJ013,Active,0,6
+D00687,M0096,TR010058,remove duplicate approval steps,P002,Benjamin Davis,2026-05-03,PRJ013,Active,0,3
+D00688,M0096,TR010059,adopt the proposed API contract,P040,Sofia Wilson,2026-05-03,PRJ013,Active,1,15
+D00689,M0096,TR010062,run the experiment for two additional weeks,P040,Sofia Wilson,2026-05-03,PRJ013,Reversed,1,1
+D00690,M0096,TR010067,use weekly rather than monthly reporting,P012,Grace Martinez,2026-05-03,PRJ013,Active,1,9
+D00691,M0096,TR010097,use the standardized revenue definition,P012,Grace Martinez,2026-05-03,PRJ013,Active,1,1
+D00692,M0097,TR010141,remove duplicate approval steps,P013,Lily Garcia,2026-05-05,PRJ020,Active,1,15
+D00693,M0097,TR010191,adopt the proposed API contract,P030,Sebastian Thomas,2026-05-05,PRJ020,Active,1,12
+D00694,M0097,TR010200,escalate critical controls within 24 hours,P013,Lily Garcia,2026-05-05,PRJ020,Active,1,5
+D00695,M0098,TR010242,proceed with the phased rollout,P012,Grace Martinez,2026-05-06,PRJ007,Active,1,2
+D00696,M0098,TR010263,prioritize the customer-impacting defects,P022,Chloe Martinez,2026-05-06,PRJ007,Active,1,12
+D00697,M0098,TR010265,replace the legacy data source,P022,Chloe Martinez,2026-05-06,PRJ007,Active,1,13
+D00698,M0098,TR010285,escalate critical controls within 24 hours,P020,Ella Kim,2026-05-06,PRJ007,Active,1,7
+D00699,M0098,TR010294,prioritize the customer-impacting defects,P028,Luke Perez,2026-05-06,PRJ007,Reversed,1,4
+D00700,M0098,TR010297,adopt the proposed API contract,P046,Ethan Kim,2026-05-06,PRJ007,Active,1,10
+D00701,M0098,TR010299,keep the existing pricing model for this quarter,P046,Ethan Kim,2026-05-06,PRJ007,Active,0,6
+D00702,M0098,TR010304,prioritize the customer-impacting defects,P037,Lucas Wilson,2026-05-06,PRJ007,Active,1,9
+D00703,M0098,TR010318,assign Finance as the approval owner,P046,Ethan Kim,2026-05-06,PRJ007,Active,0,8
+D00704,M0098,TR010323,delay the release until testing is complete,P003,Wyatt Perez,2026-05-06,PRJ007,Active,1,10
+D00705,M0098,TR010335,delay the release until testing is complete,P012,Grace Martinez,2026-05-06,PRJ007,Active,1,11
+D00706,M0099,TR010347,proceed with the phased rollout,P043,Ava White,2026-05-07,PRJ014,Active,1,6
+D00707,M0099,TR010363,delay the release until testing is complete,P043,Ava White,2026-05-07,PRJ014,Active,0,16
+D00708,M0099,TR010384,assign Finance as the approval owner,P016,Mia Davis,2026-05-07,PRJ014,Active,1,18
+D00709,M0099,TR010392,prioritize the customer-impacting defects,P013,Lily Garcia,2026-05-07,PRJ014,Active,0,7
+D00710,M0099,TR010394,use the standardized revenue definition,P023,Luna Anderson,2026-05-07,PRJ014,Active,0,15
+D00711,M0099,TR010416,assign Finance as the approval owner,P043,Ava White,2026-05-07,PRJ014,Active,0,13
+D00712,M0099,TR010428,use the standardized revenue definition,P039,Zoey Williams,2026-05-07,PRJ014,Active,1,2
+D00713,M0099,TR010434,proceed with the phased rollout,P038,Owen Patel,2026-05-07,PRJ014,Active,1,1
+D00714,M0100,TR010465,adopt the proposed API contract,P022,Chloe Martinez,2026-05-08,PRJ001,Active,1,14
+D00715,M0100,TR010472,use weekly rather than monthly reporting,P009,Daniel Martinez,2026-05-08,PRJ001,Pending Approval,1,6
+D00716,M0100,TR010479,replace the legacy data source,P007,Layla Davis,2026-05-08,PRJ001,Active,1,8
+D00717,M0100,TR010490,proceed with the phased rollout,P014,David Wilson,2026-05-08,PRJ001,Active,1,7
+D00718,M0100,TR010496,assign Finance as the approval owner,P007,Layla Davis,2026-05-08,PRJ001,Active,1,8
+D00719,M0101,TR010546,escalate critical controls within 24 hours,P025,Sophia Brown,2026-05-10,PRJ008,Active,1,9
+D00720,M0101,TR010559,escalate critical controls within 24 hours,P033,Wyatt Moore,2026-05-10,PRJ008,Active,1,8
+D00721,M0101,TR010612,use weekly rather than monthly reporting,P033,Wyatt Moore,2026-05-10,PRJ008,Active,1,1
+D00722,M0101,TR010641,prioritize the customer-impacting defects,P025,Sophia Brown,2026-05-10,PRJ008,Active,1,0
+D00723,M0102,TR010656,adopt the proposed API contract,P041,Grace Brown,2026-05-11,PRJ015,Reversed,1,4
+D00724,M0102,TR010688,prioritize the customer-impacting defects,P041,Grace Brown,2026-05-11,PRJ015,Active,1,18
+D00725,M0102,TR010736,prioritize the customer-impacting defects,P041,Grace Brown,2026-05-11,PRJ015,Pending Approval,1,7
+D00726,M0102,TR010753,adopt the proposed API contract,P028,Luke Perez,2026-05-11,PRJ015,Active,1,9
+D00727,M0102,TR010763,keep the existing pricing model for this quarter,P022,Chloe Martinez,2026-05-11,PRJ015,Active,0,15
+D00728,M0103,TR010770,delay the release until testing is complete,P009,Daniel Martinez,2026-05-12,PRJ002,Active,1,13
+D00729,M0103,TR010787,replace the legacy data source,P011,Chloe Garcia,2026-05-12,PRJ002,Active,1,16
+D00730,M0103,TR010795,use weekly rather than monthly reporting,P005,James Davis,2026-05-12,PRJ002,Active,1,14
+D00731,M0103,TR010814,use the standardized revenue definition,P005,James Davis,2026-05-12,PRJ002,Active,0,15
+D00732,M0103,TR010831,escalate critical controls within 24 hours,P005,James Davis,2026-05-12,PRJ002,Active,1,4
+D00733,M0103,TR010854,keep the existing pricing model for this quarter,P003,Wyatt Perez,2026-05-12,PRJ002,Pending Approval,1,0
+D00734,M0103,TR010855,use weekly rather than monthly reporting,P011,Chloe Garcia,2026-05-12,PRJ002,Active,1,6
+D00735,M0104,TR010861,proceed with the phased rollout,P010,Aubrey Anderson,2026-05-13,PRJ009,Active,1,4
+D00736,M0104,TR010892,assign Finance as the approval owner,P039,Zoey Williams,2026-05-13,PRJ009,Pending Approval,1,0
+D00737,M0104,TR010926,replace the legacy data source,P010,Aubrey Anderson,2026-05-13,PRJ009,Active,1,3
+D00738,M0104,TR010943,keep the existing pricing model for this quarter,P037,Lucas Wilson,2026-05-13,PRJ009,Active,1,12
+D00739,M0104,TR010949,delay the release until testing is complete,P037,Lucas Wilson,2026-05-13,PRJ009,Active,1,7
+D00740,M0104,TR010962,escalate critical controls within 24 hours,P033,Wyatt Moore,2026-05-13,PRJ009,Active,1,8
+D00741,M0105,TR010965,assign Finance as the approval owner,P004,Jack Johnson,2026-05-15,PRJ016,Active,0,0
+D00742,M0105,TR010971,replace the legacy data source,P041,Grace Brown,2026-05-15,PRJ016,Active,1,7
+D00743,M0105,TR010981,escalate critical controls within 24 hours,P044,Noah Garcia,2026-05-15,PRJ016,Active,1,1
+D00744,M0105,TR011027,use weekly rather than monthly reporting,P004,Jack Johnson,2026-05-15,PRJ016,Active,1,14
+D00745,M0105,TR011028,replace the legacy data source,P025,Sophia Brown,2026-05-15,PRJ016,Active,1,12
+D00746,M0105,TR011029,use the standardized revenue definition,P018,Owen Thomas,2026-05-15,PRJ016,Pending Approval,0,10
+D00747,M0105,TR011033,proceed with the phased rollout,P041,Grace Brown,2026-05-15,PRJ016,Active,1,14
+D00748,M0105,TR011050,adopt the proposed API contract,P041,Grace Brown,2026-05-15,PRJ016,Active,1,13
+D00749,M0106,TR011052,replace the legacy data source,P008,Henry Patel,2026-05-16,PRJ003,Active,1,8
+D00750,M0106,TR011054,adopt the proposed API contract,P016,Mia Davis,2026-05-16,PRJ003,Active,1,16
+D00751,M0106,TR011076,delay the release until testing is complete,P001,Sofia Garcia,2026-05-16,PRJ003,Active,1,2
+D00752,M0106,TR011095,proceed with the phased rollout,P001,Sofia Garcia,2026-05-16,PRJ003,Active,0,13
+D00753,M0106,TR011099,keep the existing pricing model for this quarter,P016,Mia Davis,2026-05-16,PRJ003,Active,0,11
+D00754,M0106,TR011103,run the experiment for two additional weeks,P005,James Davis,2026-05-16,PRJ003,Active,1,12
+D00755,M0106,TR011114,replace the legacy data source,P008,Henry Patel,2026-05-16,PRJ003,Active,1,1
+D00756,M0106,TR011140,remove duplicate approval steps,P004,Jack Johnson,2026-05-16,PRJ003,Active,1,7
+D00757,M0106,TR011156,adopt the proposed API contract,P004,Jack Johnson,2026-05-16,PRJ003,Active,1,10
+D00758,M0107,TR011198,remove duplicate approval steps,P028,Luke Perez,2026-05-17,PRJ010,Active,1,4
+D00759,M0107,TR011217,proceed with the phased rollout,P050,Lily Brown,2026-05-17,PRJ010,Active,0,8
+D00760,M0107,TR011220,prioritize the customer-impacting defects,P035,Camila Perez,2026-05-17,PRJ010,Active,1,7
+D00761,M0107,TR011242,prioritize the customer-impacting defects,P050,Lily Brown,2026-05-17,PRJ010,Active,0,15
+D00762,M0108,TR011250,remove duplicate approval steps,P011,Chloe Garcia,2026-05-18,PRJ017,Active,1,12
+D00763,M0108,TR011266,escalate critical controls within 24 hours,P026,Carter Martin,2026-05-18,PRJ017,Active,1,8
+D00764,M0108,TR011269,use weekly rather than monthly reporting,P038,Owen Patel,2026-05-18,PRJ017,Active,0,6
+D00765,M0108,TR011272,prioritize the customer-impacting defects,P037,Lucas Wilson,2026-05-18,PRJ017,Active,1,3
+D00766,M0108,TR011294,escalate critical controls within 24 hours,P027,Mason Martinez,2026-05-18,PRJ017,Active,1,18
+D00767,M0108,TR011312,delay the release until testing is complete,P032,Lucas Chen,2026-05-18,PRJ017,Active,0,11
+D00768,M0108,TR011313,proceed with the phased rollout,P046,Ethan Kim,2026-05-18,PRJ017,Active,0,11
+D00769,M0108,TR011314,replace the legacy data source,P026,Carter Martin,2026-05-18,PRJ017,Active,0,16
+D00770,M0108,TR011319,assign Finance as the approval owner,P037,Lucas Wilson,2026-05-18,PRJ017,Pending Approval,0,18
+D00771,M0108,TR011324,prioritize the customer-impacting defects,P010,Aubrey Anderson,2026-05-18,PRJ017,Active,1,11
+D00772,M0108,TR011347,prioritize the customer-impacting defects,P032,Lucas Chen,2026-05-18,PRJ017,Active,1,11
+D00773,M0109,TR011362,remove duplicate approval steps,P045,Benjamin Johnson,2026-05-20,PRJ004,Pending Approval,1,15
+D00774,M0109,TR011365,remove duplicate approval steps,P018,Owen Thomas,2026-05-20,PRJ004,Active,1,15
+D00775,M0109,TR011366,keep the existing pricing model for this quarter,P045,Benjamin Johnson,2026-05-20,PRJ004,Active,1,9
+D00776,M0109,TR011391,proceed with the phased rollout,P045,Benjamin Johnson,2026-05-20,PRJ004,Active,1,17
+D00777,M0109,TR011423,use the standardized revenue definition,P037,Lucas Wilson,2026-05-20,PRJ004,Pending Approval,0,8
+D00778,M0110,TR011497,use weekly rather than monthly reporting,P024,Mia Anderson,2026-05-21,PRJ011,Active,1,12
+D00779,M0110,TR011534,escalate critical controls within 24 hours,P008,Henry Patel,2026-05-21,PRJ011,Pending Approval,1,1
+D00780,M0110,TR011557,remove duplicate approval steps,P046,Ethan Kim,2026-05-21,PRJ011,Active,0,18
+D00781,M0110,TR011564,proceed with the phased rollout,P046,Ethan Kim,2026-05-21,PRJ011,Active,1,18
+D00782,M0111,TR011584,remove duplicate approval steps,P006,David Brown,2026-05-22,PRJ018,Active,1,4
+D00783,M0111,TR011597,run the experiment for two additional weeks,P002,Benjamin Davis,2026-05-22,PRJ018,Active,1,12
+D00784,M0111,TR011607,use the standardized revenue definition,P047,Sophia Perez,2026-05-22,PRJ018,Active,0,11
+D00785,M0111,TR011617,prioritize the customer-impacting defects,P027,Mason Martinez,2026-05-22,PRJ018,Active,1,14
+D00786,M0111,TR011622,keep the existing pricing model for this quarter,P021,Lily Davis,2026-05-22,PRJ018,Active,1,3
+D00787,M0111,TR011625,escalate critical controls within 24 hours,P027,Mason Martinez,2026-05-22,PRJ018,Pending Approval,1,3
+D00788,M0111,TR011627,adopt the proposed API contract,P021,Lily Davis,2026-05-22,PRJ018,Active,1,5
+D00789,M0111,TR011642,replace the legacy data source,P006,David Brown,2026-05-22,PRJ018,Pending Approval,1,15
+D00790,M0111,TR011650,assign Finance as the approval owner,P027,Mason Martinez,2026-05-22,PRJ018,Active,1,3
+D00791,M0111,TR011653,keep the existing pricing model for this quarter,P021,Lily Davis,2026-05-22,PRJ018,Pending Approval,0,8
+D00792,M0112,TR011667,adopt the proposed API contract,P002,Benjamin Davis,2026-05-23,PRJ005,Reversed,1,9
+D00793,M0112,TR011671,use the standardized revenue definition,P020,Ella Kim,2026-05-23,PRJ005,Active,1,13
+D00794,M0112,TR011694,prioritize the customer-impacting defects,P002,Benjamin Davis,2026-05-23,PRJ005,Active,1,6
+D00795,M0112,TR011706,keep the existing pricing model for this quarter,P018,Owen Thomas,2026-05-23,PRJ005,Active,1,8
+D00796,M0112,TR011707,delay the release until testing is complete,P050,Lily Brown,2026-05-23,PRJ005,Active,0,0
+D00797,M0112,TR011719,proceed with the phased rollout,P008,Henry Patel,2026-05-23,PRJ005,Active,1,18
+D00798,M0113,TR011764,run the experiment for two additional weeks,P045,Benjamin Johnson,2026-05-25,PRJ012,Active,0,16
+D00799,M0113,TR011766,adopt the proposed API contract,P029,Luke Thompson,2026-05-25,PRJ012,Pending Approval,1,16
+D00800,M0113,TR011774,adopt the proposed API contract,P047,Sophia Perez,2026-05-25,PRJ012,Pending Approval,0,8
+D00801,M0113,TR011799,replace the legacy data source,P003,Wyatt Perez,2026-05-25,PRJ012,Active,1,12
+D00802,M0113,TR011801,run the experiment for two additional weeks,P047,Sophia Perez,2026-05-25,PRJ012,Active,1,0
+D00803,M0113,TR011808,assign Finance as the approval owner,P003,Wyatt Perez,2026-05-25,PRJ012,Active,1,13
+D00804,M0113,TR011809,use weekly rather than monthly reporting,P045,Benjamin Johnson,2026-05-25,PRJ012,Active,1,0
+D00805,M0113,TR011821,replace the legacy data source,P029,Luke Thompson,2026-05-25,PRJ012,Active,1,4
+D00806,M0113,TR011859,remove duplicate approval steps,P045,Benjamin Johnson,2026-05-25,PRJ012,Active,1,16
+D00807,M0114,TR011881,replace the legacy data source,P032,Lucas Chen,2026-05-26,PRJ019,Active,1,11
+D00808,M0114,TR011886,use the standardized revenue definition,P031,Zoey Martin,2026-05-26,PRJ019,Active,1,3
+D00809,M0114,TR011889,replace the legacy data source,P009,Daniel Martinez,2026-05-26,PRJ019,Pending Approval,0,6
+D00810,M0114,TR011897,escalate critical controls within 24 hours,P031,Zoey Martin,2026-05-26,PRJ019,Active,0,1
+D00811,M0114,TR011906,adopt the proposed API contract,P023,Luna Anderson,2026-05-26,PRJ019,Active,1,0
+D00812,M0114,TR011907,assign Finance as the approval owner,P011,Chloe Garcia,2026-05-26,PRJ019,Reversed,1,6
+D00813,M0114,TR011910,prioritize the customer-impacting defects,P031,Zoey Martin,2026-05-26,PRJ019,Active,1,12
+D00814,M0114,TR011913,escalate critical controls within 24 hours,P049,Camila Lee,2026-05-26,PRJ019,Active,0,5
+D00815,M0114,TR011933,replace the legacy data source,P025,Sophia Brown,2026-05-26,PRJ019,Active,1,10
+D00816,M0114,TR011935,proceed with the phased rollout,P008,Henry Patel,2026-05-26,PRJ019,Active,1,15
+D00817,M0114,TR011994,delay the release until testing is complete,P032,Lucas Chen,2026-05-26,PRJ019,Active,1,18
+D00818,M0115,TR012008,use weekly rather than monthly reporting,P021,Lily Davis,2026-05-27,PRJ006,Active,0,2
+D00819,M0115,TR012014,prioritize the customer-impacting defects,P045,Benjamin Johnson,2026-05-27,PRJ006,Active,1,17
+D00820,M0115,TR012050,proceed with the phased rollout,P031,Zoey Martin,2026-05-27,PRJ006,Pending Approval,0,13
+D00821,M0115,TR012066,replace the legacy data source,P021,Lily Davis,2026-05-27,PRJ006,Active,1,12
+D00822,M0115,TR012070,proceed with the phased rollout,P037,Lucas Wilson,2026-05-27,PRJ006,Active,1,16
+D00823,M0115,TR012087,keep the existing pricing model for this quarter,P015,Hannah Brown,2026-05-27,PRJ006,Active,1,15
+D00824,M0116,TR012118,use weekly rather than monthly reporting,P042,Aubrey Williams,2026-05-28,PRJ013,Active,0,9
+D00825,M0116,TR012166,adopt the proposed API contract,P042,Aubrey Williams,2026-05-28,PRJ013,Active,0,4
+D00826,M0116,TR012184,use the standardized revenue definition,P009,Daniel Martinez,2026-05-28,PRJ013,Active,1,4
+D00827,M0116,TR012200,proceed with the phased rollout,P050,Lily Brown,2026-05-28,PRJ013,Active,1,10
+D00828,M0117,TR012220,escalate critical controls within 24 hours,P003,Wyatt Perez,2026-05-30,PRJ020,Reversed,1,9
+D00829,M0117,TR012227,use weekly rather than monthly reporting,P021,Lily Davis,2026-05-30,PRJ020,Active,0,10
+D00830,M0117,TR012245,proceed with the phased rollout,P045,Benjamin Johnson,2026-05-30,PRJ020,Active,1,9
+D00831,M0117,TR012254,prioritize the customer-impacting defects,P045,Benjamin Johnson,2026-05-30,PRJ020,Active,1,17
+D00832,M0117,TR012270,use the standardized revenue definition,P032,Lucas Chen,2026-05-30,PRJ020,Active,1,18
+D00833,M0117,TR012285,keep the existing pricing model for this quarter,P032,Lucas Chen,2026-05-30,PRJ020,Active,1,17
+D00834,M0117,TR012301,prioritize the customer-impacting defects,P023,Luna Anderson,2026-05-30,PRJ020,Active,1,16
+D00835,M0118,TR012321,replace the legacy data source,P005,James Davis,2026-05-31,PRJ007,Active,1,16
+D00836,M0118,TR012334,replace the legacy data source,P038,Owen Patel,2026-05-31,PRJ007,Active,0,12
+D00837,M0118,TR012346,escalate critical controls within 24 hours,P016,Mia Davis,2026-05-31,PRJ007,Active,1,4
+D00838,M0118,TR012361,escalate critical controls within 24 hours,P049,Camila Lee,2026-05-31,PRJ007,Active,1,14
+D00839,M0118,TR012373,assign Finance as the approval owner,P005,James Davis,2026-05-31,PRJ007,Active,0,9
+D00840,M0118,TR012379,assign Finance as the approval owner,P038,Owen Patel,2026-05-31,PRJ007,Active,1,2
+D00841,M0118,TR012404,remove duplicate approval steps,P049,Camila Lee,2026-05-31,PRJ007,Active,1,18
+D00842,M0119,TR012446,assign Finance as the approval owner,P015,Hannah Brown,2026-06-01,PRJ014,Active,0,12
+D00843,M0119,TR012458,use weekly rather than monthly reporting,P027,Mason Martinez,2026-06-01,PRJ014,Reversed,0,12
+D00844,M0119,TR012464,delay the release until testing is complete,P027,Mason Martinez,2026-06-01,PRJ014,Active,1,18
+D00845,M0119,TR012483,proceed with the phased rollout,P035,Camila Perez,2026-06-01,PRJ014,Active,0,17
+D00846,M0119,TR012544,escalate critical controls within 24 hours,P015,Hannah Brown,2026-06-01,PRJ014,Active,1,6
+D00847,M0119,TR012545,replace the legacy data source,P035,Camila Perez,2026-06-01,PRJ014,Active,0,9
+D00848,M0119,TR012547,replace the legacy data source,P023,Luna Anderson,2026-06-01,PRJ014,Active,1,9
+D00849,M0120,TR012575,run the experiment for two additional weeks,P011,Chloe Garcia,2026-06-02,PRJ001,Active,1,12
+D00850,M0120,TR012577,run the experiment for two additional weeks,P006,David Brown,2026-06-02,PRJ001,Active,1,17
+D00851,M0120,TR012579,escalate critical controls within 24 hours,P031,Zoey Martin,2026-06-02,PRJ001,Active,1,18
+D00852,M0120,TR012583,proceed with the phased rollout,P021,Lily Davis,2026-06-02,PRJ001,Active,0,0
+D00853,M0120,TR012587,replace the legacy data source,P021,Lily Davis,2026-06-02,PRJ001,Active,1,3
+D00854,M0120,TR012592,prioritize the customer-impacting defects,P006,David Brown,2026-06-02,PRJ001,Active,1,17
+D00855,M0120,TR012605,use the standardized revenue definition,P006,David Brown,2026-06-02,PRJ001,Active,1,6
+D00856,M0120,TR012617,prioritize the customer-impacting defects,P031,Zoey Martin,2026-06-02,PRJ001,Active,1,0
+D00857,M0120,TR012634,use weekly rather than monthly reporting,P021,Lily Davis,2026-06-02,PRJ001,Active,1,4
+D00858,M0121,TR012651,delay the release until testing is complete,P047,Sophia Perez,2026-06-04,PRJ008,Pending Approval,1,7
+D00859,M0121,TR012659,remove duplicate approval steps,P041,Grace Brown,2026-06-04,PRJ008,Active,0,8
+D00860,M0121,TR012670,prioritize the customer-impacting defects,P047,Sophia Perez,2026-06-04,PRJ008,Active,0,4
+D00861,M0121,TR012742,use weekly rather than monthly reporting,P047,Sophia Perez,2026-06-04,PRJ008,Active,1,8
+D00862,M0122,TR012790,replace the legacy data source,P033,Wyatt Moore,2026-06-05,PRJ015,Active,0,7
+D00863,M0122,TR012793,keep the existing pricing model for this quarter,P033,Wyatt Moore,2026-06-05,PRJ015,Active,0,0
+D00864,M0122,TR012794,prioritize the customer-impacting defects,P046,Ethan Kim,2026-06-05,PRJ015,Active,1,14
+D00865,M0123,TR012880,run the experiment for two additional weeks,P017,Luna Garcia,2026-06-06,PRJ002,Active,1,3
+D00866,M0123,TR012907,escalate critical controls within 24 hours,P050,Lily Brown,2026-06-06,PRJ002,Pending Approval,1,11
+D00867,M0123,TR012918,remove duplicate approval steps,P011,Chloe Garcia,2026-06-06,PRJ002,Active,1,4
+D00868,M0123,TR012926,run the experiment for two additional weeks,P011,Chloe Garcia,2026-06-06,PRJ002,Pending Approval,1,2
+D00869,M0123,TR012932,use weekly rather than monthly reporting,P037,Lucas Wilson,2026-06-06,PRJ002,Active,1,12
+D00870,M0123,TR012942,keep the existing pricing model for this quarter,P017,Luna Garcia,2026-06-06,PRJ002,Active,1,3
+D00871,M0123,TR012943,use the standardized revenue definition,P013,Lily Garcia,2026-06-06,PRJ002,Active,1,16
+D00872,M0124,TR012980,proceed with the phased rollout,P049,Camila Lee,2026-06-07,PRJ009,Pending Approval,0,1
+D00873,M0124,TR013006,replace the legacy data source,P045,Benjamin Johnson,2026-06-07,PRJ009,Active,1,14
+D00874,M0124,TR013018,use the standardized revenue definition,P040,Sofia Wilson,2026-06-07,PRJ009,Pending Approval,1,10
+D00875,M0124,TR013020,run the experiment for two additional weeks,P030,Sebastian Thomas,2026-06-07,PRJ009,Reversed,1,0
+D00876,M0124,TR013030,remove duplicate approval steps,P006,David Brown,2026-06-07,PRJ009,Active,1,1
+D00877,M0124,TR013032,run the experiment for two additional weeks,P049,Camila Lee,2026-06-07,PRJ009,Active,1,12
+D00878,M0124,TR013044,remove duplicate approval steps,P006,David Brown,2026-06-07,PRJ009,Active,0,11
+D00879,M0125,TR013074,keep the existing pricing model for this quarter,P028,Luke Perez,2026-06-09,PRJ016,Active,0,5
+D00880,M0125,TR013080,proceed with the phased rollout,P045,Benjamin Johnson,2026-06-09,PRJ016,Pending Approval,1,1
+D00881,M0125,TR013095,prioritize the customer-impacting defects,P045,Benjamin Johnson,2026-06-09,PRJ016,Active,1,17
+D00882,M0125,TR013116,use the standardized revenue definition,P041,Grace Brown,2026-06-09,PRJ016,Active,1,2
+D00883,M0125,TR013125,use weekly rather than monthly reporting,P028,Luke Perez,2026-06-09,PRJ016,Pending Approval,0,15
+D00884,M0125,TR013127,delay the release until testing is complete,P045,Benjamin Johnson,2026-06-09,PRJ016,Active,1,5
+D00885,M0126,TR013150,escalate critical controls within 24 hours,P022,Chloe Martinez,2026-06-10,PRJ003,Active,1,5
+D00886,M0126,TR013154,replace the legacy data source,P038,Owen Patel,2026-06-10,PRJ003,Active,1,12
+D00887,M0126,TR013159,assign Finance as the approval owner,P022,Chloe Martinez,2026-06-10,PRJ003,Active,0,6
+D00888,M0126,TR013180,run the experiment for two additional weeks,P023,Luna Anderson,2026-06-10,PRJ003,Active,1,15
+D00889,M0126,TR013182,remove duplicate approval steps,P023,Luna Anderson,2026-06-10,PRJ003,Active,1,18
+D00890,M0126,TR013191,prioritize the customer-impacting defects,P038,Owen Patel,2026-06-10,PRJ003,Pending Approval,1,18
+D00891,M0126,TR013207,remove duplicate approval steps,P008,Henry Patel,2026-06-10,PRJ003,Active,0,13
+D00892,M0127,TR013241,replace the legacy data source,P050,Lily Brown,2026-06-11,PRJ010,Active,1,9
+D00893,M0127,TR013242,prioritize the customer-impacting defects,P029,Luke Thompson,2026-06-11,PRJ010,Active,1,9
+D00894,M0127,TR013257,delay the release until testing is complete,P050,Lily Brown,2026-06-11,PRJ010,Active,1,10
+D00895,M0127,TR013259,delay the release until testing is complete,P019,Scarlett Brown,2026-06-11,PRJ010,Pending Approval,1,5
+D00896,M0127,TR013288,assign Finance as the approval owner,P029,Luke Thompson,2026-06-11,PRJ010,Active,1,3
+D00897,M0127,TR013298,prioritize the customer-impacting defects,P019,Scarlett Brown,2026-06-11,PRJ010,Pending Approval,1,10
+D00898,M0128,TR013339,use weekly rather than monthly reporting,P041,Grace Brown,2026-06-12,PRJ017,Active,0,18
+D00899,M0128,TR013369,prioritize the customer-impacting defects,P020,Ella Kim,2026-06-12,PRJ017,Pending Approval,1,17
+D00900,M0128,TR013383,prioritize the customer-impacting defects,P046,Ethan Kim,2026-06-12,PRJ017,Active,1,7
+D00901,M0128,TR013394,run the experiment for two additional weeks,P020,Ella Kim,2026-06-12,PRJ017,Active,0,5
+D00902,M0128,TR013428,prioritize the customer-impacting defects,P041,Grace Brown,2026-06-12,PRJ017,Active,1,17
+D00903,M0128,TR013431,keep the existing pricing model for this quarter,P020,Ella Kim,2026-06-12,PRJ017,Reversed,1,5
+D00904,M0129,TR013439,remove duplicate approval steps,P037,Lucas Wilson,2026-06-14,PRJ004,Active,0,5
+D00905,M0129,TR013485,delay the release until testing is complete,P010,Aubrey Anderson,2026-06-14,PRJ004,Active,1,8
+D00906,M0129,TR013486,delay the release until testing is complete,P021,Lily Davis,2026-06-14,PRJ004,Active,1,4
+D00907,M0129,TR013490,prioritize the customer-impacting defects,P029,Luke Thompson,2026-06-14,PRJ004,Active,1,8
+D00908,M0129,TR013495,adopt the proposed API contract,P010,Aubrey Anderson,2026-06-14,PRJ004,Active,1,14
+D00909,M0129,TR013496,use weekly rather than monthly reporting,P010,Aubrey Anderson,2026-06-14,PRJ004,Pending Approval,0,15
+D00910,M0129,TR013498,adopt the proposed API contract,P037,Lucas Wilson,2026-06-14,PRJ004,Active,1,4
+D00911,M0129,TR013501,use weekly rather than monthly reporting,P037,Lucas Wilson,2026-06-14,PRJ004,Active,0,5
+D00912,M0129,TR013518,adopt the proposed API contract,P029,Luke Thompson,2026-06-14,PRJ004,Pending Approval,0,5
+D00913,M0129,TR013531,replace the legacy data source,P037,Lucas Wilson,2026-06-14,PRJ004,Active,1,15
+D00914,M0129,TR013548,run the experiment for two additional weeks,P010,Aubrey Anderson,2026-06-14,PRJ004,Active,1,7
+D00915,M0129,TR013551,remove duplicate approval steps,P021,Lily Davis,2026-06-14,PRJ004,Active,0,12
+D00916,M0130,TR013559,delay the release until testing is complete,P014,David Wilson,2026-06-15,PRJ011,Active,1,17
+D00917,M0130,TR013586,keep the existing pricing model for this quarter,P010,Aubrey Anderson,2026-06-15,PRJ011,Pending Approval,1,12
+D00918,M0130,TR013594,use the standardized revenue definition,P010,Aubrey Anderson,2026-06-15,PRJ011,Active,1,11
+D00919,M0130,TR013626,remove duplicate approval steps,P014,David Wilson,2026-06-15,PRJ011,Active,1,7
+D00920,M0130,TR013630,escalate critical controls within 24 hours,P032,Lucas Chen,2026-06-15,PRJ011,Active,1,2
+D00921,M0130,TR013634,remove duplicate approval steps,P050,Lily Brown,2026-06-15,PRJ011,Active,1,15
+D00922,M0130,TR013637,replace the legacy data source,P015,Hannah Brown,2026-06-15,PRJ011,Active,0,14
+D00923,M0130,TR013654,remove duplicate approval steps,P044,Noah Garcia,2026-06-15,PRJ011,Active,1,13
+D00924,M0131,TR013684,run the experiment for two additional weeks,P045,Benjamin Johnson,2026-06-16,PRJ018,Active,1,2
+D00925,M0131,TR013699,delay the release until testing is complete,P019,Scarlett Brown,2026-06-16,PRJ018,Active,0,0
+D00926,M0131,TR013703,adopt the proposed API contract,P003,Wyatt Perez,2026-06-16,PRJ018,Active,1,16
+D00927,M0131,TR013741,use weekly rather than monthly reporting,P033,Wyatt Moore,2026-06-16,PRJ018,Pending Approval,0,16
+D00928,M0132,TR013767,proceed with the phased rollout,P026,Carter Martin,2026-06-17,PRJ005,Active,1,8
+D00929,M0132,TR013778,proceed with the phased rollout,P042,Aubrey Williams,2026-06-17,PRJ005,Pending Approval,0,8
+D00930,M0132,TR013786,remove duplicate approval steps,P003,Wyatt Perez,2026-06-17,PRJ005,Active,0,12
+D00931,M0132,TR013803,use weekly rather than monthly reporting,P042,Aubrey Williams,2026-06-17,PRJ005,Active,0,10
+D00932,M0132,TR013818,proceed with the phased rollout,P026,Carter Martin,2026-06-17,PRJ005,Active,1,12
+D00933,M0132,TR013846,escalate critical controls within 24 hours,P003,Wyatt Perez,2026-06-17,PRJ005,Active,1,6
+D00934,M0132,TR013856,prioritize the customer-impacting defects,P026,Carter Martin,2026-06-17,PRJ005,Active,1,11
+D00935,M0133,TR013871,use the standardized revenue definition,P006,David Brown,2026-06-19,PRJ012,Active,1,13
+D00936,M0133,TR013873,escalate critical controls within 24 hours,P006,David Brown,2026-06-19,PRJ012,Active,1,7
+D00937,M0133,TR013883,delay the release until testing is complete,P028,Luke Perez,2026-06-19,PRJ012,Active,1,1
+D00938,M0133,TR013894,adopt the proposed API contract,P042,Aubrey Williams,2026-06-19,PRJ012,Active,1,18
+D00939,M0133,TR013902,run the experiment for two additional weeks,P042,Aubrey Williams,2026-06-19,PRJ012,Active,1,18
+D00940,M0133,TR013965,remove duplicate approval steps,P005,James Davis,2026-06-19,PRJ012,Pending Approval,0,12
+D00941,M0134,TR013991,proceed with the phased rollout,P025,Sophia Brown,2026-06-20,PRJ019,Active,1,13
+D00942,M0134,TR013994,run the experiment for two additional weeks,P024,Mia Anderson,2026-06-20,PRJ019,Active,1,4
+D00943,M0134,TR013997,remove duplicate approval steps,P024,Mia Anderson,2026-06-20,PRJ019,Active,1,3
+D00944,M0134,TR014004,proceed with the phased rollout,P030,Sebastian Thomas,2026-06-20,PRJ019,Active,1,6
+D00945,M0134,TR014011,proceed with the phased rollout,P004,Jack Johnson,2026-06-20,PRJ019,Active,1,4
+D00946,M0134,TR014012,use weekly rather than monthly reporting,P016,Mia Davis,2026-06-20,PRJ019,Active,1,14
+D00947,M0134,TR014015,delay the release until testing is complete,P002,Benjamin Davis,2026-06-20,PRJ019,Active,1,1
+D00948,M0134,TR014025,delay the release until testing is complete,P002,Benjamin Davis,2026-06-20,PRJ019,Active,1,8
+D00949,M0134,TR014034,prioritize the customer-impacting defects,P024,Mia Anderson,2026-06-20,PRJ019,Active,0,11
+D00950,M0134,TR014056,run the experiment for two additional weeks,P016,Mia Davis,2026-06-20,PRJ019,Active,1,17
+D00951,M0134,TR014061,adopt the proposed API contract,P002,Benjamin Davis,2026-06-20,PRJ019,Active,1,13
+D00952,M0134,TR014063,use weekly rather than monthly reporting,P030,Sebastian Thomas,2026-06-20,PRJ019,Active,1,6
+D00953,M0134,TR014074,delay the release until testing is complete,P016,Mia Davis,2026-06-20,PRJ019,Active,1,7
+D00954,M0134,TR014082,run the experiment for two additional weeks,P002,Benjamin Davis,2026-06-20,PRJ019,Active,1,0
+D00955,M0134,TR014085,assign Finance as the approval owner,P003,Wyatt Perez,2026-06-20,PRJ019,Pending Approval,0,3
+D00956,M0134,TR014090,remove duplicate approval steps,P003,Wyatt Perez,2026-06-20,PRJ019,Active,1,5
+D00957,M0135,TR014103,assign Finance as the approval owner,P017,Luna Garcia,2026-06-21,PRJ006,Pending Approval,0,17
+D00958,M0135,TR014104,run the experiment for two additional weeks,P025,Sophia Brown,2026-06-21,PRJ006,Active,1,13
+D00959,M0135,TR014120,replace the legacy data source,P025,Sophia Brown,2026-06-21,PRJ006,Active,0,9
+D00960,M0135,TR014157,assign Finance as the approval owner,P007,Layla Davis,2026-06-21,PRJ006,Active,1,5
+D00961,M0135,TR014170,escalate critical controls within 24 hours,P041,Grace Brown,2026-06-21,PRJ006,Active,1,3
+D00962,M0136,TR014196,use the standardized revenue definition,P010,Aubrey Anderson,2026-06-22,PRJ013,Pending Approval,1,5
+D00963,M0136,TR014232,use weekly rather than monthly reporting,P018,Owen Thomas,2026-06-22,PRJ013,Active,1,11
+D00964,M0136,TR014287,assign Finance as the approval owner,P017,Luna Garcia,2026-06-22,PRJ013,Active,1,0
+D00965,M0136,TR014289,prioritize the customer-impacting defects,P036,Aubrey Martinez,2026-06-22,PRJ013,Active,1,2
+D00966,M0137,TR014293,run the experiment for two additional weeks,P017,Luna Garcia,2026-06-24,PRJ020,Active,1,8
+D00967,M0137,TR014295,remove duplicate approval steps,P026,Carter Martin,2026-06-24,PRJ020,Active,1,13
+D00968,M0137,TR014339,delay the release until testing is complete,P005,James Davis,2026-06-24,PRJ020,Active,0,1
+D00969,M0137,TR014341,adopt the proposed API contract,P045,Benjamin Johnson,2026-06-24,PRJ020,Active,0,2
+D00970,M0137,TR014350,assign Finance as the approval owner,P039,Zoey Williams,2026-06-24,PRJ020,Active,1,0
+D00971,M0137,TR014352,prioritize the customer-impacting defects,P026,Carter Martin,2026-06-24,PRJ020,Pending Approval,1,6
+D00972,M0137,TR014356,proceed with the phased rollout,P005,James Davis,2026-06-24,PRJ020,Active,0,11
+D00973,M0137,TR014369,prioritize the customer-impacting defects,P045,Benjamin Johnson,2026-06-24,PRJ020,Active,1,2
+D00974,M0138,TR014396,prioritize the customer-impacting defects,P024,Mia Anderson,2026-06-25,PRJ007,Active,1,18
+D00975,M0138,TR014409,prioritize the customer-impacting defects,P017,Luna Garcia,2026-06-25,PRJ007,Active,1,8
+D00976,M0138,TR014413,use weekly rather than monthly reporting,P004,Jack Johnson,2026-06-25,PRJ007,Active,1,10
+D00977,M0138,TR014414,delay the release until testing is complete,P034,Chloe White,2026-06-25,PRJ007,Active,1,6
+D00978,M0138,TR014433,replace the legacy data source,P020,Ella Kim,2026-06-25,PRJ007,Active,0,11
+D00979,M0138,TR014471,prioritize the customer-impacting defects,P020,Ella Kim,2026-06-25,PRJ007,Active,1,15
+D00980,M0139,TR014514,assign Finance as the approval owner,P040,Sofia Wilson,2026-06-26,PRJ014,Active,1,11
+D00981,M0139,TR014521,adopt the proposed API contract,P048,Avery Martin,2026-06-26,PRJ014,Reversed,1,0
+D00982,M0139,TR014534,keep the existing pricing model for this quarter,P050,Lily Brown,2026-06-26,PRJ014,Active,1,17
+D00983,M0139,TR014561,escalate critical controls within 24 hours,P050,Lily Brown,2026-06-26,PRJ014,Pending Approval,0,0
+D00984,M0139,TR014562,use the standardized revenue definition,P023,Luna Anderson,2026-06-26,PRJ014,Active,1,13
+D00985,M0139,TR014564,prioritize the customer-impacting defects,P048,Avery Martin,2026-06-26,PRJ014,Active,0,6
+D00986,M0139,TR014571,replace the legacy data source,P040,Sofia Wilson,2026-06-26,PRJ014,Active,0,16
+D00987,M0139,TR014574,proceed with the phased rollout,P040,Sofia Wilson,2026-06-26,PRJ014,Active,1,12
+D00988,M0139,TR014575,remove duplicate approval steps,P037,Lucas Wilson,2026-06-26,PRJ014,Active,1,2
+D00989,M0140,TR014610,prioritize the customer-impacting defects,P026,Carter Martin,2026-06-27,PRJ001,Active,0,14
+D00990,M0140,TR014615,use weekly rather than monthly reporting,P038,Owen Patel,2026-06-27,PRJ001,Active,1,6
+D00991,M0140,TR014620,proceed with the phased rollout,P022,Chloe Martinez,2026-06-27,PRJ001,Active,1,18
+D00992,M0140,TR014644,run the experiment for two additional weeks,P035,Camila Perez,2026-06-27,PRJ001,Active,1,1
+D00993,M0140,TR014648,proceed with the phased rollout,P038,Owen Patel,2026-06-27,PRJ001,Active,1,10
+D00994,M0140,TR014674,proceed with the phased rollout,P030,Sebastian Thomas,2026-06-27,PRJ001,Active,1,1
+D00995,M0140,TR014696,remove duplicate approval steps,P030,Sebastian Thomas,2026-06-27,PRJ001,Active,1,14
+D00996,M0141,TR014752,remove duplicate approval steps,P047,Sophia Perez,2026-06-29,PRJ008,Active,1,2
+D00997,M0141,TR014756,proceed with the phased rollout,P050,Lily Brown,2026-06-29,PRJ008,Active,0,1
+D00998,M0141,TR014767,use the standardized revenue definition,P010,Aubrey Anderson,2026-06-29,PRJ008,Active,0,13
+D00999,M0141,TR014774,delay the release until testing is complete,P050,Lily Brown,2026-06-29,PRJ008,Active,1,8
+D01000,M0141,TR014787,proceed with the phased rollout,P031,Zoey Martin,2026-06-29,PRJ008,Reversed,1,18
+D01001,M0141,TR014818,adopt the proposed API contract,P025,Sophia Brown,2026-06-29,PRJ008,Active,0,2
+D01002,M0142,TR014837,use weekly rather than monthly reporting,P011,Chloe Garcia,2026-06-30,PRJ015,Pending Approval,1,16
+D01003,M0142,TR014854,replace the legacy data source,P041,Grace Brown,2026-06-30,PRJ015,Active,0,3
+D01004,M0142,TR014866,replace the legacy data source,P011,Chloe Garcia,2026-06-30,PRJ015,Active,0,8
+D01005,M0142,TR014875,escalate critical controls within 24 hours,P024,Mia Anderson,2026-06-30,PRJ015,Active,1,17
+D01006,M0142,TR014884,assign Finance as the approval owner,P045,Benjamin Johnson,2026-06-30,PRJ015,Pending Approval,1,16
+D01007,M0142,TR014899,escalate critical controls within 24 hours,P020,Ella Kim,2026-06-30,PRJ015,Active,1,5
+D01008,M0143,TR014911,run the experiment for two additional weeks,P017,Luna Garcia,2026-07-01,PRJ002,Active,1,9
+D01009,M0143,TR014915,keep the existing pricing model for this quarter,P014,David Wilson,2026-07-01,PRJ002,Active,1,18
+D01010,M0143,TR014935,escalate critical controls within 24 hours,P017,Luna Garcia,2026-07-01,PRJ002,Active,1,12
+D01011,M0143,TR014981,adopt the proposed API contract,P017,Luna Garcia,2026-07-01,PRJ002,Active,1,13
+D01012,M0143,TR014993,remove duplicate approval steps,P017,Luna Garcia,2026-07-01,PRJ002,Active,1,13
+D01013,M0143,TR014994,delay the release until testing is complete,P014,David Wilson,2026-07-01,PRJ002,Active,0,14
+D01014,M0144,TR015033,proceed with the phased rollout,P021,Lily Davis,2026-07-02,PRJ009,Active,1,3
+D01015,M0144,TR015039,keep the existing pricing model for this quarter,P017,Luna Garcia,2026-07-02,PRJ009,Active,1,11
+D01016,M0144,TR015044,run the experiment for two additional weeks,P017,Luna Garcia,2026-07-02,PRJ009,Active,1,16
+D01017,M0144,TR015080,use weekly rather than monthly reporting,P009,Daniel Martinez,2026-07-02,PRJ009,Active,1,17
+D01018,M0144,TR015085,adopt the proposed API contract,P029,Luke Thompson,2026-07-02,PRJ009,Active,1,7
+D01019,M0144,TR015088,run the experiment for two additional weeks,P017,Luna Garcia,2026-07-02,PRJ009,Active,1,9
+D01020,M0145,TR015099,proceed with the phased rollout,P009,Daniel Martinez,2026-07-04,PRJ016,Active,1,8
+D01021,M0145,TR015116,run the experiment for two additional weeks,P037,Lucas Wilson,2026-07-04,PRJ016,Active,1,18
+D01022,M0145,TR015127,use weekly rather than monthly reporting,P009,Daniel Martinez,2026-07-04,PRJ016,Active,1,4
+D01023,M0145,TR015129,escalate critical controls within 24 hours,P037,Lucas Wilson,2026-07-04,PRJ016,Active,1,17
+D01024,M0145,TR015136,remove duplicate approval steps,P042,Aubrey Williams,2026-07-04,PRJ016,Active,1,5
+D01025,M0145,TR015143,use the standardized revenue definition,P005,James Davis,2026-07-04,PRJ016,Reversed,1,14
+D01026,M0145,TR015188,delay the release until testing is complete,P042,Aubrey Williams,2026-07-04,PRJ016,Active,1,5
+D01027,M0146,TR015208,use the standardized revenue definition,P032,Lucas Chen,2026-07-05,PRJ003,Active,1,7
+D01028,M0146,TR015269,replace the legacy data source,P009,Daniel Martinez,2026-07-05,PRJ003,Active,1,11
+D01029,M0146,TR015290,use the standardized revenue definition,P004,Jack Johnson,2026-07-05,PRJ003,Pending Approval,0,8
+D01030,M0147,TR015313,remove duplicate approval steps,P019,Scarlett Brown,2026-07-06,PRJ010,Active,1,17
+D01031,M0147,TR015317,run the experiment for two additional weeks,P042,Aubrey Williams,2026-07-06,PRJ010,Active,1,4
+D01032,M0147,TR015322,proceed with the phased rollout,P019,Scarlett Brown,2026-07-06,PRJ010,Active,1,14
+D01033,M0147,TR015324,assign Finance as the approval owner,P022,Chloe Martinez,2026-07-06,PRJ010,Active,1,11
+D01034,M0147,TR015325,assign Finance as the approval owner,P011,Chloe Garcia,2026-07-06,PRJ010,Active,1,3
+D01035,M0147,TR015326,replace the legacy data source,P019,Scarlett Brown,2026-07-06,PRJ010,Active,1,1
+D01036,M0147,TR015350,escalate critical controls within 24 hours,P022,Chloe Martinez,2026-07-06,PRJ010,Active,1,9
+D01037,M0147,TR015353,prioritize the customer-impacting defects,P022,Chloe Martinez,2026-07-06,PRJ010,Active,1,2
+D01038,M0147,TR015402,escalate critical controls within 24 hours,P011,Chloe Garcia,2026-07-06,PRJ010,Active,0,1
+D01039,M0147,TR015407,replace the legacy data source,P042,Aubrey Williams,2026-07-06,PRJ010,Active,1,17
+D01040,M0148,TR015437,run the experiment for two additional weeks,P020,Ella Kim,2026-07-07,PRJ017,Active,1,9
+D01041,M0148,TR015442,keep the existing pricing model for this quarter,P020,Ella Kim,2026-07-07,PRJ017,Pending Approval,1,11
+D01042,M0148,TR015447,use weekly rather than monthly reporting,P034,Chloe White,2026-07-07,PRJ017,Active,0,7
+D01043,M0148,TR015454,assign Finance as the approval owner,P046,Ethan Kim,2026-07-07,PRJ017,Pending Approval,1,3
+D01044,M0148,TR015457,proceed with the phased rollout,P022,Chloe Martinez,2026-07-07,PRJ017,Active,1,11
+D01045,M0148,TR015491,run the experiment for two additional weeks,P030,Sebastian Thomas,2026-07-07,PRJ017,Active,1,1
+D01046,M0148,TR015492,use the standardized revenue definition,P046,Ethan Kim,2026-07-07,PRJ017,Active,1,6
+D01047,M0148,TR015502,remove duplicate approval steps,P020,Ella Kim,2026-07-07,PRJ017,Active,1,3
+D01048,M0148,TR015514,use weekly rather than monthly reporting,P022,Chloe Martinez,2026-07-07,PRJ017,Active,1,3
+D01049,M0149,TR015522,adopt the proposed API contract,P037,Lucas Wilson,2026-07-09,PRJ004,Active,1,14
+D01050,M0149,TR015543,remove duplicate approval steps,P045,Benjamin Johnson,2026-07-09,PRJ004,Active,1,9
+D01051,M0149,TR015578,use the standardized revenue definition,P037,Lucas Wilson,2026-07-09,PRJ004,Reversed,1,10
+D01052,M0149,TR015595,delay the release until testing is complete,P041,Grace Brown,2026-07-09,PRJ004,Active,1,10
+D01053,M0150,TR015607,adopt the proposed API contract,P030,Sebastian Thomas,2026-07-10,PRJ011,Active,1,11
+D01054,M0150,TR015617,keep the existing pricing model for this quarter,P028,Luke Perez,2026-07-10,PRJ011,Active,1,5
+D01055,M0150,TR015637,proceed with the phased rollout,P013,Lily Garcia,2026-07-10,PRJ011,Pending Approval,0,9
+D01056,M0150,TR015643,assign Finance as the approval owner,P040,Sofia Wilson,2026-07-10,PRJ011,Active,1,18
+D01057,M0150,TR015680,run the experiment for two additional weeks,P048,Avery Martin,2026-07-10,PRJ011,Active,1,1
+D01058,M0150,TR015712,replace the legacy data source,P040,Sofia Wilson,2026-07-10,PRJ011,Active,0,10

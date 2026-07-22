@@ -1,0 +1,51 @@
+participant_id,participant_name,first_name,department,role,hourly_cost
+P001,Sofia Garcia,Sofia,Engineering,Engineering Manager,80
+P002,Benjamin Davis,Benjamin,Product,Product Manager,58
+P003,Wyatt Perez,Wyatt,Finance,Finance Manager,120
+P004,Jack Johnson,Jack,Operations,Operations Manager,56
+P005,James Davis,James,Compliance,Controls Analyst,48
+P006,David Brown,David,Sales,Sales Operations Analyst,114
+P007,Layla Davis,Layla,Marketing,Growth Analyst,120
+P008,Henry Patel,Henry,Customer Support,Support Manager,99
+P009,Daniel Martinez,Daniel,Engineering,Software Engineer,72
+P010,Aubrey Anderson,Aubrey,Product,Product Manager,56
+P011,Chloe Garcia,Chloe,Finance,Financial Analyst,89
+P012,Grace Martinez,Grace,Operations,Operations Manager,103
+P013,Lily Garcia,Lily,Compliance,Risk Analyst,55
+P014,David Wilson,David,Sales,Sales Operations Analyst,91
+P015,Hannah Brown,Hannah,Marketing,Content Strategist,53
+P016,Mia Davis,Mia,Customer Support,Customer Success Manager,55
+P017,Luna Garcia,Luna,Engineering,QA Engineer,80
+P018,Owen Thomas,Owen,Product,Product Manager,92
+P019,Scarlett Brown,Scarlett,Finance,Controller,79
+P020,Ella Kim,Ella,Operations,Program Manager,66
+P021,Lily Davis,Lily,Compliance,Compliance Manager,104
+P022,Chloe Martinez,Chloe,Sales,Sales Operations Analyst,116
+P023,Luna Anderson,Luna,Marketing,Marketing Manager,74
+P024,Mia Anderson,Mia,Customer Support,Customer Success Manager,79
+P025,Sophia Brown,Sophia,Engineering,Data Engineer,72
+P026,Carter Martin,Carter,Product,Product Analyst,103
+P027,Mason Martinez,Mason,Finance,Finance Manager,76
+P028,Luke Perez,Luke,Operations,Program Manager,78
+P029,Luke Thompson,Luke,Compliance,Risk Analyst,119
+P030,Sebastian Thomas,Sebastian,Sales,Sales Manager,62
+P031,Zoey Martin,Zoey,Marketing,Marketing Manager,51
+P032,Lucas Chen,Lucas,Customer Support,Support Analyst,65
+P033,Wyatt Moore,Wyatt,Engineering,Engineering Manager,94
+P034,Chloe White,Chloe,Product,Product Analyst,112
+P035,Camila Perez,Camila,Finance,Finance Manager,59
+P036,Aubrey Martinez,Aubrey,Operations,Program Manager,88
+P037,Lucas Wilson,Lucas,Compliance,Risk Analyst,65
+P038,Owen Patel,Owen,Sales,Sales Operations Analyst,78
+P039,Zoey Williams,Zoey,Marketing,Content Strategist,58
+P040,Sofia Wilson,Sofia,Customer Support,Support Analyst,109
+P041,Grace Brown,Grace,Engineering,Software Engineer,92
+P042,Aubrey Williams,Aubrey,Product,UX Researcher,112
+P043,Ava White,Ava,Finance,Financial Analyst,107
+P044,Noah Garcia,Noah,Operations,Business Analyst,84
+P045,Benjamin Johnson,Benjamin,Compliance,Compliance Manager,117
+P046,Ethan Kim,Ethan,Sales,Sales Operations Analyst,107
+P047,Sophia Perez,Sophia,Marketing,Marketing Manager,61
+P048,Avery Martin,Avery,Customer Support,Support Analyst,66
+P049,Camila Lee,Camila,Engineering,QA Engineer,72
+P050,Lily Brown,Lily,Product,UX Researcher,84

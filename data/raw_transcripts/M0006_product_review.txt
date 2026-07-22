@@ -1,0 +1,119 @@
+Jack Johnson: This topic was also discussed in the previous weekly review.
+Avery Martin: The process currently includes a manual verification step.
+Wyatt Moore: The metric improved after the most recent data correction.
+Mia Anderson: The team is working through the remaining test cases.
+Avery Martin: The process currently includes a manual verification step.
+Chloe Garcia: The metric improved after the most recent data correction.
+Wyatt Moore: There are no additional comments on this section.
+Camila Perez: The decision is to use weekly rather than monthly reporting.
+Camila Perez: The team reviewed the current status and supporting evidence.
+Jack Johnson: There are no additional comments on this section.
+Camila Perez: This topic was also discussed in the previous weekly review.
+Sofia Wilson: The current trend is broadly consistent with last month.
+Mia Anderson: The team confirmed we will assign Finance as the approval owner.
+Chloe Garcia: The team is working through the remaining test cases.
+Avery Martin: The latest dashboard refresh completed successfully.
+Avery Martin: Let me update the Jira story before February 03, 2026.
+Mia Anderson: The customer feedback has been added to the project notes.
+Mia Davis: The next agenda item covers delivery dependencies.
+Wyatt Moore: The customer feedback has been added to the project notes.
+Mia Anderson: The next agenda item covers delivery dependencies.
+Mia Davis: This topic was also discussed in the previous weekly review.
+Camila Perez: The customer feedback has been added to the project notes.
+Sofia Wilson: Jack will publish the testing evidence by next Wednesday.
+Wyatt Moore: The latest dashboard refresh completed successfully.
+Mia Anderson: The team discussed whether to publish the testing evidence.
+Sofia Wilson: The next agenda item covers delivery dependencies.
+Jack Johnson: There are no additional comments on this section.
+Jack Johnson: Mia will prepare the release checklist by January 31, 2026.
+Mia Anderson: The team discussed whether to update the Jira story.
+Chloe Garcia: Two teams are contributing data to this workflow.
+Mia Davis: The decision is to use the standardized revenue definition.
+Camila Perez: There are no additional comments on this section.
+Wyatt Moore: I will publish the testing evidence by next Friday.
+Sofia Wilson: The current trend is broadly consistent with last month.
+Camila Perez: The team is working through the remaining test cases.
+Jack Johnson: The process currently includes a manual verification step.
+Mia Anderson: I will schedule the customer follow-up by next Saturday.
+Avery Martin: There are no additional comments on this section.
+Chloe Garcia: The metric improved after the most recent data correction.
+Chloe Garcia: The current trend is broadly consistent with last month.
+Chloe Garcia: The next agenda item covers delivery dependencies.
+Sofia Wilson: The team confirmed we will delay the release until testing is complete.
+Chloe Garcia: Two teams are contributing data to this workflow.
+Mia Anderson: The process currently includes a manual verification step.
+Camila Perez: The team reviewed the current status and supporting evidence.
+Chloe Garcia: The next agenda item covers delivery dependencies.
+Chloe Garcia: I will document the business rules by January 31, 2026.
+Mia Anderson: Let me publish the testing evidence before next Wednesday.
+Chloe Garcia: The team is working through the remaining test cases.
+Chloe Garcia: The next agenda item covers delivery dependencies.
+Mia Anderson: There is a risk that the forecast error may impact planning.
+Chloe Garcia: The team is working through the remaining test cases.
+Avery Martin: Two teams are contributing data to this workflow.
+Chloe Garcia: Mia will resolve the data mapping issue by next Thursday.
+Wyatt Moore: The team is working through the remaining test cases.
+Sofia Wilson: The current trend is broadly consistent with last month.
+Sofia Wilson: The team confirmed we will proceed with the phased rollout.
+Camila Perez: The team reviewed the current status and supporting evidence.
+Chloe Garcia: The team confirmed we will proceed with the phased rollout.
+Chloe Garcia: We agreed to remove duplicate approval steps.
+Jack Johnson: The metric improved after the most recent data correction.
+Camila Perez: The team is working through the remaining test cases.
+Mia Davis: The team reviewed the current status and supporting evidence.
+Jack Johnson: The team is working through the remaining test cases.
+Mia Davis: The team is working through the remaining test cases.
+Mia Davis: I will refresh the dashboard dataset by Tuesday.
+Sofia Wilson: There is a risk that the data mismatch may delay the release.
+Wyatt Moore: This topic was also discussed in the previous weekly review.
+Camila Perez: The team reviewed the current status and supporting evidence.
+Mia Anderson: The customer feedback has been added to the project notes.
+Jack Johnson: There is a risk that the control gap could create an audit issue.
+Mia Davis: The team is working through the remaining test cases.
+Mia Anderson: We agreed to keep the existing pricing model for this quarter.
+Mia Davis: We agreed to use the standardized revenue definition.
+Jack Johnson: This topic was also discussed in the previous weekly review.
+Sofia Wilson: Is the customer impact already quantified?
+Avery Martin: The team agreed that the existing source remains authoritative.
+Avery Martin: The initial analysis is available in the shared folder.
+Mia Davis: Two teams are contributing data to this workflow.
+Camila Perez: The team reviewed the current status and supporting evidence.
+Mia Davis: The metric improved after the most recent data correction.
+Sofia Wilson: This topic was also discussed in the previous weekly review.
+Jack Johnson: The team discussed whether to complete the root-cause analysis.
+Jack Johnson: The metric improved after the most recent data correction.
+Sofia Wilson: Why did the metric change this week?
+Camila Perez: The team confirmed we will keep the existing pricing model for this quarter.
+Chloe Garcia: The metric improved after the most recent data correction.
+Jack Johnson: Let me review the SQL calculation before January 30, 2026.
+Sofia Wilson: Two teams are contributing data to this workflow.
+Camila Perez: There are no additional comments on this section.
+Sofia Wilson: Avery will resolve the data mapping issue by Saturday.
+Chloe Garcia: The next agenda item covers delivery dependencies.
+Mia Anderson: The customer feedback has been added to the project notes.
+Jack Johnson: The team discussed whether to send the updated report.
+Avery Martin: The team reviewed the current status and supporting evidence.
+Chloe Garcia: The initial analysis is available in the shared folder.
+Wyatt Moore: What is the approved revenue definition?
+Avery Martin: There are no additional comments on this section.
+Wyatt Moore: The team is working through the remaining test cases.
+Mia Anderson: The latest dashboard refresh completed successfully.
+Jack Johnson: Two teams are contributing data to this workflow.
+Sofia Wilson: The team discussed whether to send the updated report.
+Wyatt Moore: The decision is to adopt the proposed API contract.
+Mia Anderson: There is a risk that the customer escalation could increase churn.
+Chloe Garcia: The team reviewed the current status and supporting evidence.
+Wyatt Moore: The initial analysis is available in the shared folder.
+Camila Perez: I will update the forecast model by February 08, 2026.
+Sofia Wilson: The latest dashboard refresh completed successfully.
+Mia Anderson: There are no additional comments on this section.
+Chloe Garcia: Why did the metric change this week?
+Mia Davis: Finance will provide the final definition after validation.
+Mia Anderson: I will reconcile the invoice file by February 04, 2026.
+Chloe Garcia: There are no additional comments on this section.
+Jack Johnson: The customer feedback has been added to the project notes.
+Wyatt Moore: The metric improved after the most recent data correction.
+Mia Davis: The initial analysis is available in the shared folder.
+Jack Johnson: There are no additional comments on this section.
+Chloe Garcia: The customer feedback has been added to the project notes.
+Mia Anderson: The customer feedback has been added to the project notes.

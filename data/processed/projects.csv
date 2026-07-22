@@ -1,0 +1,21 @@
+project_id,project_name,owning_department,strategic_priority,budget_usd
+PRJ001,Atlas Growth,Sales,High,1325000
+PRJ002,Nova Payments,Finance,High,1800000
+PRJ003,Pulse Support,Customer Support,High,525000
+PRJ004,Orbit Risk,Compliance,Critical,850000
+PRJ005,Beacon Cloud,Product,Critical,1225000
+PRJ006,Nimbus Forecast,Marketing,Critical,1900000
+PRJ007,Summit Customer,Operations,Critical,850000
+PRJ008,Vertex Data,Engineering,Critical,375000
+PRJ009,Helix Controls,Sales,Medium,325000
+PRJ010,Catalyst Revenue,Finance,Critical,350000
+PRJ011,Atlas Growth,Customer Support,Critical,1200000
+PRJ012,Nova Payments,Compliance,Critical,1775000
+PRJ013,Pulse Support,Product,Critical,1025000
+PRJ014,Orbit Risk,Marketing,Medium,1700000
+PRJ015,Beacon Cloud,Operations,Critical,1875000
+PRJ016,Nimbus Forecast,Engineering,Critical,1975000
+PRJ017,Summit Customer,Sales,Medium,1650000
+PRJ018,Vertex Data,Finance,Critical,1650000
+PRJ019,Helix Controls,Customer Support,High,750000
+PRJ020,Catalyst Revenue,Compliance,Critical,450000

@@ -1,0 +1,4 @@
+MeetIQ — AI-Powered Meeting Intelligence & Accountability Analytics | Python, SQL, NLP, Streamlit
+• Built an end-to-end meeting intelligence platform using Python, NLP, SQL, and Streamlit to transform 15,000+ synthetic transcript lines into structured actions, decisions, risks, deadlines, and unresolved questions.
+• Designed a normalized analytical model and reusable SQL analysis library across 150 meetings, enabling measurement of action completion, recurring blockers, meeting cost, decision-to-action conversion, and an explainable effectiveness score.
+• Developed a machine-learning model to flag overdue-action risk using priority, workload, dependencies, reassignment history, and deadline windows, achieving approximately 0.76 ROC-AUC on a held-out synthetic test set.

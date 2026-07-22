@@ -1,0 +1,121 @@
+Lily Davis: What is blocking the vendor feed?
+Layla Davis: The owner confirmed the answer in the project documentation.
+Luke Thompson: The latest dashboard refresh completed successfully.
+Lily Davis: Let me contact Finance for approval before February 01, 2026.
+Wyatt Moore: This topic was also discussed in the previous weekly review.
+Wyatt Moore: The latest dashboard refresh completed successfully.
+Lily Davis: The metric improved after the most recent data correction.
+Scarlett Brown: The latest dashboard refresh completed successfully.
+Ella Kim: Let me share the experiment results before next Tuesday.
+Ella Kim: Let me send the updated report before January 21, 2026.
+Wyatt Moore: Lily will update the Jira story by January 30, 2026.
+Daniel Martinez: The customer feedback has been added to the project notes.
+Chloe Garcia: The team is working through the remaining test cases.
+Layla Davis: There are no additional comments on this section.
+Lily Brown: There are no additional comments on this section.
+Lily Davis: Let me update the forecast model before Monday.
+Benjamin Johnson: We are blocked by a dependency because the vendor feed could arrive late.
+Wyatt Moore: The team reviewed the current status and supporting evidence.
+Wyatt Moore: The team confirmed we will prioritize the customer-impacting defects.
+Ella Kim: Benjamin will update the Jira story by February 02, 2026.
+Lily Davis: We agreed to escalate critical controls within 24 hours.
+Wyatt Moore: The initial analysis is available in the shared folder.
+Chloe Garcia: The process currently includes a manual verification step.
+Lily Davis: The current issue may delay delivery because the forecast error may impact planning.
+Benjamin Johnson: We agreed to escalate critical controls within 24 hours.
+Benjamin Johnson: We agreed to replace the legacy data source.
+Ella Kim: The metric improved after the most recent data correction.
+Lily Brown: The team is working through the remaining test cases.
+Lily Davis: The team discussed whether to update the forecast model.
+Scarlett Brown: The team discussed whether to publish the testing evidence.
+Ella Kim: There are no additional comments on this section.
+Daniel Martinez: The process currently includes a manual verification step.
+Scarlett Brown: The customer feedback has been added to the project notes.
+Lily Davis: The customer feedback has been added to the project notes.
+Lily Davis: Two teams are contributing data to this workflow.
+Daniel Martinez: The initial analysis is available in the shared folder.
+Scarlett Brown: The team confirmed we will adopt the proposed API contract.
+Wyatt Moore: There is a risk that the control gap could create an audit issue.
+Lily Brown: Two teams are contributing data to this workflow.
+Wyatt Moore: The team reviewed the current status and supporting evidence.
+Lily Davis: The team discussed whether to publish the testing evidence.
+Lily Davis: The initial analysis is available in the shared folder.
+Ella Kim: I will contact Finance for approval by Monday.
+Benjamin Johnson: The team discussed whether to schedule the customer follow-up.
+Benjamin Johnson: The metric improved after the most recent data correction.
+Lily Davis: The team is working through the remaining test cases.
+Lily Brown: The metric improved after the most recent data correction.
+Lily Brown: The latest dashboard refresh completed successfully.
+Daniel Martinez: The next agenda item covers delivery dependencies.
+Layla Davis: There are no additional comments on this section.
+Lily Brown: I will update the forecast model by January 23, 2026.
+Scarlett Brown: The initial analysis is available in the shared folder.
+Scarlett Brown: The team is working through the remaining test cases.
+Layla Davis: The current trend is broadly consistent with last month.
+Wyatt Moore: This topic was also discussed in the previous weekly review.
+Lily Davis: The next agenda item covers delivery dependencies.
+Ella Kim: The current trend is broadly consistent with last month.
+Scarlett Brown: Let me prepare the release checklist before January 30, 2026.
+Chloe Garcia: The team discussed whether to create the rollback plan.
+Ella Kim: The current trend is broadly consistent with last month.
+Benjamin Johnson: The team reviewed the current status and supporting evidence.
+Scarlett Brown: The metric improved after the most recent data correction.
+Layla Davis: The next agenda item covers delivery dependencies.
+Chloe Garcia: When will testing be completed?
+Scarlett Brown: The issue affects a limited pilot group and not all customers.
+Ella Kim: The latest dashboard refresh completed successfully.
+Lily Brown: The next agenda item covers delivery dependencies.
+Chloe Garcia: There is a risk that missing approvals may block deployment.
+Layla Davis: The team reviewed the current status and supporting evidence.
+Ella Kim: What is blocking the vendor feed?
+Ella Kim: Finance will provide the final definition after validation.
+Daniel Martinez: The process currently includes a manual verification step.
+Chloe Garcia: Let me document the business rules before January 26, 2026.
+Chloe Garcia: The team discussed whether to confirm the control threshold.
+Wyatt Moore: Which data source should be treated as authoritative?
+Lily Davis: The owner confirmed the answer in the project documentation.
+Scarlett Brown: The process currently includes a manual verification step.
+Benjamin Johnson: Lily will contact Finance for approval by January 28, 2026.
+Benjamin Johnson: I will prepare the release checklist by February 01, 2026.
+Layla Davis: The current issue may delay delivery because the current query may understate revenue.
+Scarlett Brown: The team reviewed the current status and supporting evidence.
+Layla Davis: The initial analysis is available in the shared folder.
+Benjamin Johnson: Two teams are contributing data to this workflow.
+Ella Kim: I will update the forecast model by Saturday.
+Ella Kim: This topic was also discussed in the previous weekly review.
+Luke Thompson: Can the release proceed without Finance approval?
+Benjamin Johnson: The issue affects a limited pilot group and not all customers.
+Lily Davis: The metric improved after the most recent data correction.
+Scarlett Brown: Let me document the business rules before January 22, 2026.
+Scarlett Brown: Let me validate the source data before February 02, 2026.
+Lily Brown: Let me validate the source data before next Thursday.
+Lily Brown: There are no additional comments on this section.
+Ella Kim: What is blocking the vendor feed?
+Benjamin Johnson: The team agreed that the existing source remains authoritative.
+Lily Brown: The current issue may delay delivery because the API latency may reduce conversion.
+Luke Thompson: The initial analysis is available in the shared folder.
+Luke Thompson: I will resolve the data mapping issue by next Thursday.
+Benjamin Johnson: Two teams are contributing data to this workflow.
+Daniel Martinez: The team confirmed we will delay the release until testing is complete.
+Lily Brown: The team reviewed the current status and supporting evidence.
+Benjamin Johnson: The customer feedback has been added to the project notes.
+Scarlett Brown: Who owns the final validation?
+Scarlett Brown: The current trend is broadly consistent with last month.
+Benjamin Johnson: Let me confirm the control threshold before January 22, 2026.
+Lily Davis: The team discussed whether to reconcile the invoice file.
+Chloe Garcia: The team is working through the remaining test cases.
+Ella Kim: The current trend is broadly consistent with last month.
+Wyatt Moore: There are no additional comments on this section.
+Wyatt Moore: The customer feedback has been added to the project notes.
+Benjamin Johnson: The metric improved after the most recent data correction.
+Benjamin Johnson: The team confirmed we will delay the release until testing is complete.
+Scarlett Brown: Let me review the SQL calculation before next Wednesday.
+Layla Davis: Two teams are contributing data to this workflow.
+Layla Davis: The decision is to remove duplicate approval steps.
+Benjamin Johnson: The team is working through the remaining test cases.
+Ella Kim: The initial analysis is available in the shared folder.
+Scarlett Brown: Let me send the updated report before January 28, 2026.
+Daniel Martinez: The decision is to remove duplicate approval steps.
+Layla Davis: The next agenda item covers delivery dependencies.
+Ella Kim: We are blocked by a dependency because the API latency may reduce conversion.
+Scarlett Brown: The next agenda item covers delivery dependencies.

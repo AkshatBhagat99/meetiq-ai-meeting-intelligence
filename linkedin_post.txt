@@ -1,0 +1,5 @@
+I recently built MeetIQ, an AI-powered meeting intelligence analytics platform that converts meeting transcripts into structured action items, decisions, risks, deadlines, and unresolved questions.
+
+The project analyzes 150 synthetic meetings and 15,000+ transcript lines using Python, NLP, SQL, machine learning, and Streamlit. It also measures recurring blockers, meeting cost, action completion, and decision effectiveness.
+
+The full project includes an interactive dashboard, SQL database, notebooks, model documentation, automated tests, and a reproducible data pipeline.

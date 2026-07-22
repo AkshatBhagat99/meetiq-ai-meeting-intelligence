@@ -1,0 +1,21 @@
+{
+  "dataset": {
+    "meetings": 150,
+    "transcript_lines": 15722,
+    "actions": 1807,
+    "decisions": 1058,
+    "risks": 890,
+    "questions": 1037
+  },
+  "business_metrics": {
+    "meeting_hours": 151.8,
+    "estimated_cost": 86582.0,
+    "average_effectiveness": 87.33,
+    "overdue_actions": 612
+  },
+  "model_metrics": {
+    "sentence_classifier_synthetic_macro_f1": 1.0,
+    "overdue_risk_roc_auc": 0.7597,
+    "overdue_risk_f1": 0.5687
+  }
+}

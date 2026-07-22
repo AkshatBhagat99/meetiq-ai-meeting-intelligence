@@ -1,0 +1,90 @@
+Zoey Williams: There is a risk that the API latency may reduce conversion.
+Chloe White: This topic was also discussed in the previous weekly review.
+Chloe White: The latest dashboard refresh completed successfully.
+Chloe White: The team is working through the remaining test cases.
+Wyatt Perez: Two teams are contributing data to this workflow.
+Luke Thompson: We agreed to assign Finance as the approval owner.
+Wyatt Perez: The team reviewed the current status and supporting evidence.
+Chloe White: The customer feedback has been added to the project notes.
+Lily Brown: There is a risk that the vendor feed could arrive late.
+Zoey Williams: The initial analysis is available in the shared folder.
+Wyatt Perez: The metric improved after the most recent data correction.
+Chloe White: Two teams are contributing data to this workflow.
+Lily Brown: The team reviewed the current status and supporting evidence.
+Lily Brown: The initial analysis is available in the shared folder.
+Lily Brown: The process currently includes a manual verification step.
+Chloe White: Lily will resolve the data mapping issue by February 03, 2026.
+Luke Thompson: The initial analysis is available in the shared folder.
+Chloe White: The team reviewed the current status and supporting evidence.
+Chloe White: The process currently includes a manual verification step.
+Zoey Williams: The initial analysis is available in the shared folder.
+Chloe White: This topic was also discussed in the previous weekly review.
+Wyatt Perez: The current issue may delay delivery because limited test coverage could cause production defects.
+Wyatt Perez: The metric improved after the most recent data correction.
+Chloe White: There are no additional comments on this section.
+Lily Brown: How will we measure success?
+Wyatt Perez: The customer feedback has been added to the project notes.
+Zoey Williams: Let me review the SQL calculation before February 03, 2026.
+Zoey Williams: The metric improved after the most recent data correction.
+Zoey Williams: I will schedule the customer follow-up by February 15, 2026.
+Luke Thompson: The current issue may delay delivery because limited test coverage could cause production defects.
+Luke Thompson: The initial analysis is available in the shared folder.
+Lily Brown: The latest dashboard refresh completed successfully.
+Luke Thompson: How many customers are affected?
+Zoey Williams: The issue affects a limited pilot group and not all customers.
+Lily Brown: The team reviewed the current status and supporting evidence.
+Chloe White: There are no additional comments on this section.
+Lily Brown: The team discussed whether to confirm the control threshold.
+Luke Thompson: The team discussed whether to validate the source data.
+Lily Brown: The initial analysis is available in the shared folder.
+Luke Thompson: The team discussed whether to prepare the release checklist.
+Luke Thompson: The next agenda item covers delivery dependencies.
+Lily Brown: Should we extend the experiment?
+Wyatt Perez: The issue affects a limited pilot group and not all customers.
+Zoey Williams: We agreed to adopt the proposed API contract.
+Zoey Williams: The team reviewed the current status and supporting evidence.
+Chloe White: This topic was also discussed in the previous weekly review.
+Lily Brown: There are no additional comments on this section.
+Wyatt Perez: I will validate the source data by next Monday.
+Zoey Williams: What is blocking the vendor feed?
+Lily Brown: The team agreed that the existing source remains authoritative.
+Chloe White: Two teams are contributing data to this workflow.
+Zoey Williams: The next agenda item covers delivery dependencies.
+Zoey Williams: I will prepare the release checklist by next Saturday.
+Lily Brown: Chloe will create the rollback plan by Friday.
+Zoey Williams: The latest dashboard refresh completed successfully.
+Zoey Williams: The team discussed whether to publish the testing evidence.
+Zoey Williams: The team confirmed we will escalate critical controls within 24 hours.
+Chloe White: The team discussed whether to confirm the control threshold.
+Luke Thompson: There is a risk that the current query may understate revenue.
+Luke Thompson: The team reviewed the current status and supporting evidence.
+Luke Thompson: The team discussed whether to schedule the customer follow-up.
+Lily Brown: The metric improved after the most recent data correction.
+Wyatt Perez: The customer feedback has been added to the project notes.
+Zoey Williams: The current trend is broadly consistent with last month.
+Chloe White: The team reviewed the current status and supporting evidence.
+Chloe White: The team reviewed the current status and supporting evidence.
+Luke Thompson: Should we extend the experiment?
+Luke Thompson: The issue affects a limited pilot group and not all customers.
+Luke Thompson: Is the customer impact already quantified?
+Lily Brown: The team agreed that the existing source remains authoritative.
+Zoey Williams: The current trend is broadly consistent with last month.
+Wyatt Perez: The team reviewed the current status and supporting evidence.
+Zoey Williams: The latest dashboard refresh completed successfully.
+Chloe White: The current trend is broadly consistent with last month.
+Lily Brown: Chloe will schedule the customer follow-up by Friday.
+Luke Thompson: The current trend is broadly consistent with last month.
+Luke Thompson: The initial analysis is available in the shared folder.
+Zoey Williams: The team discussed whether to prepare the release checklist.
+Luke Thompson: This topic was also discussed in the previous weekly review.
+Luke Thompson: The next agenda item covers delivery dependencies.
+Luke Thompson: The team is working through the remaining test cases.
+Lily Brown: Has Compliance approved the control?
+Zoey Williams: The issue affects a limited pilot group and not all customers.
+Luke Thompson: The metric improved after the most recent data correction.
+Luke Thompson: The initial analysis is available in the shared folder.
+Chloe White: The metric improved after the most recent data correction.
+Zoey Williams: Two teams are contributing data to this workflow.
+Zoey Williams: The next agenda item covers delivery dependencies.
+Luke Thompson: The metric improved after the most recent data correction.
+Zoey Williams: The current issue may delay delivery because the migration dependency may affect the launch date.

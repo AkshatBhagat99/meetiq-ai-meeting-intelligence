@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.7013,
+  "f1": 0.5687,
+  "roc_auc": 0.7597,
+  "test_rows": 452,
+  "positive_rate": 0.3387
+}

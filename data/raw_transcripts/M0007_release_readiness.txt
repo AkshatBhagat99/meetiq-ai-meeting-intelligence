@@ -1,0 +1,104 @@
+Camila Perez: The team is working through the remaining test cases.
+Chloe White: The initial analysis is available in the shared folder.
+Sebastian Thomas: The decision is to proceed with the phased rollout.
+Chloe White: The metric improved after the most recent data correction.
+Camila Perez: Camila will validate the source data by next Monday.
+Chloe White: The customer feedback has been added to the project notes.
+Sebastian Thomas: There are no additional comments on this section.
+Chloe White: The process currently includes a manual verification step.
+Mason Martinez: The process currently includes a manual verification step.
+Sebastian Thomas: The team is working through the remaining test cases.
+Mason Martinez: The customer feedback has been added to the project notes.
+Chloe White: Two teams are contributing data to this workflow.
+Sofia Wilson: Can the release proceed without Finance approval?
+Sebastian Thomas: The owner confirmed the answer in the project documentation.
+Chloe White: The team discussed whether to send the updated report.
+Sofia Wilson: The initial analysis is available in the shared folder.
+Mason Martinez: The team reviewed the current status and supporting evidence.
+Chloe White: Two teams are contributing data to this workflow.
+Sebastian Thomas: We agreed to use the standardized revenue definition.
+Camila Perez: What is blocking the vendor feed?
+Camila Perez: Finance will provide the final definition after validation.
+Sofia Wilson: There are no additional comments on this section.
+Camila Perez: The team reviewed the current status and supporting evidence.
+Camila Perez: The team discussed whether to complete the root-cause analysis.
+Chloe White: The next agenda item covers delivery dependencies.
+Chloe White: I will document the business rules by February 01, 2026.
+Camila Perez: The team reviewed the current status and supporting evidence.
+Sofia Wilson: The decision is to remove duplicate approval steps.
+Sebastian Thomas: The team discussed whether to create the rollback plan.
+Camila Perez: Mason will resolve the data mapping issue by next Monday.
+Camila Perez: The team discussed whether to prepare the release checklist.
+Camila Perez: Mason will resolve the data mapping issue by next Saturday.
+Sebastian Thomas: We agreed to use the standardized revenue definition.
+Sebastian Thomas: The next agenda item covers delivery dependencies.
+Sebastian Thomas: Two teams are contributing data to this workflow.
+Mason Martinez: Two teams are contributing data to this workflow.
+Sebastian Thomas: There is a risk that the API latency may reduce conversion.
+Sebastian Thomas: The initial analysis is available in the shared folder.
+Mason Martinez: Let me resolve the data mapping issue before February 04, 2026.
+Mason Martinez: This topic was also discussed in the previous weekly review.
+Sebastian Thomas: The metric improved after the most recent data correction.
+Camila Perez: The initial analysis is available in the shared folder.
+Chloe White: The process currently includes a manual verification step.
+Camila Perez: The metric improved after the most recent data correction.
+Camila Perez: The team confirmed we will adopt the proposed API contract.
+Chloe White: The latest dashboard refresh completed successfully.
+Camila Perez: We are blocked by a dependency because the customer escalation could increase churn.
+Sofia Wilson: There are no additional comments on this section.
+Sebastian Thomas: The initial analysis is available in the shared folder.
+Mason Martinez: The latest dashboard refresh completed successfully.
+Sebastian Thomas: The process currently includes a manual verification step.
+Sofia Wilson: The metric improved after the most recent data correction.
+Chloe White: The team is working through the remaining test cases.
+Sebastian Thomas: We are blocked by a dependency because the vendor feed could arrive late.
+Mason Martinez: The latest dashboard refresh completed successfully.
+Mason Martinez: Who owns the final validation?
+Sebastian Thomas: Finance will provide the final definition after validation.
+Sofia Wilson: This topic was also discussed in the previous weekly review.
+Camila Perez: Let me update the forecast model before next Saturday.
+Sebastian Thomas: Why did the metric change this week?
+Sofia Wilson: The team confirmed we will run the experiment for two additional weeks.
+Sofia Wilson: The metric improved after the most recent data correction.
+Chloe White: The team discussed whether to validate the source data.
+Sofia Wilson: The team discussed whether to reconcile the invoice file.
+Chloe White: Let me test the API response before January 30, 2026.
+Chloe White: Two teams are contributing data to this workflow.
+Sofia Wilson: The current trend is broadly consistent with last month.
+Chloe White: The next agenda item covers delivery dependencies.
+Sofia Wilson: The team is working through the remaining test cases.
+Chloe White: We are blocked by a dependency because the migration dependency may affect the launch date.
+Camila Perez: The latest dashboard refresh completed successfully.
+Sebastian Thomas: The current trend is broadly consistent with last month.
+Camila Perez: I will update the forecast model by January 29, 2026.
+Mason Martinez: The team reviewed the current status and supporting evidence.
+Sebastian Thomas: The current trend is broadly consistent with last month.
+Sofia Wilson: The next agenda item covers delivery dependencies.
+Mason Martinez: Let me schedule the customer follow-up before February 03, 2026.
+Mason Martinez: The customer feedback has been added to the project notes.
+Sofia Wilson: The current trend is broadly consistent with last month.
+Sebastian Thomas: The latest dashboard refresh completed successfully.
+Sebastian Thomas: The next agenda item covers delivery dependencies.
+Camila Perez: The current trend is broadly consistent with last month.
+Sebastian Thomas: Two teams are contributing data to this workflow.
+Sebastian Thomas: There are no additional comments on this section.
+Sebastian Thomas: The next agenda item covers delivery dependencies.
+Camila Perez: There are no additional comments on this section.
+Chloe White: There are no additional comments on this section.
+Sofia Wilson: The current issue may delay delivery because the control gap could create an audit issue.
+Sofia Wilson: The metric improved after the most recent data correction.
+Camila Perez: There are no additional comments on this section.
+Chloe White: What is blocking the vendor feed?
+Camila Perez: The owner confirmed the answer in the project documentation.
+Mason Martinez: Has Compliance approved the control?
+Mason Martinez: The issue affects a limited pilot group and not all customers.
+Camila Perez: Should we extend the experiment?
+Sebastian Thomas: This topic was also discussed in the previous weekly review.
+Sofia Wilson: This topic was also discussed in the previous weekly review.
+Sofia Wilson: I will prepare the release checklist by February 09, 2026.
+Sofia Wilson: The metric improved after the most recent data correction.
+Mason Martinez: This topic was also discussed in the previous weekly review.
+Camila Perez: The next agenda item covers delivery dependencies.
+Chloe White: I will contact Finance for approval by Saturday.
+Mason Martinez: The process currently includes a manual verification step.
+Camila Perez: The initial analysis is available in the shared folder.

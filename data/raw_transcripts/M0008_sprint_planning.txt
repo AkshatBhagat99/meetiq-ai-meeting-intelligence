@@ -1,0 +1,99 @@
+Chloe Martinez: Chloe will create the rollback plan by next Wednesday.
+Owen Patel: The process currently includes a manual verification step.
+Jack Johnson: What is the approved revenue definition?
+Chloe Martinez: The owner confirmed the answer in the project documentation.
+Henry Patel: The initial analysis is available in the shared folder.
+Owen Patel: There are no additional comments on this section.
+Owen Patel: The team is working through the remaining test cases.
+Owen Patel: The customer feedback has been added to the project notes.
+Chloe Martinez: We are blocked by a dependency because the vendor feed could arrive late.
+Benjamin Davis: The team reviewed the current status and supporting evidence.
+Owen Patel: The team discussed whether to update the Jira story.
+Owen Patel: This topic was also discussed in the previous weekly review.
+Benjamin Davis: The next agenda item covers delivery dependencies.
+Henry Patel: This topic was also discussed in the previous weekly review.
+Owen Patel: The process currently includes a manual verification step.
+Benjamin Davis: The team is working through the remaining test cases.
+Chloe Martinez: The team discussed whether to publish the testing evidence.
+Owen Patel: The team discussed whether to refresh the dashboard dataset.
+Jack Johnson: The team is working through the remaining test cases.
+Benjamin Davis: This topic was also discussed in the previous weekly review.
+Owen Patel: How will we measure success?
+Henry Patel: The owner confirmed the answer in the project documentation.
+Chloe Martinez: Chloe will publish the testing evidence by Friday.
+Benjamin Davis: There are no additional comments on this section.
+Chloe Martinez: The customer feedback has been added to the project notes.
+Owen Patel: The current issue may delay delivery because the customer escalation could increase churn.
+Jack Johnson: What is the approved revenue definition?
+Jack Johnson: The issue affects a limited pilot group and not all customers.
+Owen Patel: The customer feedback has been added to the project notes.
+Jack Johnson: The next agenda item covers delivery dependencies.
+Henry Patel: The customer feedback has been added to the project notes.
+Henry Patel: The team is working through the remaining test cases.
+Jack Johnson: The customer feedback has been added to the project notes.
+Chloe Martinez: The process currently includes a manual verification step.
+Owen Patel: The initial analysis is available in the shared folder.
+Owen Patel: There are no additional comments on this section.
+Benjamin Davis: The customer feedback has been added to the project notes.
+Benjamin Davis: The latest dashboard refresh completed successfully.
+Owen Patel: The initial analysis is available in the shared folder.
+Henry Patel: I will test the API response by January 27, 2026.
+Benjamin Davis: Owen will prepare the release checklist by Friday.
+Henry Patel: The team reviewed the current status and supporting evidence.
+Jack Johnson: Let me create the rollback plan before next Monday.
+Chloe Martinez: There are no additional comments on this section.
+Owen Patel: The current trend is broadly consistent with last month.
+Henry Patel: The process currently includes a manual verification step.
+Jack Johnson: The latest dashboard refresh completed successfully.
+Owen Patel: The customer feedback has been added to the project notes.
+Jack Johnson: The team discussed whether to close the open support tickets.
+Owen Patel: The latest dashboard refresh completed successfully.
+Benjamin Davis: The team reviewed the current status and supporting evidence.
+Owen Patel: Two teams are contributing data to this workflow.
+Owen Patel: Why did the metric change this week?
+Chloe Martinez: The owner confirmed the answer in the project documentation.
+Chloe Martinez: I will create the rollback plan by January 29, 2026.
+Henry Patel: The team reviewed the current status and supporting evidence.
+Chloe Martinez: The decision is to replace the legacy data source.
+Benjamin Davis: The team reviewed the current status and supporting evidence.
+Chloe Martinez: The current trend is broadly consistent with last month.
+Jack Johnson: The customer feedback has been added to the project notes.
+Owen Patel: Owen will share the experiment results by February 01, 2026.
+Owen Patel: The team reviewed the current status and supporting evidence.
+Henry Patel: The team reviewed the current status and supporting evidence.
+Chloe Martinez: The team discussed whether to prepare the release checklist.
+Owen Patel: Let me complete the root-cause analysis before January 28, 2026.
+Henry Patel: Let me refresh the dashboard dataset before Friday.
+Benjamin Davis: Benjamin will refresh the dashboard dataset by Saturday.
+Jack Johnson: The current trend is broadly consistent with last month.
+Chloe Martinez: There are no additional comments on this section.
+Benjamin Davis: The process currently includes a manual verification step.
+Benjamin Davis: The initial analysis is available in the shared folder.
+Owen Patel: The process currently includes a manual verification step.
+Chloe Martinez: This topic was also discussed in the previous weekly review.
+Owen Patel: The team confirmed we will assign Finance as the approval owner.
+Henry Patel: Should we extend the experiment?
+Chloe Martinez: The team agreed that the existing source remains authoritative.
+Benjamin Davis: Chloe will review the metric definition by February 10, 2026.
+Owen Patel: The customer feedback has been added to the project notes.
+Chloe Martinez: The process currently includes a manual verification step.
+Chloe Martinez: Which data source should be treated as authoritative?
+Henry Patel: The owner confirmed the answer in the project documentation.
+Owen Patel: The process currently includes a manual verification step.
+Benjamin Davis: We agreed to adopt the proposed API contract.
+Henry Patel: Two teams are contributing data to this workflow.
+Benjamin Davis: The team is working through the remaining test cases.
+Chloe Martinez: The team confirmed we will replace the legacy data source.
+Henry Patel: Should we extend the experiment?
+Chloe Martinez: Jack will reconcile the invoice file by February 04, 2026.
+Jack Johnson: Two teams are contributing data to this workflow.
+Jack Johnson: Jack will confirm the control threshold by January 29, 2026.
+Benjamin Davis: We are blocked by a dependency because the API latency may reduce conversion.
+Henry Patel: There are no additional comments on this section.
+Owen Patel: There are no additional comments on this section.
+Henry Patel: The team discussed whether to contact Finance for approval.
+Benjamin Davis: The next agenda item covers delivery dependencies.
+Benjamin Davis: The latest dashboard refresh completed successfully.
+Jack Johnson: Let me contact Finance for approval before Friday.
+Benjamin Davis: We are blocked by a dependency because limited test coverage could cause production defects.
+Benjamin Davis: The latest dashboard refresh completed successfully.

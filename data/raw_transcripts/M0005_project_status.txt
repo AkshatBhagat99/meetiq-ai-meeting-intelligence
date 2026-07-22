@@ -1,0 +1,99 @@
+Aubrey Anderson: The current trend is broadly consistent with last month.
+Daniel Martinez: The initial analysis is available in the shared folder.
+Aubrey Anderson: The next agenda item covers delivery dependencies.
+Daniel Martinez: I will update the forecast model by January 29, 2026.
+Aubrey Anderson: The metric improved after the most recent data correction.
+Mia Anderson: The team confirmed we will prioritize the customer-impacting defects.
+Daniel Martinez: This topic was also discussed in the previous weekly review.
+Sophia Perez: How many customers are affected?
+Luna Garcia: Two teams are contributing data to this workflow.
+Wyatt Moore: Aubrey will resolve the data mapping issue by January 31, 2026.
+Wyatt Moore: The team discussed whether to update the forecast model.
+Sophia Perez: The team is working through the remaining test cases.
+Aubrey Anderson: The process currently includes a manual verification step.
+Daniel Martinez: The customer feedback has been added to the project notes.
+Sophia Perez: The next agenda item covers delivery dependencies.
+Daniel Martinez: The team discussed whether to test the API response.
+Wyatt Moore: The process currently includes a manual verification step.
+Luna Garcia: The current issue may delay delivery because the support backlog may breach the SLA.
+Luna Garcia: I will validate the source data by next Tuesday.
+Daniel Martinez: The team is working through the remaining test cases.
+Daniel Martinez: When will testing be completed?
+Daniel Martinez: The issue affects a limited pilot group and not all customers.
+Aubrey Anderson: The metric improved after the most recent data correction.
+Mia Anderson: Two teams are contributing data to this workflow.
+Luna Garcia: The process currently includes a manual verification step.
+Daniel Martinez: There are no additional comments on this section.
+Aubrey Anderson: This topic was also discussed in the previous weekly review.
+Luna Garcia: The initial analysis is available in the shared folder.
+Mia Davis: The initial analysis is available in the shared folder.
+Mia Davis: Two teams are contributing data to this workflow.
+Aubrey Anderson: This topic was also discussed in the previous weekly review.
+Daniel Martinez: The metric improved after the most recent data correction.
+Aubrey Anderson: The initial analysis is available in the shared folder.
+Mia Anderson: The team confirmed we will use weekly rather than monthly reporting.
+Sophia Perez: The team is working through the remaining test cases.
+Wyatt Moore: The process currently includes a manual verification step.
+Aubrey Anderson: The team discussed whether to share the experiment results.
+Sophia Perez: The team is working through the remaining test cases.
+Sophia Perez: The metric improved after the most recent data correction.
+Sophia Perez: The latest dashboard refresh completed successfully.
+Mia Anderson: I will contact Finance for approval by January 24, 2026.
+Mia Davis: There are no additional comments on this section.
+Luna Garcia: The initial analysis is available in the shared folder.
+Wyatt Moore: The initial analysis is available in the shared folder.
+Wyatt Moore: The process currently includes a manual verification step.
+Daniel Martinez: The decision is to replace the legacy data source.
+Aubrey Anderson: Why did the metric change this week?
+Mia Davis: The team discussed whether to create the rollback plan.
+Sophia Perez: Sophia will review the metric definition by February 07, 2026.
+Mia Anderson: The current trend is broadly consistent with last month.
+Daniel Martinez: The customer feedback has been added to the project notes.
+Mia Davis: There are no additional comments on this section.
+Daniel Martinez: The team is working through the remaining test cases.
+Mia Anderson: This topic was also discussed in the previous weekly review.
+Wyatt Moore: The latest dashboard refresh completed successfully.
+Sophia Perez: I will prepare the release checklist by February 07, 2026.
+Aubrey Anderson: The latest dashboard refresh completed successfully.
+Sophia Perez: Sophia will test the API response by January 24, 2026.
+Daniel Martinez: How many customers are affected?
+Daniel Martinez: The team agreed that the existing source remains authoritative.
+Daniel Martinez: Is the customer impact already quantified?
+Wyatt Moore: The team agreed that the existing source remains authoritative.
+Wyatt Moore: The metric improved after the most recent data correction.
+Sophia Perez: The customer feedback has been added to the project notes.
+Daniel Martinez: Two teams are contributing data to this workflow.
+Luna Garcia: Let me update the forecast model before February 02, 2026.
+Mia Anderson: The team confirmed we will remove duplicate approval steps.
+Mia Davis: The team confirmed we will proceed with the phased rollout.
+Aubrey Anderson: We are blocked by a dependency because the migration dependency may affect the launch date.
+Luna Garcia: The team confirmed we will adopt the proposed API contract.
+Daniel Martinez: Two teams are contributing data to this workflow.
+Aubrey Anderson: The team is working through the remaining test cases.
+Aubrey Anderson: We agreed to proceed with the phased rollout.
+Wyatt Moore: Two teams are contributing data to this workflow.
+Mia Anderson: The team reviewed the current status and supporting evidence.
+Wyatt Moore: The process currently includes a manual verification step.
+Mia Anderson: Let me review the SQL calculation before next Wednesday.
+Mia Anderson: The team reviewed the current status and supporting evidence.
+Mia Davis: Luna will close the open support tickets by January 27, 2026.
+Sophia Perez: The current trend is broadly consistent with last month.
+Aubrey Anderson: The metric improved after the most recent data correction.
+Wyatt Moore: Sophia will confirm the control threshold by January 31, 2026.
+Luna Garcia: The metric improved after the most recent data correction.
+Aubrey Anderson: Wyatt will review the SQL calculation by next Tuesday.
+Mia Davis: Let me resolve the data mapping issue before next Saturday.
+Daniel Martinez: The current trend is broadly consistent with last month.
+Mia Davis: The team discussed whether to contact Finance for approval.
+Wyatt Moore: The team reviewed the current status and supporting evidence.
+Wyatt Moore: Two teams are contributing data to this workflow.
+Mia Davis: The team reviewed the current status and supporting evidence.
+Sophia Perez: There are no additional comments on this section.
+Daniel Martinez: We agreed to use the standardized revenue definition.
+Mia Davis: Which data source should be treated as authoritative?
+Mia Davis: The initial analysis is available in the shared folder.
+Mia Davis: Wyatt will resolve the data mapping issue by February 05, 2026.
+Daniel Martinez: The current issue may delay delivery because the control gap could create an audit issue.
+Daniel Martinez: There is a risk that the experiment sample may be too small.
+Daniel Martinez: The team discussed whether to review the metric definition.
+Mia Anderson: There are no additional comments on this section.
